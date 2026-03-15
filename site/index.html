@@ -8,6 +8,10 @@
 <meta property="og:title" content="AI Exposure of the Nigerian Job Market">
 <meta property="og:description" content="280 Nigerian occupations mapped by AI exposure score. Area = employment, color = AI exposure.">
 <meta property="og:type" content="website">
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","PASTE_YOUR_CLARITY_ID");
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -797,12 +801,164 @@ html, body {
   flex: none;
 }
 
+/* ── Email capture ── */
+.email-section {
+  background: rgba(0,135,81,0.06);
+  border: 1px solid rgba(0,135,81,0.25);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.email-section h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.email-section p {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.email-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.email-form input {
+  width: 100%;
+  padding: 9px 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.email-form input:focus {
+  border-color: var(--ng-green);
+}
+
+.email-form input::placeholder {
+  color: var(--text-muted);
+}
+
+.email-submit {
+  padding: 10px;
+  background: var(--ng-green);
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.email-submit:hover { background: #00a562; }
+.email-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.email-success {
+  display: none;
+  text-align: center;
+  padding: 12px;
+}
+
+.email-success.visible { display: block; }
+
+.email-success p {
+  color: var(--ng-green);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* ── Post-score email popup ── */
+#email-popup {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 360px;
+  background: var(--sidebar-bg);
+  border: 1px solid rgba(0,135,81,0.3);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5);
+  z-index: 300;
+  display: none;
+  animation: slideUp 0.3s ease;
+}
+
+#email-popup.visible { display: block; }
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#email-popup .popup-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+#email-popup h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+#email-popup p {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 768px) {
+  #email-popup {
+    bottom: 12px;
+    right: 12px;
+    left: 12px;
+    width: auto;
+  }
+}
+
 @media (min-width: 769px) and (max-width: 1100px) {
   #sidebar { width: 280px; min-width: 280px; }
 }
 </style>
 </head>
 <body>
+
+<!-- Hidden forms for Netlify detection -->
+<form name="sidebar-signup" netlify netlify-honeypot="bot-field" hidden>
+  <input name="form-name" type="hidden">
+  <input name="source" type="hidden">
+  <input name="name" type="text">
+  <input name="email" type="email">
+  <input name="job_title" type="text">
+</form>
+<form name="popup-signup" netlify netlify-honeypot="bot-field" hidden>
+  <input name="form-name" type="hidden">
+  <input name="source" type="hidden">
+  <input name="last-scored-job" type="hidden">
+  <input name="email" type="email">
+</form>
 
 <div id="mobile-bar">
   <h1>AI Exposure - Nigerian Jobs</h1>
@@ -881,6 +1037,24 @@ html, body {
       <div id="tier-breakdown"></div>
     </div>
 
+    <div class="sidebar-section">
+      <div class="email-section" id="sidebar-email">
+        <h4>Get the full industry report</h4>
+        <p>We're building detailed AI exposure reports by industry. Drop your email to get yours free when it launches.</p>
+        <form class="email-form" name="sidebar-signup" method="POST" data-netlify="true" id="sidebar-form">
+          <input type="hidden" name="form-name" value="sidebar-signup">
+          <input type="hidden" name="source" value="sidebar">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <input type="text" name="job_title" placeholder="Your job title (optional)">
+          <button type="submit" class="email-submit">Notify me</button>
+        </form>
+        <div class="email-success" id="sidebar-success">
+          <p>You're in! We'll notify you when the report drops.</p>
+        </div>
+      </div>
+    </div>
+
     <div class="sidebar-footer">
       <p>Scores estimate how much of each job's core tasks could be augmented or replaced by current and near-term AI. Area reflects estimated Nigerian employment. This is directional, not predictive.</p>
       <p>Built by <a href="#">Ayobami</a> &middot; Inspired by <a href="https://karpathy.github.io/2025/01/16/aiex/" target="_blank" rel="noopener">Karpathy</a></p>
@@ -928,6 +1102,23 @@ html, body {
         &#11015; Download Card
       </button>
     </div>
+  </div>
+</div>
+
+<!-- Email popup (shows after 2nd live score or 3rd job click) -->
+<div id="email-popup">
+  <button class="popup-close" id="popup-close">&times;</button>
+  <h4>Want the full picture?</h4>
+  <p>We're building detailed AI exposure reports with career recommendations for every Nigerian industry. Be the first to get yours.</p>
+  <form class="email-form" name="popup-signup" method="POST" data-netlify="true" id="popup-form">
+    <input type="hidden" name="form-name" value="popup-signup">
+    <input type="hidden" name="source" value="popup">
+    <input type="hidden" name="last-scored-job" id="popup-job-field" value="">
+    <input type="email" name="email" placeholder="Your email" required>
+    <button type="submit" class="email-submit">Get early access</button>
+  </form>
+  <div class="email-success" id="popup-success">
+    <p>You're in! We'll notify you when the report drops.</p>
   </div>
 </div>
 
@@ -1330,6 +1521,7 @@ function openDetail(job) {
   history.replaceState(null, '', '#' + job.id);
 
   detailOverlay.classList.add('open');
+  trackInteraction(job.title);
 }
 
 function closeDetail() {
@@ -1731,6 +1923,7 @@ async function liveScore(jobTitle) {
 
     const data = await resp.json();
     liveScoreData = { title: jobTitle, score: data.score, rationale: data.rationale };
+    trackInteraction(jobTitle);
 
     // Show result
     const c = scoreColor(data.score);
@@ -1785,6 +1978,83 @@ function initLiveScore() {
   });
 }
 
+// ── Email capture ──
+let interactionCount = 0;
+let emailPopupShown = false;
+let emailCaptured = false;
+
+function trackInteraction(jobTitle) {
+  interactionCount++;
+  // Show popup after 2nd live score or 3rd job click, but only once
+  if (interactionCount >= 2 && !emailPopupShown && !emailCaptured) {
+    emailPopupShown = true;
+    const popup = document.getElementById('email-popup');
+    const jobField = document.getElementById('popup-job-field');
+    if (jobTitle) jobField.value = jobTitle;
+    popup.classList.add('visible');
+  }
+}
+
+function initEmailForms() {
+  // Sidebar form
+  const sidebarForm = document.getElementById('sidebar-form');
+  sidebarForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = sidebarForm.querySelector('.email-submit');
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+
+    try {
+      const formData = new FormData(sidebarForm);
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(formData).toString(),
+      });
+      sidebarForm.style.display = 'none';
+      document.getElementById('sidebar-success').classList.add('visible');
+      emailCaptured = true;
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = 'Notify me';
+      alert('Something went wrong. Please try again.');
+    }
+  });
+
+  // Popup form
+  const popupForm = document.getElementById('popup-form');
+  popupForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = popupForm.querySelector('.email-submit');
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+
+    try {
+      const formData = new FormData(popupForm);
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(formData).toString(),
+      });
+      popupForm.style.display = 'none';
+      document.getElementById('popup-success').classList.add('visible');
+      emailCaptured = true;
+      setTimeout(() => {
+        document.getElementById('email-popup').classList.remove('visible');
+      }, 2500);
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = 'Get early access';
+      alert('Something went wrong. Please try again.');
+    }
+  });
+
+  // Popup close
+  document.getElementById('popup-close').addEventListener('click', () => {
+    document.getElementById('email-popup').classList.remove('visible');
+  });
+}
+
 // ── Init ──
 async function init() {
   try {
@@ -1803,6 +2073,7 @@ async function init() {
   drawTreemap();
   initEvents();
   initLiveScore();
+  initEmailForms();
   checkHash();
 
   window.addEventListener('hashchange', checkHash);
