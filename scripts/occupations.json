@@ -1,0 +1,2242 @@
+[
+  {
+    "title": "Smallholder Farmer",
+    "description": "Cultivates crops on a small plot of land, typically under 5 hectares. The backbone of Nigerian agriculture, producing staples like cassava, yam, maize, and rice.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 12000000,
+    "nigeria_unique": false,
+    "aliases": ["subsistence farmer", "peasant farmer"]
+  },
+  {
+    "title": "Livestock Farmer",
+    "description": "Raises cattle, goats, poultry, or other animals for meat, milk, and eggs. Concentrated in northern Nigeria with pastoralist traditions.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 4000000,
+    "nigeria_unique": false,
+    "aliases": ["animal farmer", "rancher", "cattle rearer"]
+  },
+  {
+    "title": "Fish Farmer",
+    "description": "Breeds and raises fish in ponds or tanks for commercial sale. Catfish and tilapia farming is a fast-growing agribusiness sector across Nigeria.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 800000,
+    "nigeria_unique": false,
+    "aliases": ["aquaculturist", "catfish farmer", "pond farmer"]
+  },
+  {
+    "title": "Agricultural Extension Worker",
+    "description": "Advises farmers on modern farming techniques, improved seeds, and pest management. Employed by state agricultural development programmes.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["agric extension officer", "farm advisor"]
+  },
+  {
+    "title": "Palm Oil Processor",
+    "description": "Processes palm fruits into crude palm oil and palm kernel oil. Concentrated in southern Nigeria, often operating small-scale mills.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 600000,
+    "nigeria_unique": true,
+    "aliases": ["palm oil miller", "palm oil producer"]
+  },
+  {
+    "title": "Cocoa Farmer",
+    "description": "Grows and harvests cocoa beans, primarily in southwestern Nigeria. Nigeria is the fourth-largest cocoa producer globally.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["cocoa grower", "cocoa plantation worker"]
+  },
+  {
+    "title": "Pepper Grinder",
+    "description": "Operates a grinding machine at markets to process peppers, tomatoes, and spices for customers. A staple service at every Nigerian market.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": ["ata grinder", "pepper mill operator", "grinding machine operator"]
+  },
+  {
+    "title": "Irrigation Technician",
+    "description": "Installs and maintains irrigation systems for farms. Increasingly important as Nigeria develops fadama and dry-season farming programmes.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["irrigation engineer", "water system technician"]
+  },
+  {
+    "title": "Agronomist",
+    "description": "Studies crop production and soil science to optimize agricultural output. Works with research institutes like IITA or state agricultural agencies.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["crop scientist", "agricultural scientist"]
+  },
+  {
+    "title": "Tractor Operator",
+    "description": "Operates tractors and farm machinery for land preparation, planting, and harvesting. Demand growing as mechanization expands in Nigerian agriculture.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["tractor driver", "farm equipment operator"]
+  },
+  {
+    "title": "Veterinarian",
+    "description": "Diagnoses and treats diseases in animals. In Nigeria, often works with livestock farmers and poultry operations, especially in northern states.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 12000,
+    "nigeria_unique": false,
+    "aliases": ["vet", "animal doctor"]
+  },
+  {
+    "title": "Poultry Farmer",
+    "description": "Raises chickens, turkeys, or other birds for eggs and meat. One of the most popular agribusiness ventures for Nigerian entrepreneurs.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 1500000,
+    "nigeria_unique": false,
+    "aliases": ["chicken farmer", "egg producer"]
+  },
+  {
+    "title": "Cassava Processor",
+    "description": "Converts raw cassava into garri, fufu, starch, and other products. Nigeria is the world's largest cassava producer.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 900000,
+    "nigeria_unique": true,
+    "aliases": ["garri processor", "cassava miller"]
+  },
+  {
+    "title": "Agricultural Produce Buyer",
+    "description": "Purchases crops from rural farmers and transports them to urban markets. Acts as a critical middleman in Nigeria's agricultural supply chain.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 400000,
+    "nigeria_unique": true,
+    "aliases": ["produce aggregator", "farm produce dealer", "offtaker"]
+  },
+  {
+    "title": "Bricklayer",
+    "description": "Lays bricks and blocks to construct walls, foundations, and structures. The primary skilled trade in Nigerian building construction.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 1200000,
+    "nigeria_unique": false,
+    "aliases": ["mason", "block layer"]
+  },
+  {
+    "title": "Carpenter",
+    "description": "Builds and installs wooden structures including roofing, doors, window frames, and furniture. Essential to both residential and commercial construction in Nigeria.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 800000,
+    "nigeria_unique": false,
+    "aliases": ["woodworker", "joiner"]
+  },
+  {
+    "title": "Electrician",
+    "description": "Installs and maintains electrical wiring and systems in buildings. In Nigeria, also frequently handles generator wiring and inverter installations.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 600000,
+    "nigeria_unique": false,
+    "aliases": ["electrical technician", "wireman"]
+  },
+  {
+    "title": "Plumber",
+    "description": "Installs and repairs water supply and drainage systems. High demand due to ongoing housing construction across Nigerian cities.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": ["pipe fitter", "water technician"]
+  },
+  {
+    "title": "Welder",
+    "description": "Joins metal parts using welding equipment. Widely employed in construction, manufacturing, and fabrication workshops across Nigeria.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": ["fabricator", "metal joiner"]
+  },
+  {
+    "title": "Painter",
+    "description": "Applies paint and finishes to building surfaces. Works on both new construction and renovation projects throughout Nigeria.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 350000,
+    "nigeria_unique": false,
+    "aliases": ["house painter", "decorator"]
+  },
+  {
+    "title": "Tiler",
+    "description": "Installs ceramic, porcelain, and granite tiles on floors and walls. Demand has grown with Nigeria's real estate boom.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["tile installer", "tile setter"]
+  },
+  {
+    "title": "Civil Engineer",
+    "description": "Designs and oversees construction of infrastructure including roads, bridges, and buildings. Works with government agencies and private developers.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["structural engineer", "construction engineer"]
+  },
+  {
+    "title": "Architect",
+    "description": "Designs buildings and oversees construction plans. Registered with the Architects Registration Council of Nigeria (ARCON).",
+    "sector": "Construction & Trades",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": ["building designer", "architectural designer"]
+  },
+  {
+    "title": "Quantity Surveyor",
+    "description": "Estimates construction costs and manages project budgets. A critical role in Nigerian construction project management.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["QS", "cost estimator", "construction cost manager"]
+  },
+  {
+    "title": "Borehole Driller",
+    "description": "Drills boreholes to access underground water for homes, estates, and communities. Essential due to unreliable public water supply in most Nigerian cities.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": ["well driller", "water borehole technician"]
+  },
+  {
+    "title": "Aluminium Fabricator",
+    "description": "Fabricates and installs aluminium doors, windows, and partitions. A growing trade as aluminium replaces wood in Nigerian construction.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": ["aluminium worker", "aluminium installer"]
+  },
+  {
+    "title": "Construction Labourer",
+    "description": "Performs manual tasks on construction sites including carrying materials, mixing cement, and digging foundations. The entry point for most construction workers.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 2000000,
+    "nigeria_unique": false,
+    "aliases": ["site labourer", "building labourer", "iron bender helper"]
+  },
+  {
+    "title": "Iron Bender",
+    "description": "Cuts, bends, and ties reinforcement steel bars for concrete structures. A specialized construction trade in high demand across Nigeria.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": ["rod bender", "steel fixer", "rebar worker"]
+  },
+  {
+    "title": "Surveyor",
+    "description": "Measures and maps land boundaries for construction and development. Works closely with state lands bureaux and property developers.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["land surveyor", "geospatial surveyor"]
+  },
+  {
+    "title": "Primary School Teacher",
+    "description": "Teaches children in primary schools covering core subjects. Works in public, private, or mission schools across Nigeria.",
+    "sector": "Education",
+    "employment_estimate": 1200000,
+    "nigeria_unique": false,
+    "aliases": ["elementary teacher", "class teacher"]
+  },
+  {
+    "title": "Secondary School Teacher",
+    "description": "Teaches subject-specific classes to students in junior and senior secondary schools. Prepares students for WAEC, NECO, and JAMB exams.",
+    "sector": "Education",
+    "employment_estimate": 800000,
+    "nigeria_unique": false,
+    "aliases": ["high school teacher", "subject teacher"]
+  },
+  {
+    "title": "University Lecturer",
+    "description": "Teaches and conducts research at Nigerian universities. Employed by federal, state, or private universities.",
+    "sector": "Education",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["professor", "academic", "don"]
+  },
+  {
+    "title": "NYSC Corp Member",
+    "description": "A recent university graduate serving the mandatory one-year National Youth Service Corps programme. Deployed to a state different from their origin for national integration.",
+    "sector": "Education",
+    "employment_estimate": 350000,
+    "nigeria_unique": true,
+    "aliases": ["corper", "youth corper", "NYSC member"]
+  },
+  {
+    "title": "School Administrator",
+    "description": "Manages the day-to-day operations of a school including admissions, staffing, and compliance with education standards.",
+    "sector": "Education",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["school principal", "headmaster", "headmistress"]
+  },
+  {
+    "title": "Lesson Teacher",
+    "description": "Provides private after-school tutoring to students, often visiting homes. Extremely common in Nigerian education culture for exam preparation.",
+    "sector": "Education",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["home tutor", "private tutor", "extra lesson teacher"]
+  },
+  {
+    "title": "Nursery School Teacher",
+    "description": "Teaches and cares for children aged 2-5 in creches and nursery schools. Works in the large and growing early childhood education sector.",
+    "sector": "Education",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": ["early childhood educator", "creche teacher", "kindergarten teacher"]
+  },
+  {
+    "title": "Vocational Trainer",
+    "description": "Teaches practical skills at technical colleges and vocational centres. Covers trades like welding, tailoring, and electrical work.",
+    "sector": "Education",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["technical instructor", "skills trainer"]
+  },
+  {
+    "title": "Education Consultant",
+    "description": "Advises students and families on school selection, exam preparation, and overseas education pathways. A growing profession in Nigeria's education market.",
+    "sector": "Education",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["education advisor", "admissions consultant"]
+  },
+  {
+    "title": "Librarian",
+    "description": "Manages library collections and assists users with research and information needs. Works in schools, universities, and public libraries.",
+    "sector": "Education",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["library officer", "information specialist"]
+  },
+  {
+    "title": "JAMB/WAEC Exam Coordinator",
+    "description": "Administers and supervises national examinations at testing centres. Manages logistics for JAMB UTME, WAEC, and NECO exams.",
+    "sector": "Education",
+    "employment_estimate": 25000,
+    "nigeria_unique": true,
+    "aliases": ["exam officer", "examination supervisor"]
+  },
+  {
+    "title": "Bank Teller",
+    "description": "Processes deposits, withdrawals, and transfers at bank branches. The front line of Nigerian retail banking, handling high daily transaction volumes.",
+    "sector": "Financial Services",
+    "employment_estimate": 120000,
+    "nigeria_unique": false,
+    "aliases": ["banker", "cashier", "bank cashier"]
+  },
+  {
+    "title": "POS Agent",
+    "description": "Operates a point-of-sale terminal to process cash deposits, withdrawals, and transfers for customers. Common in Nigerian neighbourhoods as an alternative to bank branches.",
+    "sector": "Financial Services",
+    "employment_estimate": 1200000,
+    "nigeria_unique": true,
+    "aliases": ["POS operator", "mobile money agent"]
+  },
+  {
+    "title": "Accountant",
+    "description": "Prepares financial statements, manages books, and ensures tax compliance. Registered with ICAN or ANAN in Nigeria.",
+    "sector": "Financial Services",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["bookkeeper", "chartered accountant"]
+  },
+  {
+    "title": "Auditor",
+    "description": "Examines financial records to ensure accuracy and compliance with regulations. Works in accounting firms or as internal auditors in organisations.",
+    "sector": "Financial Services",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": ["internal auditor", "external auditor", "financial examiner"]
+  },
+  {
+    "title": "Insurance Agent",
+    "description": "Sells insurance policies and advises clients on coverage. Works for companies regulated by NAICOM, selling motor, life, and property insurance.",
+    "sector": "Financial Services",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["insurance broker", "insurance sales agent"]
+  },
+  {
+    "title": "Microfinance Loan Officer",
+    "description": "Evaluates and manages small loans for individuals and small businesses. Works in microfinance banks serving Nigeria's large underbanked population.",
+    "sector": "Financial Services",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["credit officer", "loan officer", "MFB officer"]
+  },
+  {
+    "title": "Stockbroker",
+    "description": "Buys and sells securities on behalf of clients at the Nigerian Stock Exchange. Registered with the Securities and Exchange Commission.",
+    "sector": "Financial Services",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["securities dealer", "investment broker"]
+  },
+  {
+    "title": "Financial Analyst",
+    "description": "Analyses financial data and market trends to guide investment decisions. Works in banks, asset management firms, and corporate finance departments.",
+    "sector": "Financial Services",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": ["investment analyst", "equity analyst"]
+  },
+  {
+    "title": "Crypto P2P Trader",
+    "description": "Facilitates peer-to-peer cryptocurrency transactions, converting between naira and digital assets. Nigeria is one of the world's largest crypto P2P markets.",
+    "sector": "Financial Services",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["crypto trader", "P2P merchant", "bitcoin trader"]
+  },
+  {
+    "title": "Fintech Agent",
+    "description": "Represents fintech companies like OPay, Moniepoint, or PalmPay in local communities. Helps onboard merchants and handles cash-in/cash-out operations.",
+    "sector": "Financial Services",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["mobile money agent", "OPay agent", "Moniepoint agent"]
+  },
+  {
+    "title": "Betting Shop Operator",
+    "description": "Runs a sports betting shop where customers place bets on football and other events. Operates franchises of BetKing, Bet9ja, SportyBet, and similar platforms.",
+    "sector": "Financial Services",
+    "employment_estimate": 150000,
+    "nigeria_unique": true,
+    "aliases": ["bet9ja agent", "betting agent", "sports betting operator"]
+  },
+  {
+    "title": "Tax Consultant",
+    "description": "Advises individuals and businesses on tax compliance with FIRS and state revenue services. Helps with tax filing, planning, and dispute resolution.",
+    "sector": "Financial Services",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["tax advisor", "tax practitioner"]
+  },
+  {
+    "title": "Bureau de Change Operator",
+    "description": "Exchanges foreign currencies for customers. Licensed by the CBN, these operators are found in markets, airports, and commercial districts across Nigeria.",
+    "sector": "Financial Services",
+    "employment_estimate": 40000,
+    "nigeria_unique": true,
+    "aliases": ["BDC operator", "forex dealer", "aboki"]
+  },
+  {
+    "title": "Chef",
+    "description": "Prepares meals in restaurants, hotels, and catering establishments. Nigerian chefs increasingly blend traditional recipes with international cuisine.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": ["cook", "head cook", "kitchen chef"]
+  },
+  {
+    "title": "Suya Seller",
+    "description": "Grills and sells suya — spiced skewered meat — typically from a roadside stand in the evening. An iconic Nigerian street food occupation.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["suya man", "mai suya", "suya spot operator"]
+  },
+  {
+    "title": "Hotel Manager",
+    "description": "Oversees operations of a hotel including front desk, housekeeping, and guest services. Works in the growing Nigerian hospitality industry.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["hospitality manager", "hotel GM"]
+  },
+  {
+    "title": "Waiter/Waitress",
+    "description": "Takes orders and serves food and drinks in restaurants, hotels, and event centres. A common entry-level job in Nigerian urban areas.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": ["server", "food attendant"]
+  },
+  {
+    "title": "Caterer",
+    "description": "Prepares and serves food for events like weddings, parties, and corporate functions. Event catering is a massive industry in Nigeria.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 350000,
+    "nigeria_unique": false,
+    "aliases": ["event caterer", "outside caterer", "party cook"]
+  },
+  {
+    "title": "Sachet Water Producer",
+    "description": "Manufactures and distributes sachet (pure) water — the most common source of drinking water for millions of Nigerians. Operates small-scale factories.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 400000,
+    "nigeria_unique": true,
+    "aliases": ["pure water factory owner", "sachet water manufacturer"]
+  },
+  {
+    "title": "Pure Water Vendor",
+    "description": "Sells sachet water (pure water) on the streets, at bus stops, and in traffic. One of the most visible informal occupations in Nigerian cities.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 600000,
+    "nigeria_unique": true,
+    "aliases": ["pure water seller", "water hawker", "mai ruwa"]
+  },
+  {
+    "title": "Baker",
+    "description": "Produces bread, pastries, and baked goods. Nigerian bakeries range from large commercial operations like Butterfield to neighbourhood bread ovens.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["bread baker", "pastry maker"]
+  },
+  {
+    "title": "Bartender",
+    "description": "Mixes and serves drinks at bars, clubs, and lounges. Works in Nigeria's vibrant nightlife scene, especially in Lagos, Abuja, and Port Harcourt.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["barman", "barmaid", "mixologist"]
+  },
+  {
+    "title": "Food Vendor",
+    "description": "Sells cooked food from a roadside stall, canteen, or buka. Serves affordable meals like rice, beans, amala, and eba to workers and commuters.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 2000000,
+    "nigeria_unique": true,
+    "aliases": ["buka owner", "mama put", "food seller"]
+  },
+  {
+    "title": "Fast Food Restaurant Worker",
+    "description": "Takes orders, prepares food, and serves customers in fast food chains like Chicken Republic, Mr Biggs, or Kilimanjaro.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": ["fast food attendant", "quick service worker"]
+  },
+  {
+    "title": "Event Planner",
+    "description": "Organises and coordinates events including weddings, corporate functions, and parties. Nigeria's owambe culture makes this a thriving profession.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["event coordinator", "party planner", "wedding planner"]
+  },
+  {
+    "title": "Civil Servant",
+    "description": "Works in federal, state, or local government ministries, departments, and agencies. Nigeria's public sector employs millions across all levels of government.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 2500000,
+    "nigeria_unique": false,
+    "aliases": ["government worker", "public servant", "MDA staff"]
+  },
+  {
+    "title": "Police Officer",
+    "description": "Maintains law and order as a member of the Nigeria Police Force. Operates from police stations and divisional headquarters across the country.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 370000,
+    "nigeria_unique": false,
+    "aliases": ["policeman", "police constable", "NPF officer"]
+  },
+  {
+    "title": "Soldier",
+    "description": "Serves in the Nigerian Army, protecting national security and territorial integrity. Deployed for internal security operations and peacekeeping missions.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["military officer", "army personnel"]
+  },
+  {
+    "title": "Immigration Officer",
+    "description": "Controls border entry and exit, processes passports, and enforces immigration laws. Works at the Nigeria Immigration Service.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["NIS officer", "passport officer"]
+  },
+  {
+    "title": "Customs Officer",
+    "description": "Inspects goods at ports and borders, collects duties, and prevents smuggling. Works for the Nigeria Customs Service.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["NCS officer", "customs inspector"]
+  },
+  {
+    "title": "Firefighter",
+    "description": "Responds to fire emergencies and conducts rescue operations. Works with the Federal Fire Service or state fire services.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["fire service officer", "fire brigade"]
+  },
+  {
+    "title": "Diplomat",
+    "description": "Represents Nigeria in foreign countries and international organisations. Works in embassies and the Ministry of Foreign Affairs.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["foreign service officer", "ambassador", "consular officer"]
+  },
+  {
+    "title": "FRSC Officer",
+    "description": "Enforces road traffic regulations and responds to road accidents. Works for the Federal Road Safety Corps, a uniquely Nigerian agency.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 25000,
+    "nigeria_unique": true,
+    "aliases": ["road safety officer", "road safety marshal"]
+  },
+  {
+    "title": "INEC Official",
+    "description": "Organises and conducts elections as staff of the Independent National Electoral Commission. Manages voter registration and electoral processes.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 15000,
+    "nigeria_unique": true,
+    "aliases": ["electoral officer", "INEC ad-hoc staff"]
+  },
+  {
+    "title": "Local Government Worker",
+    "description": "Provides basic government services at the local government level including sanitation, primary healthcare, and community development.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": ["LGA worker", "council worker"]
+  },
+  {
+    "title": "Agbero",
+    "description": "Collects levies and manages motor parks on behalf of transport unions or local government. A controversial but ubiquitous figure in Nigerian urban transport.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["tout", "area boy", "motor park tout"]
+  },
+  {
+    "title": "Doctor",
+    "description": "Diagnoses and treats patients in hospitals and clinics. Registered with the Medical and Dental Council of Nigeria (MDCN). Faces heavy workload due to doctor-patient ratio gaps.",
+    "sector": "Healthcare",
+    "employment_estimate": 75000,
+    "nigeria_unique": false,
+    "aliases": ["medical doctor", "physician", "GP"]
+  },
+  {
+    "title": "Nurse",
+    "description": "Provides patient care in hospitals, clinics, and health centres. Registered with the Nursing and Midwifery Council of Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 180000,
+    "nigeria_unique": false,
+    "aliases": ["registered nurse", "staff nurse", "nursing officer"]
+  },
+  {
+    "title": "Pharmacist",
+    "description": "Dispenses medications and advises patients on drug use. Works in hospitals, retail pharmacies, and pharmaceutical companies across Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["dispensing pharmacist", "clinical pharmacist"]
+  },
+  {
+    "title": "Dentist",
+    "description": "Diagnoses and treats dental conditions. Nigeria has a severe shortage of dentists relative to population.",
+    "sector": "Healthcare",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["dental surgeon", "dental doctor"]
+  },
+  {
+    "title": "Medical Laboratory Scientist",
+    "description": "Conducts laboratory tests on blood, urine, and tissue samples to aid diagnosis. Works in hospital labs and diagnostic centres.",
+    "sector": "Healthcare",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": ["lab scientist", "medical technologist", "lab tech"]
+  },
+  {
+    "title": "Midwife",
+    "description": "Provides care during pregnancy, childbirth, and postnatal period. Critical in Nigeria where maternal mortality remains a major public health challenge.",
+    "sector": "Healthcare",
+    "employment_estimate": 90000,
+    "nigeria_unique": false,
+    "aliases": ["birth attendant", "maternity nurse"]
+  },
+  {
+    "title": "Community Health Extension Worker",
+    "description": "Delivers primary healthcare services in rural and underserved communities. The backbone of Nigeria's primary healthcare system.",
+    "sector": "Healthcare",
+    "employment_estimate": 60000,
+    "nigeria_unique": true,
+    "aliases": ["CHEW", "community health worker", "health extension worker"]
+  },
+  {
+    "title": "Physiotherapist",
+    "description": "Treats patients with physical rehabilitation exercises and therapies. Works in hospitals, sports medicine, and private practice.",
+    "sector": "Healthcare",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["physical therapist", "rehab specialist"]
+  },
+  {
+    "title": "Radiographer",
+    "description": "Operates X-ray, CT, and MRI machines to produce diagnostic images. Works in hospitals and diagnostic imaging centres.",
+    "sector": "Healthcare",
+    "employment_estimate": 6000,
+    "nigeria_unique": false,
+    "aliases": ["X-ray technician", "radiology technologist"]
+  },
+  {
+    "title": "Optometrist",
+    "description": "Examines eyes, prescribes corrective lenses, and detects eye diseases. Works in hospitals and optical shops across Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["eye doctor", "vision specialist"]
+  },
+  {
+    "title": "Patent Medicine Vendor",
+    "description": "Sells over-the-counter drugs from a shop without a full pharmacy licence. Often the first point of healthcare contact in rural Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 400000,
+    "nigeria_unique": true,
+    "aliases": ["chemist", "drug seller", "medicine store owner"]
+  },
+  {
+    "title": "Traditional Healer",
+    "description": "Provides healthcare using traditional herbs, rituals, and indigenous knowledge. Still consulted by a significant portion of Nigerians, especially in rural areas.",
+    "sector": "Healthcare",
+    "employment_estimate": 250000,
+    "nigeria_unique": true,
+    "aliases": ["herbalist", "native doctor", "traditional medicine practitioner"]
+  },
+  {
+    "title": "Hospital Administrator",
+    "description": "Manages hospital operations including staffing, budgets, and patient flow. Works in public and private hospitals across Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["medical director", "hospital manager", "health administrator"]
+  },
+  {
+    "title": "Public Health Officer",
+    "description": "Plans and implements disease prevention and health promotion programmes. Works with NCDC, state ministries of health, and NGOs.",
+    "sector": "Healthcare",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["epidemiologist", "disease surveillance officer"]
+  },
+  {
+    "title": "Software Developer",
+    "description": "Designs, codes, and maintains software applications. Nigeria's tech ecosystem has produced major startups and a growing developer community.",
+    "sector": "Information Technology",
+    "employment_estimate": 120000,
+    "nigeria_unique": false,
+    "aliases": ["programmer", "coder", "software engineer"]
+  },
+  {
+    "title": "Web Developer",
+    "description": "Builds and maintains websites and web applications. Works in agencies, startups, and as freelancers serving local and international clients.",
+    "sector": "Information Technology",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["web designer", "frontend developer", "full stack developer"]
+  },
+  {
+    "title": "Mobile App Developer",
+    "description": "Creates applications for iOS and Android platforms. Strong demand in Nigeria's fintech, e-commerce, and logistics sectors.",
+    "sector": "Information Technology",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": ["app developer", "iOS developer", "Android developer"]
+  },
+  {
+    "title": "Data Analyst",
+    "description": "Collects, processes, and analyses data to extract business insights. Growing demand across banking, telecom, and e-commerce in Nigeria.",
+    "sector": "Information Technology",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["data scientist", "business analyst", "BI analyst"]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "description": "Protects organisations from cyber threats and security breaches. Increasing demand as Nigerian businesses digitise operations.",
+    "sector": "Information Technology",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["security analyst", "information security specialist", "ethical hacker"]
+  },
+  {
+    "title": "IT Support Specialist",
+    "description": "Provides technical support for hardware, software, and network issues. Works in organisations of all sizes and at computer villages.",
+    "sector": "Information Technology",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["IT technician", "help desk", "tech support"]
+  },
+  {
+    "title": "Network Engineer",
+    "description": "Designs, implements, and maintains computer networks. Works with ISPs, telecoms, and enterprise IT departments in Nigeria.",
+    "sector": "Information Technology",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["network administrator", "network specialist"]
+  },
+  {
+    "title": "Database Administrator",
+    "description": "Manages and maintains databases ensuring data integrity, security, and performance. Works in banks, telecoms, and tech companies.",
+    "sector": "Information Technology",
+    "employment_estimate": 12000,
+    "nigeria_unique": false,
+    "aliases": ["DBA", "database engineer"]
+  },
+  {
+    "title": "UI/UX Designer",
+    "description": "Designs user interfaces and experiences for digital products. Nigeria's growing startup scene has created strong demand for design talent.",
+    "sector": "Information Technology",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["product designer", "UX researcher", "interface designer"]
+  },
+  {
+    "title": "DevOps Engineer",
+    "description": "Manages cloud infrastructure, CI/CD pipelines, and deployment automation. Works in tech companies and enterprises modernising their IT operations.",
+    "sector": "Information Technology",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["cloud engineer", "site reliability engineer", "SRE"]
+  },
+  {
+    "title": "Product Manager",
+    "description": "Defines product strategy and coordinates development across teams. A key role in Nigeria's fintech and tech startup ecosystem.",
+    "sector": "Information Technology",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["PM", "product owner"]
+  },
+  {
+    "title": "Scrum Master",
+    "description": "Facilitates agile development processes and removes blockers for engineering teams. Employed at Nigerian tech companies and digital agencies.",
+    "sector": "Information Technology",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["agile coach", "agile facilitator"]
+  },
+  {
+    "title": "Computer Village Technician",
+    "description": "Repairs phones, laptops, and electronics at Ikeja Computer Village or similar tech markets. Combines sales with technical repair services.",
+    "sector": "Information Technology",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["phone repairer", "laptop engineer", "gadget technician"]
+  },
+  {
+    "title": "AI/Machine Learning Engineer",
+    "description": "Builds artificial intelligence and machine learning models. An emerging field in Nigeria with growing demand from fintechs and data-driven startups.",
+    "sector": "Information Technology",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["ML engineer", "AI developer", "data engineer"]
+  },
+  {
+    "title": "Lawyer",
+    "description": "Provides legal advice and represents clients in court. Called to the Nigerian Bar after completing law school at the Nigerian Law School.",
+    "sector": "Legal Services",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["barrister", "solicitor", "legal practitioner"]
+  },
+  {
+    "title": "Judge",
+    "description": "Presides over court proceedings and delivers judgements. Serves in magistrate courts, high courts, appeal courts, or the Supreme Court of Nigeria.",
+    "sector": "Legal Services",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["magistrate", "justice", "judicial officer"]
+  },
+  {
+    "title": "Legal Secretary",
+    "description": "Provides administrative support to lawyers including document preparation, filing, and client communication.",
+    "sector": "Legal Services",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["legal assistant", "paralegal assistant"]
+  },
+  {
+    "title": "Notary Public",
+    "description": "Authenticates legal documents including affidavits, deeds, and statutory declarations. Appointed by the Chief Justice of Nigeria.",
+    "sector": "Legal Services",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["notary", "commissioner for oaths"]
+  },
+  {
+    "title": "Company Secretary",
+    "description": "Ensures corporate governance compliance and manages board meetings. Required by Nigerian company law for all registered companies.",
+    "sector": "Legal Services",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["corporate secretary", "governance officer"]
+  },
+  {
+    "title": "Human Rights Lawyer",
+    "description": "Advocates for civil liberties and represents clients in human rights cases. Works with NGOs or pro bono alongside regular practice.",
+    "sector": "Legal Services",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["civil liberties lawyer", "rights advocate"]
+  },
+  {
+    "title": "Intellectual Property Lawyer",
+    "description": "Specialises in patents, trademarks, and copyright law. Growing field as Nigeria's tech and creative industries expand.",
+    "sector": "Legal Services",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["IP lawyer", "trademark attorney", "patent lawyer"]
+  },
+  {
+    "title": "Factory Worker",
+    "description": "Operates machinery and performs manual tasks in manufacturing plants. Works in food processing, cement, textiles, and other industries.",
+    "sector": "Manufacturing",
+    "employment_estimate": 1500000,
+    "nigeria_unique": false,
+    "aliases": ["production worker", "plant operator", "assembly line worker"]
+  },
+  {
+    "title": "Quality Control Inspector",
+    "description": "Inspects products to ensure they meet quality standards. Works in factories, food processing plants, and pharmaceutical manufacturing.",
+    "sector": "Manufacturing",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["QC officer", "quality assurance inspector"]
+  },
+  {
+    "title": "Industrial Engineer",
+    "description": "Optimises manufacturing processes for efficiency and cost reduction. Works in major industrial centres like Lagos, Ogun, and Kano states.",
+    "sector": "Manufacturing",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["process engineer", "manufacturing engineer"]
+  },
+  {
+    "title": "Textile Worker",
+    "description": "Operates looms and machines to produce fabrics and textiles. Works in mills concentrated in Kano, Kaduna, and Lagos.",
+    "sector": "Manufacturing",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["weaver", "fabric maker", "textile mill worker"]
+  },
+  {
+    "title": "Pharmaceutical Manufacturer",
+    "description": "Produces drugs and medical products in manufacturing facilities. Works for companies like Emzor, Fidson, and May & Baker Nigeria.",
+    "sector": "Manufacturing",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["pharma production worker", "drug manufacturer"]
+  },
+  {
+    "title": "Packaging Operator",
+    "description": "Operates packaging machinery and ensures products are properly packed for distribution. Works across food, beverage, and consumer goods manufacturing.",
+    "sector": "Manufacturing",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["packer", "packaging technician"]
+  },
+  {
+    "title": "Brewery Worker",
+    "description": "Produces beer, malt drinks, and beverages in breweries. Works for Nigerian Breweries, Guinness Nigeria, and other beverage companies.",
+    "sector": "Manufacturing",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": ["brewer", "beverage production worker"]
+  },
+  {
+    "title": "Cement Plant Operator",
+    "description": "Operates equipment in cement manufacturing plants. Works for major producers like Dangote Cement, BUA Cement, and Lafarge Africa.",
+    "sector": "Manufacturing",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": ["cement worker", "kiln operator"]
+  },
+  {
+    "title": "Nollywood Actor/Actress",
+    "description": "Performs in Nigerian films and TV productions. Nollywood is the second-largest film industry in the world by output.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": ["movie actor", "film star", "Nollywood star"]
+  },
+  {
+    "title": "Journalist",
+    "description": "Reports news for newspapers, TV, radio, and online media. Works for outlets like Channels TV, The Punch, Vanguard, and Premium Times.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["reporter", "news correspondent", "media practitioner"]
+  },
+  {
+    "title": "Musician",
+    "description": "Creates and performs music. Nigeria's Afrobeats scene has become a global phenomenon, creating opportunities from street performance to international stardom.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["artiste", "singer", "recording artist"]
+  },
+  {
+    "title": "Radio Presenter",
+    "description": "Hosts radio shows and programmes. Radio remains the most widely consumed media in Nigeria, reaching rural and urban audiences alike.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["radio host", "OAP", "on-air personality"]
+  },
+  {
+    "title": "Graphic Designer",
+    "description": "Creates visual content for print, digital, and social media. Works in agencies, media houses, and as freelancers.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["visual designer", "creative designer"]
+  },
+  {
+    "title": "Photographer",
+    "description": "Takes professional photographs for events, portraits, and commercial purposes. Nigerian wedding and event photography is a booming industry.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["wedding photographer", "studio photographer"]
+  },
+  {
+    "title": "Videographer",
+    "description": "Films and edits video content for events, music videos, advertisements, and social media. Growing with Nigeria's content creation boom.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["cameraman", "video editor", "content creator"]
+  },
+  {
+    "title": "Film Director",
+    "description": "Directs films and TV productions in Nigeria's thriving entertainment industry. Nollywood produces thousands of titles annually.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["movie director", "Nollywood director"]
+  },
+  {
+    "title": "Social Media Manager",
+    "description": "Manages social media presence for brands and organisations. High demand as Nigerian businesses invest heavily in digital marketing.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": ["social media strategist", "digital marketer", "community manager"]
+  },
+  {
+    "title": "Disc Jockey",
+    "description": "Plays and mixes music at events, clubs, and parties. Essential to Nigeria's vibrant party and nightlife culture.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["DJ", "club DJ", "party DJ"]
+  },
+  {
+    "title": "MC/Hype Man",
+    "description": "Hosts and energises events including weddings, corporate functions, and concerts. A staple at every Nigerian celebration.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 20000,
+    "nigeria_unique": true,
+    "aliases": ["master of ceremonies", "event host", "compere"]
+  },
+  {
+    "title": "Content Creator",
+    "description": "Produces digital content for YouTube, TikTok, Instagram, and other platforms. Nigeria's creator economy is one of the largest in Africa.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": ["influencer", "YouTuber", "blogger"]
+  },
+  {
+    "title": "Skit Maker",
+    "description": "Creates short comedy videos for social media platforms. A distinctly Nigerian content format that has launched major entertainment careers.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": ["comedy skit creator", "Instagram comedian", "online comedian"]
+  },
+  {
+    "title": "Oil Rig Worker",
+    "description": "Operates and maintains equipment on offshore or onshore oil drilling platforms. Works in the Niger Delta region for companies like Shell, NNPC, and TotalEnergies.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 65000,
+    "nigeria_unique": true,
+    "aliases": ["roughneck", "roustabout", "rig hand"]
+  },
+  {
+    "title": "Petroleum Engineer",
+    "description": "Designs and oversees oil and gas extraction processes. Works with IOCs and indigenous oil companies in Nigeria's petroleum sector.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["reservoir engineer", "drilling engineer"]
+  },
+  {
+    "title": "Geologist",
+    "description": "Studies rock formations to locate oil, gas, and mineral deposits. Works in exploration for mining and petroleum companies.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["geoscientist", "exploration geologist"]
+  },
+  {
+    "title": "Mining Engineer",
+    "description": "Plans and manages mineral extraction operations. Works in Nigeria's mining sector covering gold, tin, limestone, and solid minerals.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["mine engineer", "mineral engineer"]
+  },
+  {
+    "title": "Artisanal Miner",
+    "description": "Extracts minerals using basic tools and manual methods. Widespread in states like Zamfara, Osun, and Plateau for gold and tin mining.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["small-scale miner", "illegal miner", "galamsey"]
+  },
+  {
+    "title": "Pipeline Engineer",
+    "description": "Designs, installs, and maintains oil and gas pipelines. Critical infrastructure role in Nigeria's petroleum transportation network.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["pipeline technician", "pipeline welder"]
+  },
+  {
+    "title": "Refinery Operator",
+    "description": "Operates equipment in petroleum refineries to process crude oil into usable products. Works at Dangote Refinery, Port Harcourt, Warri, and Kaduna refineries.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["process operator", "refinery technician"]
+  },
+  {
+    "title": "HSE Officer",
+    "description": "Manages health, safety, and environmental compliance in oil and gas operations. A critical role given the hazardous nature of the industry.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["safety officer", "environmental officer", "HSE coordinator"]
+  },
+  {
+    "title": "Real Estate Agent",
+    "description": "Helps clients buy, sell, and rent properties. Works in Nigeria's active property market, especially in Lagos, Abuja, and Port Harcourt.",
+    "sector": "Real Estate",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": ["estate agent", "realtor", "property agent"]
+  },
+  {
+    "title": "Property Developer",
+    "description": "Develops residential and commercial properties for sale or rent. Drives Nigeria's real estate construction boom in major cities.",
+    "sector": "Real Estate",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["real estate developer", "builder"]
+  },
+  {
+    "title": "Property Manager",
+    "description": "Manages rental properties on behalf of landlords, handling tenant relations, maintenance, and rent collection.",
+    "sector": "Real Estate",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": ["facility manager", "estate manager", "caretaker"]
+  },
+  {
+    "title": "Land Speculator",
+    "description": "Buys undeveloped land in emerging areas for future resale at higher prices. A common form of investment in Nigeria.",
+    "sector": "Real Estate",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": ["land dealer", "omo onile", "land grabber"]
+  },
+  {
+    "title": "Valuer",
+    "description": "Determines the market value of properties and assets for sale, insurance, or taxation purposes. Registered with the Estate Surveyors and Valuers Registration Board.",
+    "sector": "Real Estate",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["estate valuer", "property appraiser", "estate surveyor"]
+  },
+  {
+    "title": "Interior Designer",
+    "description": "Plans and designs interior spaces for homes, offices, and commercial properties. Growing demand among Nigeria's expanding middle class.",
+    "sector": "Real Estate",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["interior decorator", "space designer"]
+  },
+  {
+    "title": "Market Trader",
+    "description": "Buys and sells goods in open markets like Balogun, Onitsha Main Market, or Ariaria. The backbone of Nigerian retail commerce.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 5000000,
+    "nigeria_unique": true,
+    "aliases": ["market woman", "market man", "trader"]
+  },
+  {
+    "title": "Shop Owner",
+    "description": "Owns and operates a retail shop selling consumer goods. Ranges from small provision stores to large wholesale outlets.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 3000000,
+    "nigeria_unique": false,
+    "aliases": ["shopkeeper", "store owner", "provision store owner"]
+  },
+  {
+    "title": "Sales Representative",
+    "description": "Sells products or services on behalf of companies to retailers and distributors. Common in FMCG, pharmaceuticals, and telecoms.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": ["sales rep", "field sales agent", "sales executive"]
+  },
+  {
+    "title": "Supermarket Cashier",
+    "description": "Operates checkout registers at supermarkets and retail stores. Works at chains like Shoprite, Spar, and local supermarkets.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["checkout operator", "till operator"]
+  },
+  {
+    "title": "E-commerce Seller",
+    "description": "Sells products online through platforms like Jumia, Konga, or Instagram/WhatsApp shops. A fast-growing segment of Nigerian retail.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": ["online seller", "Instagram vendor", "Jumia seller"]
+  },
+  {
+    "title": "Street Hawker",
+    "description": "Sells goods by walking through traffic, streets, and motor parks. Sells everything from snacks and drinks to phone accessories and newspapers.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 2000000,
+    "nigeria_unique": true,
+    "aliases": ["traffic seller", "hawker", "roaming vendor"]
+  },
+  {
+    "title": "Wholesale Distributor",
+    "description": "Buys goods in bulk from manufacturers and distributes to retailers. Key nodes in Nigeria's supply chain, concentrated in commercial hubs.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["wholesaler", "distributor", "bulk buyer"]
+  },
+  {
+    "title": "Procurement Officer",
+    "description": "Sources and purchases goods and services for organisations. Manages vendor relationships and negotiates contracts.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["purchasing officer", "supply chain officer"]
+  },
+  {
+    "title": "Import/Export Agent",
+    "description": "Facilitates the import and export of goods, handling customs clearance and documentation. Works at ports and trade zones.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["clearing agent", "customs broker", "freight forwarder"]
+  },
+  {
+    "title": "Tailor/Fashion Designer",
+    "description": "Designs and sews clothing, from everyday wear to elaborate aso ebi outfits. Nigeria's fashion industry is one of the most vibrant in Africa.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 1500000,
+    "nigeria_unique": true,
+    "aliases": ["seamstress", "fashion designer", "bespoke tailor"]
+  },
+  {
+    "title": "Barber/Hairstylist",
+    "description": "Cuts, styles, and grooms hair for men and women. Barbing salons and hair salons are found on virtually every Nigerian street.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 800000,
+    "nigeria_unique": true,
+    "aliases": ["barber", "hairdresser", "hair stylist"]
+  },
+  {
+    "title": "Laundry Person",
+    "description": "Washes, irons, and delivers clothing for clients. Ranges from individual operators to dry cleaning businesses in Nigerian cities.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": ["dry cleaner", "washer man", "laundry man"]
+  },
+  {
+    "title": "Private Security Guard",
+    "description": "Provides security at residential estates, offices, banks, and events. Works for private security companies across Nigeria.",
+    "sector": "Security",
+    "employment_estimate": 1000000,
+    "nigeria_unique": false,
+    "aliases": ["security man", "guard", "gateman"]
+  },
+  {
+    "title": "Vigilante/Community Security",
+    "description": "Provides neighbourhood security on a voluntary or community-funded basis. Includes groups like OPC, Amotekun, and civilian JTF.",
+    "sector": "Security",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["vigilante group member", "neighbourhood watch", "local security"]
+  },
+  {
+    "title": "Cybersecurity Consultant",
+    "description": "Advises organisations on protecting their digital assets from cyber threats. Works with banks, government agencies, and corporations.",
+    "sector": "Security",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["security consultant", "infosec consultant"]
+  },
+  {
+    "title": "CCTV Installer",
+    "description": "Installs and maintains closed-circuit television surveillance systems for homes, offices, and public spaces.",
+    "sector": "Security",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["surveillance technician", "security camera installer"]
+  },
+  {
+    "title": "Fire Safety Officer",
+    "description": "Inspects buildings and workplaces for fire safety compliance. Conducts fire drills and maintains fire prevention equipment.",
+    "sector": "Security",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["fire marshal", "fire prevention officer"]
+  },
+  {
+    "title": "Close Protection Officer",
+    "description": "Provides personal security for high-net-worth individuals and executives. Works for VIPs, politicians, and business leaders.",
+    "sector": "Security",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["bodyguard", "personal security", "executive protection"]
+  },
+  {
+    "title": "Telecom Tower Technician",
+    "description": "Installs and maintains telecommunications towers and base stations. Services the infrastructure of MTN, Airtel, Glo, and 9mobile across Nigeria.",
+    "sector": "Telecommunications",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": ["tower climber", "BTS technician", "cell tower technician"]
+  },
+  {
+    "title": "Telecom Engineer",
+    "description": "Designs and maintains telecommunications networks and systems. Works for mobile network operators and internet service providers.",
+    "sector": "Telecommunications",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["telecoms engineer", "RF engineer", "network planner"]
+  },
+  {
+    "title": "Call Centre Agent",
+    "description": "Handles customer inquiries and complaints via phone. Works for telecoms, banks, and outsourced customer service operations.",
+    "sector": "Telecommunications",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": ["customer service agent", "contact centre agent"]
+  },
+  {
+    "title": "Recharge Card Seller",
+    "description": "Sells airtime and data recharge cards/vouchers for mobile networks. Found at every street corner and market in Nigeria.",
+    "sector": "Telecommunications",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["airtime vendor", "credit seller", "recharge card dealer"]
+  },
+  {
+    "title": "ISP Technician",
+    "description": "Installs and maintains internet connections for homes and businesses. Works for ISPs like Spectranet, Smile, and local providers.",
+    "sector": "Telecommunications",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["internet installer", "broadband technician"]
+  },
+  {
+    "title": "Fibre Optic Technician",
+    "description": "Installs and maintains fibre optic cables for high-speed internet connectivity. Demand growing as Nigeria expands broadband infrastructure.",
+    "sector": "Telecommunications",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["fibre splicer", "fibre installer"]
+  },
+  {
+    "title": "SIM Registration Agent",
+    "description": "Registers new SIM cards with biometric data as required by NCC regulations. Works at telecom retail points and registration centres.",
+    "sector": "Telecommunications",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": ["SIM card agent", "NIN verification agent"]
+  },
+  {
+    "title": "Okada Rider",
+    "description": "Operates a commercial motorcycle taxi, transporting passengers through traffic-congested streets. The most common urban transport mode despite bans in some areas.",
+    "sector": "Transportation",
+    "employment_estimate": 3000000,
+    "nigeria_unique": true,
+    "aliases": ["bike man", "motorcycle taxi", "boda boda"]
+  },
+  {
+    "title": "Danfo Driver",
+    "description": "Drives a yellow commercial minibus in Lagos, following set routes. An iconic part of Lagos transportation culture.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["bus driver", "danfo conductor", "molue driver"]
+  },
+  {
+    "title": "Keke Napep Driver",
+    "description": "Operates a three-wheeled commercial tricycle for passenger transport. Popular in cities where okada has been banned.",
+    "sector": "Transportation",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["keke driver", "tricycle rider", "marwa driver"]
+  },
+  {
+    "title": "Vulcanizer",
+    "description": "Repairs punctured tyres and provides roadside tyre services. Found at every major junction and along highways across Nigeria.",
+    "sector": "Transportation",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": ["tyre repairer", "tyre man", "puncture repairer"]
+  },
+  {
+    "title": "Roadside Mechanic",
+    "description": "Repairs and maintains vehicles from an open-air workshop, often under a tree or by the roadside. The primary auto repair option for most Nigerian car owners.",
+    "sector": "Transportation",
+    "employment_estimate": 800000,
+    "nigeria_unique": true,
+    "aliases": ["mechanic", "roadside fitter", "panel beater"]
+  },
+  {
+    "title": "Long-Distance Truck Driver",
+    "description": "Drives heavy goods vehicles transporting cargo across Nigeria and West Africa. Operates on major routes connecting ports to inland cities.",
+    "sector": "Transportation",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": ["trailer driver", "lorry driver", "haulage driver"]
+  },
+  {
+    "title": "Ride-Hailing Driver",
+    "description": "Drives for platforms like Bolt, Uber, or inDrive. A major employment category in Lagos, Abuja, and other Nigerian cities.",
+    "sector": "Transportation",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": ["Uber driver", "Bolt driver", "app driver"]
+  },
+  {
+    "title": "Dispatch Rider",
+    "description": "Delivers packages and documents using a motorcycle. Works for logistics companies or gig platforms like Gokada and MAX.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["delivery rider", "courier", "bike courier"]
+  },
+  {
+    "title": "Pilot",
+    "description": "Flies commercial aircraft for Nigerian airlines like Air Peace, Ibom Air, and others. A highly skilled and well-compensated profession.",
+    "sector": "Transportation",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["commercial pilot", "airline pilot", "captain"]
+  },
+  {
+    "title": "Ship Captain",
+    "description": "Commands vessels in Nigerian waters and international shipping routes. Works in the maritime industry based around Lagos ports.",
+    "sector": "Transportation",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["vessel master", "ship master", "sea captain"]
+  },
+  {
+    "title": "Traffic Warden",
+    "description": "Directs vehicular and pedestrian traffic at busy intersections. Works for LASTMA in Lagos or equivalent agencies in other states.",
+    "sector": "Transportation",
+    "employment_estimate": 15000,
+    "nigeria_unique": true,
+    "aliases": ["LASTMA officer", "traffic controller"]
+  },
+  {
+    "title": "Auto Electrician",
+    "description": "Diagnoses and repairs electrical systems in vehicles. Specialises in wiring, batteries, alternators, and electronic components.",
+    "sector": "Transportation",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": ["car electrician", "vehicle electrician"]
+  },
+  {
+    "title": "Logistics Coordinator",
+    "description": "Plans and coordinates the movement of goods from origin to destination. Works in freight, warehousing, and supply chain companies.",
+    "sector": "Transportation",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["logistics manager", "supply chain coordinator"]
+  },
+  {
+    "title": "Bus Conductor",
+    "description": "Collects fares and manages passengers on commercial buses. Calls out route destinations and manages boarding at stops.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["conductor", "bus agbero", "fare collector"]
+  },
+  {
+    "title": "Generator Technician",
+    "description": "Installs, repairs, and maintains petrol and diesel generators. Essential due to Nigeria's unreliable electricity supply — nearly every home and business owns a generator.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["generator repairer", "gen mechanic", "generator engineer"]
+  },
+  {
+    "title": "Solar Installer",
+    "description": "Installs solar panels, inverters, and battery systems for homes and businesses. Rapidly growing as Nigerians adopt solar as an alternative to generators.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": ["solar technician", "solar panel installer", "renewable energy technician"]
+  },
+  {
+    "title": "DISCO Worker",
+    "description": "Works for electricity distribution companies (Eko, Ikeja, Enugu DISCO, etc.) handling meter installation, billing, and maintenance.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 40000,
+    "nigeria_unique": true,
+    "aliases": ["PHCN worker", "electricity worker", "NEPA worker"]
+  },
+  {
+    "title": "Power Plant Operator",
+    "description": "Operates electricity generation equipment at thermal, hydro, or gas power plants. Works at facilities feeding into Nigeria's national grid.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["plant operator", "power station operator"]
+  },
+  {
+    "title": "Electrical Power Engineer",
+    "description": "Designs and maintains power generation and transmission systems. Works with GenCos, TCN, and DISCOs in Nigeria's electricity sector.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["power systems engineer", "electrical engineer"]
+  },
+  {
+    "title": "Water Treatment Technician",
+    "description": "Operates water treatment plants and ensures water quality meets safety standards. Works for state water boards and private water companies.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["water plant operator", "water engineer"]
+  },
+  {
+    "title": "Gas Station Attendant",
+    "description": "Dispenses fuel and serves customers at petrol stations. Works at stations operated by NNPC Retail, TotalEnergies, and independent marketers.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["fuel attendant", "petrol station worker", "pump attendant"]
+  },
+  {
+    "title": "Inverter Technician",
+    "description": "Installs and maintains power inverter and battery systems for backup electricity. High demand as Nigerian homes and offices seek alternatives to generators.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": ["inverter installer", "battery technician", "UPS technician"]
+  },
+  {
+    "title": "LPG Distributor",
+    "description": "Distributes liquefied petroleum gas (cooking gas) to retailers and consumers. Growing as Nigeria shifts from firewood and kerosene to gas cooking.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["cooking gas distributor", "gas plant operator", "LPG retailer"]
+  },
+  {
+    "title": "HR Manager",
+    "description": "Manages recruitment, employee relations, and organisational development. Works across all sectors in Nigerian companies.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["human resources manager", "people manager", "HR director"]
+  },
+  {
+    "title": "Marketing Manager",
+    "description": "Develops and executes marketing strategies for products and services. Works in FMCG, banking, telecoms, and other Nigerian industries.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": ["brand manager", "marketing director"]
+  },
+  {
+    "title": "Customer Service Representative",
+    "description": "Handles customer inquiries and resolves complaints. Works in banks, telecoms, e-commerce platforms, and service organisations.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["customer care agent", "customer support"]
+  },
+  {
+    "title": "Executive Assistant",
+    "description": "Provides high-level administrative support to executives and senior management. Manages schedules, correspondence, and office coordination.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["personal assistant", "PA", "admin officer"]
+  },
+  {
+    "title": "Receptionist",
+    "description": "Greets visitors and manages front desk operations at offices, hotels, and organisations. Often the first point of contact.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["front desk officer", "office receptionist"]
+  },
+  {
+    "title": "Cleaner",
+    "description": "Provides cleaning services for offices, homes, and commercial buildings. Works independently or for cleaning companies.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": ["janitor", "office cleaner", "housekeeping"]
+  },
+  {
+    "title": "Housekeeper/Domestic Worker",
+    "description": "Provides cleaning, cooking, and household management services in private homes. Very common in Nigerian middle-class and upper-class households.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 1000000,
+    "nigeria_unique": false,
+    "aliases": ["house help", "maid", "nanny"]
+  },
+  {
+    "title": "Environmental Health Officer",
+    "description": "Inspects public spaces, markets, and restaurants for hygiene and environmental compliance. Works for local government health departments.",
+    "sector": "Healthcare",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["sanitary inspector", "public health inspector"]
+  },
+  {
+    "title": "Psychologist",
+    "description": "Provides mental health assessment and therapy services. A growing but still underserved field in Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["clinical psychologist", "therapist", "counsellor"]
+  },
+  {
+    "title": "Surgeon",
+    "description": "Performs surgical operations to treat injuries, diseases, and deformities. Works in teaching hospitals and specialist centres.",
+    "sector": "Healthcare",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["consultant surgeon", "specialist doctor"]
+  },
+  {
+    "title": "Waste Collector",
+    "description": "Collects and disposes of household and commercial waste. Works for state waste management agencies like LAWMA or private operators.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["refuse collector", "sanitation worker", "LAWMA worker"]
+  },
+  {
+    "title": "Scrap Dealer",
+    "description": "Collects, sorts, and sells scrap metal, plastics, and other recyclable materials. A significant informal economy sector in Nigeria.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["scrap collector", "baban bola", "recycler"]
+  },
+  {
+    "title": "Cobbler",
+    "description": "Repairs shoes and leather goods, often from a roadside stall. Found in markets and along busy streets in every Nigerian city.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["shoe repairer", "shoe mender"]
+  },
+  {
+    "title": "Painter (Artistic)",
+    "description": "Creates visual art including paintings, murals, and illustrations. Nigeria has a vibrant contemporary art scene gaining international recognition.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["visual artist", "muralist", "fine artist"]
+  },
+  {
+    "title": "Sound Engineer",
+    "description": "Records, mixes, and masters audio for music, film, and events. Works in recording studios and live event production.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["audio engineer", "music producer", "sound technician"]
+  },
+  {
+    "title": "Makeup Artist",
+    "description": "Applies cosmetics for events, photoshoots, and film productions. A booming profession driven by Nigeria's vibrant event culture.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["MUA", "beauty artist", "cosmetologist"]
+  },
+  {
+    "title": "Advertising Executive",
+    "description": "Creates and manages advertising campaigns for brands. Works in Nigerian ad agencies and media buying firms.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["ad executive", "creative director", "media planner"]
+  },
+  {
+    "title": "Public Relations Officer",
+    "description": "Manages communication between organisations and the public. Handles media relations, press releases, and reputation management.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["PR officer", "communications officer", "press secretary"]
+  },
+  {
+    "title": "Crane Operator",
+    "description": "Operates cranes for lifting heavy materials on construction sites and in ports. Works on major infrastructure and high-rise building projects.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["crane driver", "heavy equipment operator"]
+  },
+  {
+    "title": "HVAC Technician",
+    "description": "Installs and maintains heating, ventilation, and air conditioning systems. High demand in Nigeria's hot climate for AC installation and repair.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["AC technician", "air conditioning repairer", "AC installer"]
+  },
+  {
+    "title": "Furniture Maker",
+    "description": "Designs and builds furniture from wood, metal, and upholstery. Works in carpentry workshops and furniture clusters across Nigeria.",
+    "sector": "Manufacturing",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": ["furniture carpenter", "upholsterer", "woodwork artisan"]
+  },
+  {
+    "title": "Blacksmith",
+    "description": "Forges metal tools, farm implements, and household items. Traditional trade still practised across Nigeria, especially in rural areas.",
+    "sector": "Manufacturing",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["metalsmith", "iron worker"]
+  },
+  {
+    "title": "Leather Worker",
+    "description": "Produces leather goods including bags, shoes, and belts. Concentrated in Aba, Kano, and Lagos where leather craftsmanship thrives.",
+    "sector": "Manufacturing",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["shoe maker", "Aba made specialist", "leather craftsman"]
+  },
+  {
+    "title": "Soap/Detergent Maker",
+    "description": "Produces soaps, detergents, and cleaning products on a small to medium scale. A popular small-scale manufacturing venture in Nigeria.",
+    "sector": "Manufacturing",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["soap producer", "detergent manufacturer"]
+  },
+  {
+    "title": "Agroprocessor",
+    "description": "Processes raw agricultural products into packaged food items like chin chin, groundnut, plantain chips, and zobo.",
+    "sector": "Manufacturing",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["food processor", "snack producer", "small-scale manufacturer"]
+  },
+  {
+    "title": "Plastic Manufacturer",
+    "description": "Produces plastic products including containers, pipes, and household items. Part of Nigeria's significant plastics industry.",
+    "sector": "Manufacturing",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": ["plastic moulder", "injection moulding operator"]
+  },
+  {
+    "title": "Block Moulder",
+    "description": "Produces concrete blocks used in construction. A micro-enterprise found in virtually every Nigerian neighbourhood.",
+    "sector": "Manufacturing",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["block maker", "block industry operator"]
+  },
+  {
+    "title": "Truck Mechanic",
+    "description": "Specialises in repairing and maintaining heavy-duty trucks and commercial vehicles. Works in mechanic villages and along major highways.",
+    "sector": "Transportation",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": ["heavy vehicle mechanic", "trailer mechanic", "diesel mechanic"]
+  },
+  {
+    "title": "Railway Worker",
+    "description": "Maintains and operates Nigeria's railway system including the new standard gauge lines. Works for the Nigerian Railway Corporation.",
+    "sector": "Transportation",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["train operator", "rail worker"]
+  },
+  {
+    "title": "Port Worker",
+    "description": "Loads and unloads cargo at Nigerian seaports like Apapa and Tin Can Island. Works in stevedoring, clearing, and port operations.",
+    "sector": "Transportation",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["docker", "stevedore", "port handler"]
+  },
+  {
+    "title": "Driving Instructor",
+    "description": "Teaches people how to drive and prepares them for driving tests. Works in driving schools or independently.",
+    "sector": "Transportation",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["driving teacher", "driving school instructor"]
+  },
+  {
+    "title": "Actuary",
+    "description": "Analyses financial risk using mathematics and statistics. Works in insurance companies and pension fund administrators.",
+    "sector": "Financial Services",
+    "employment_estimate": 2000,
+    "nigeria_unique": false,
+    "aliases": ["risk analyst", "actuarial scientist"]
+  },
+  {
+    "title": "Pension Fund Administrator",
+    "description": "Manages retirement savings accounts under Nigeria's contributory pension scheme. Regulated by PenCom.",
+    "sector": "Financial Services",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["PFA officer", "pension manager"]
+  },
+  {
+    "title": "Debt Recovery Agent",
+    "description": "Collects outstanding debts from individuals and businesses on behalf of banks and lending institutions.",
+    "sector": "Financial Services",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["debt collector", "recovery officer"]
+  },
+  {
+    "title": "Cooperative Society Manager",
+    "description": "Manages cooperative savings and loan societies. Cooperatives are a major source of credit for Nigerian workers and traders.",
+    "sector": "Financial Services",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": ["thrift collector", "ajo collector", "esusu manager"]
+  },
+  {
+    "title": "Statistician",
+    "description": "Collects and analyses statistical data for research and policy. Works with NBS, academic institutions, and research organisations.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["data analyst", "survey analyst"]
+  },
+  {
+    "title": "Urban Planner",
+    "description": "Designs land use plans and manages urban development. Works with state urban planning authorities and development agencies.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["town planner", "city planner"]
+  },
+  {
+    "title": "Correctional Officer",
+    "description": "Manages inmates in Nigerian correctional centres (formerly prisons). Works for the Nigerian Correctional Service.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["prison warder", "prison officer"]
+  },
+  {
+    "title": "Translator/Interpreter",
+    "description": "Translates between languages including English, Hausa, Yoruba, Igbo, Pidgin, and French. Works in government, media, and international organisations.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["language interpreter", "linguist"]
+  },
+  {
+    "title": "Research Scientist",
+    "description": "Conducts scientific research in laboratories and field settings. Works at universities, NIMR, NITR, and other research institutes.",
+    "sector": "Education",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["researcher", "lab scientist", "R&D scientist"]
+  },
+  {
+    "title": "Marine Engineer",
+    "description": "Designs and maintains ships and marine equipment. Works in Nigeria's maritime industry, offshore oil platforms, and shipyards.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["naval architect", "ship engineer"]
+  },
+  {
+    "title": "Oil Spill Cleanup Worker",
+    "description": "Cleans up oil spills and environmental contamination in the Niger Delta region. Works with oil companies and environmental agencies.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 15000,
+    "nigeria_unique": true,
+    "aliases": ["environmental remediation worker", "spill responder"]
+  },
+  {
+    "title": "Quarry Worker",
+    "description": "Extracts stone, gravel, and sand from quarries for construction. Works in quarrying operations across Nigerian states.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["stone crusher", "quarry labourer", "sand miner"]
+  },
+  {
+    "title": "Estate Surveyor",
+    "description": "Manages and values real property assets. Registered with ESVARBON and handles property transactions, valuations, and management.",
+    "sector": "Real Estate",
+    "employment_estimate": 12000,
+    "nigeria_unique": false,
+    "aliases": ["property consultant", "real estate surveyor"]
+  },
+  {
+    "title": "Town Planning Officer",
+    "description": "Enforces building codes and zoning regulations. Works for state and local government planning authorities.",
+    "sector": "Real Estate",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": ["planning officer", "building control officer"]
+  },
+  {
+    "title": "Digital Marketer",
+    "description": "Executes online marketing campaigns including SEO, PPC, email, and social media marketing for businesses.",
+    "sector": "Information Technology",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["online marketer", "SEO specialist", "performance marketer"]
+  },
+  {
+    "title": "QA Tester",
+    "description": "Tests software applications for bugs and quality issues. Works in tech companies and software development teams.",
+    "sector": "Information Technology",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["software tester", "quality assurance engineer", "test engineer"]
+  },
+  {
+    "title": "Technical Writer",
+    "description": "Creates documentation for software, APIs, and technical products. Works in tech companies and as a freelancer.",
+    "sector": "Information Technology",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["documentation writer", "API writer"]
+  },
+  {
+    "title": "Blockchain Developer",
+    "description": "Builds decentralised applications and smart contracts. Part of Nigeria's growing Web3 and cryptocurrency ecosystem.",
+    "sector": "Information Technology",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["Web3 developer", "smart contract developer"]
+  },
+  {
+    "title": "Sports Coach",
+    "description": "Trains athletes and sports teams across various disciplines. Works in schools, sports academies, and professional clubs.",
+    "sector": "Education",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["trainer", "athletics coach", "football coach"]
+  },
+  {
+    "title": "Professional Footballer",
+    "description": "Plays football professionally in the NPFL or international leagues. Football is the most popular sport in Nigeria.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["soccer player", "NPFL player"]
+  },
+  {
+    "title": "Religious Leader",
+    "description": "Leads a church, mosque, or other religious community. Pastors and imams are highly influential figures in Nigerian society.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": ["pastor", "imam", "clergyman"]
+  },
+  {
+    "title": "Social Worker",
+    "description": "Provides support services to vulnerable individuals and communities. Works with government social services and NGOs.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["community worker", "welfare officer"]
+  },
+  {
+    "title": "NGO Worker",
+    "description": "Implements development programmes in health, education, and humanitarian sectors. Works for international and local NGOs operating in Nigeria.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["development worker", "humanitarian worker", "project officer"]
+  },
+  {
+    "title": "Pharmacist Technician",
+    "description": "Assists pharmacists in dispensing medication and managing pharmacy inventory. Works in hospitals and retail pharmacies.",
+    "sector": "Healthcare",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["pharmacy technician", "pharmacy assistant"]
+  },
+  {
+    "title": "Dental Technician",
+    "description": "Creates dental prosthetics including crowns, bridges, and dentures from dental laboratory moulds.",
+    "sector": "Healthcare",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["dental lab technician", "prosthodontist assistant"]
+  },
+  {
+    "title": "Agricultural Economist",
+    "description": "Analyses agricultural markets and advises on policy and investment in the farm sector. Works with government and research institutions.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["agri-economist", "farm economist"]
+  },
+  {
+    "title": "Bee Keeper",
+    "description": "Manages bee colonies for honey production and pollination services. Growing in Nigeria as demand for natural honey increases.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["apiculturist", "honey farmer"]
+  },
+  {
+    "title": "Abattoir Worker",
+    "description": "Slaughters and processes livestock at meat markets and abattoirs. Works in the informal meat supply chain across Nigerian cities.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["butcher", "slaughterman", "meat processor"]
+  },
+  {
+    "title": "Land Registry Officer",
+    "description": "Processes land title documents and maintains property ownership records at state lands registries.",
+    "sector": "Real Estate",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["lands officer", "title registration officer"]
+  },
+  {
+    "title": "Sprayer/Fumigator",
+    "description": "Applies pesticides and fumigation treatments to crops, warehouses, and buildings. Works in agriculture and pest control services.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["pest control officer", "fumigator"]
+  },
+  {
+    "title": "Building Materials Seller",
+    "description": "Sells construction materials like cement, roofing sheets, iron rods, and tiles. A major retail segment in Nigerian building markets.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": ["hardware seller", "cement dealer", "iron rod seller"]
+  },
+  {
+    "title": "Printing Press Operator",
+    "description": "Operates printing machines for business cards, flyers, banners, and publications. Works in small print shops and large commercial presses.",
+    "sector": "Manufacturing",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["printer", "graphic printer", "press man"]
+  },
+  {
+    "title": "Signage Maker",
+    "description": "Designs and produces signboards, banners, and LED signs for businesses. Combines graphic design with fabrication skills.",
+    "sector": "Manufacturing",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["signwriter", "sign maker", "flex printer"]
+  },
+  {
+    "title": "Boat Builder",
+    "description": "Constructs and repairs boats and canoes for fishing and transportation. Works in riverine and coastal communities across Nigeria.",
+    "sector": "Manufacturing",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": ["canoe maker", "shipwright"]
+  },
+  {
+    "title": "Auctioneer",
+    "description": "Conducts public auctions of seized property, estates, and goods. Licensed by the Nigerian government.",
+    "sector": "Legal Services",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["auction house operator", "bailiff"]
+  },
+  {
+    "title": "Dispute Resolution Specialist",
+    "description": "Mediates and arbitrates conflicts outside the formal court system. Works in Nigerian arbitration centres and mediation panels.",
+    "sector": "Legal Services",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": ["mediator", "arbitrator"]
+  },
+  {
+    "title": "Pepper Soup Joint Operator",
+    "description": "Runs a small restaurant specialising in pepper soup and other local delicacies, often operating in the evenings. A Nigerian nightlife dining staple.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["pepper soup seller", "beer parlour owner", "spot operator"]
+  },
+  {
+    "title": "Palm Wine Tapper",
+    "description": "Climbs palm trees to extract palm wine, a traditional alcoholic beverage. Practised mainly in southern Nigeria.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 100000,
+    "nigeria_unique": true,
+    "aliases": ["palm wine seller", "emu tapper"]
+  },
+  {
+    "title": "Aso-Oke Weaver",
+    "description": "Weaves traditional Yoruba aso-oke cloth used for special occasions and celebrations. A skilled artisan craft passed through generations.",
+    "sector": "Manufacturing",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": ["aso oke maker", "traditional weaver"]
+  },
+  {
+    "title": "Adire Maker",
+    "description": "Creates traditional tie-dye and resist-dyed fabrics using indigenous techniques. Centred in Abeokuta, Ogun State.",
+    "sector": "Manufacturing",
+    "employment_estimate": 20000,
+    "nigeria_unique": true,
+    "aliases": ["adire designer", "batik maker", "tie-dye artisan"]
+  },
+  {
+    "title": "Scaffolder",
+    "description": "Erects and dismantles scaffolding for construction and maintenance projects. Works on high-rise buildings and industrial sites.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["scaffold erector", "scaffolding worker"]
+  },
+  {
+    "title": "POP Installer",
+    "description": "Installs plaster of Paris (POP) ceiling designs in homes and offices. A finishing trade that has become standard in Nigerian construction.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 100000,
+    "nigeria_unique": true,
+    "aliases": ["POP ceiling installer", "ceiling designer", "screeder"]
+  },
+  {
+    "title": "Nurse Aide",
+    "description": "Assists nurses with basic patient care duties in hospitals and clinics. Provides support with bathing, feeding, and mobility.",
+    "sector": "Healthcare",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": ["nursing assistant", "patient care assistant", "ward attendant"]
+  },
+  {
+    "title": "Laboratory Technician",
+    "description": "Performs routine laboratory tests and maintains lab equipment. Works in hospital labs, diagnostic centres, and research facilities.",
+    "sector": "Healthcare",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": ["lab technician", "lab assistant"]
+  },
+  {
+    "title": "Speech Therapist",
+    "description": "Diagnoses and treats speech and language disorders. A scarce but growing healthcare specialty in Nigeria.",
+    "sector": "Healthcare",
+    "employment_estimate": 2000,
+    "nigeria_unique": false,
+    "aliases": ["speech pathologist", "language therapist"]
+  },
+  {
+    "title": "Occupational Therapist",
+    "description": "Helps patients develop or recover daily living and work skills after injury or illness. Works in rehabilitation centres and hospitals.",
+    "sector": "Healthcare",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": ["OT", "rehab therapist"]
+  },
+  {
+    "title": "Auto Spare Parts Dealer",
+    "description": "Sells vehicle spare parts from shops concentrated in auto markets like Ladipo and Nnewi. Serves mechanics and car owners nationwide.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": ["spare parts seller", "motor parts dealer", "Ladipo seller"]
+  },
+  {
+    "title": "Phone Accessories Seller",
+    "description": "Sells phone cases, chargers, earphones, and accessories. Found in every market, mall, and street corner in Nigerian cities.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": ["GSM accessories seller", "phone vendor"]
+  },
+  {
+    "title": "Forex Analyst",
+    "description": "Analyses foreign exchange markets and provides trading recommendations. Works in banks, forex bureaux, and as independent traders.",
+    "sector": "Financial Services",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": ["forex trader", "currency analyst"]
+  },
+  {
+    "title": "Compliance Officer",
+    "description": "Ensures organisations comply with regulations and internal policies. Works in banks, fintech companies, and regulated industries.",
+    "sector": "Financial Services",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": ["regulatory compliance officer", "AML officer"]
+  },
+  {
+    "title": "Diesel Supplier",
+    "description": "Supplies diesel fuel to businesses, factories, and generator users. A critical supply chain role given Nigeria's dependence on diesel generators.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": ["AGO supplier", "diesel distributor"]
+  },
+  {
+    "title": "Wheelbarrow Pusher",
+    "description": "Transports goods using a wheelbarrow in markets and construction sites. One of the most physically demanding informal occupations.",
+    "sector": "Transportation",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": ["wheelbarrow boy", "truck pusher", "barrow boy"]
+  },
+  {
+    "title": "Car Wash Operator",
+    "description": "Washes and details vehicles at car wash stations. A common small business in Nigerian urban areas.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": ["car washer", "auto detailer"]
+  },
+  {
+    "title": "Panel Beater",
+    "description": "Repairs damaged vehicle body panels and restores cars after accidents. Works in mechanic villages and auto repair clusters.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": ["auto body repairer", "body work specialist"]
+  },
+  {
+    "title": "Spray Painter (Auto)",
+    "description": "Repaints vehicles after body repairs or for colour changes. Works alongside panel beaters in auto repair workshops.",
+    "sector": "Transportation",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": ["auto painter", "car painter"]
+  }
+]
