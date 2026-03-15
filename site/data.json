@@ -1,0 +1,3780 @@
+[
+  {
+    "id": "smallholder-farmer",
+    "title": "Smallholder Farmer",
+    "score": 1,
+    "rationale": "This is about as hands-in-the-dirt as it gets. You're planting cassava, tending yams, reading the weather with your own eyes. AI might eventually help with crop advice via phone apps, but the daily reality of smallholder farming in Nigeria is pure physical labor.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 12000000,
+    "nigeria_unique": false,
+    "aliases": [
+      "subsistence farmer",
+      "peasant farmer"
+    ]
+  },
+  {
+    "id": "livestock-farmer",
+    "title": "Livestock Farmer",
+    "score": 1,
+    "rationale": "You're out there with the cattle and goats every single day — feeding them, watching for disease, moving them to graze. AI could theoretically help with livestock health monitoring, but for the average Nigerian herder, the work is overwhelmingly physical and traditional.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 4000000,
+    "nigeria_unique": false,
+    "aliases": [
+      "animal farmer",
+      "rancher",
+      "cattle rearer"
+    ]
+  },
+  {
+    "id": "fish-farmer",
+    "title": "Fish Farmer",
+    "score": 2,
+    "rationale": "Catfish farming means managing ponds, feeding fish, and monitoring water quality — all pretty hands-on. AI could help optimize feeding schedules or predict harvest times, but you still need someone physically at the pond every day. The peripheral planning tasks get a small AI boost.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 800000,
+    "nigeria_unique": false,
+    "aliases": [
+      "aquaculturist",
+      "catfish farmer",
+      "pond farmer"
+    ]
+  },
+  {
+    "id": "agricultural-extension-worker",
+    "title": "Agricultural Extension Worker",
+    "score": 4,
+    "rationale": "This is interesting because it's half knowledge work and half fieldwork. You're advising farmers, which means processing information about best practices, pest management, and soil health — AI can definitely help generate those recommendations. But you still have to physically visit farms and build trust face-to-face.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "agric extension officer",
+      "farm advisor"
+    ]
+  },
+  {
+    "id": "palm-oil-processor",
+    "title": "Palm Oil Processor",
+    "score": 1,
+    "rationale": "Operating a palm oil mill is pure physical processing — boiling palm fruits, pressing oil, separating kernels. This is manual, messy, hands-on work in southern Nigeria. AI has essentially zero impact on how you run a small-scale mill.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 600000,
+    "nigeria_unique": true,
+    "aliases": [
+      "palm oil miller",
+      "palm oil producer"
+    ]
+  },
+  {
+    "id": "cocoa-farmer",
+    "title": "Cocoa Farmer",
+    "score": 1,
+    "rationale": "Growing cocoa is seasonal, physical farm work — pruning, harvesting pods, fermenting beans. The Nigerian cocoa farmer is out in the field with a cutlass, not a computer. AI might help agricultural agencies advise farmers, but the farmer's own work stays untouched.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "cocoa grower",
+      "cocoa plantation worker"
+    ]
+  },
+  {
+    "id": "pepper-grinder",
+    "title": "Pepper Grinder",
+    "score": 0,
+    "rationale": "You're literally standing at a grinding machine in the market processing peppers and tomatoes for customers. This is one of the most physical, hands-on, no-digital-anything jobs in Nigeria. AI has absolutely zero relevance here.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": [
+      "ata grinder",
+      "pepper mill operator",
+      "grinding machine operator"
+    ]
+  },
+  {
+    "id": "irrigation-technician",
+    "title": "Irrigation Technician",
+    "score": 2,
+    "rationale": "You're physically installing pipes, pumps, and sprinkler systems on farms. AI could help with system design or water scheduling optimization, but the actual work is digging trenches and connecting equipment. The hands-on nature creates a strong barrier.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "irrigation engineer",
+      "water system technician"
+    ]
+  },
+  {
+    "id": "agronomist",
+    "title": "Agronomist",
+    "score": 5,
+    "rationale": "Now here's where it gets interesting — agronomists do a lot of data analysis, soil testing interpretation, and research synthesis. AI is already helping with satellite imagery analysis and crop modeling. But the fieldwork component — visiting farms, taking samples, understanding local conditions — keeps it from going higher.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "crop scientist",
+      "agricultural scientist"
+    ]
+  },
+  {
+    "id": "tractor-operator",
+    "title": "Tractor Operator",
+    "score": 1,
+    "rationale": "You're driving a tractor across a field. That's it. Autonomous farming equipment exists in theory but is nowhere near Nigerian farms. This is physical, skilled machine operation that AI won't touch for a very long time in this context.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "tractor driver",
+      "farm equipment operator"
+    ]
+  },
+  {
+    "id": "veterinarian",
+    "title": "Veterinarian",
+    "score": 3,
+    "rationale": "A vet in Nigeria physically examines animals, performs surgeries, and visits farms. AI could help with diagnostic support — analyzing symptoms and suggesting treatments — but you still need hands and eyes on the animal. The knowledge component gets some AI assistance, but the physical exam is irreplaceable.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 12000,
+    "nigeria_unique": false,
+    "aliases": [
+      "vet",
+      "animal doctor"
+    ]
+  },
+  {
+    "id": "poultry-farmer",
+    "title": "Poultry Farmer",
+    "score": 2,
+    "rationale": "Running a poultry farm means feeding birds, cleaning pens, monitoring health, and managing inventory. AI could help optimize feed ratios or predict disease outbreaks, but 90% of the work is physical daily management. Most Nigerian poultry farmers aren't using any digital tools yet.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 1500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "chicken farmer",
+      "egg producer"
+    ]
+  },
+  {
+    "id": "cassava-processor",
+    "title": "Cassava Processor",
+    "score": 1,
+    "rationale": "Processing cassava into garri involves peeling, grating, pressing, and frying — all extremely physical steps. Whether it's a small village operation or a medium-scale factory, this is manual labor. AI has essentially no touchpoint with this work in Nigeria.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 900000,
+    "nigeria_unique": true,
+    "aliases": [
+      "garri processor",
+      "cassava miller"
+    ]
+  },
+  {
+    "id": "agricultural-produce-buyer",
+    "title": "Agricultural Produce Buyer",
+    "score": 2,
+    "rationale": "You're physically traveling to rural areas, inspecting produce quality, negotiating prices face-to-face with farmers. AI could help with price tracking or route optimization via apps, but the core of this job is relationships, physical presence, and street-smart negotiation in local markets.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 400000,
+    "nigeria_unique": true,
+    "aliases": [
+      "produce aggregator",
+      "farm produce dealer",
+      "offtaker"
+    ]
+  },
+  {
+    "id": "bricklayer",
+    "title": "Bricklayer",
+    "score": 0,
+    "rationale": "You're laying blocks in the sun, mixing cement, and building walls by hand. Construction robots don't exist in Nigeria. This is pure physical skilled labor, and AI has absolutely no impact on how a Nigerian bricklayer does their job today or anytime soon.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 1200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "mason",
+      "block layer"
+    ]
+  },
+  {
+    "id": "carpenter",
+    "title": "Carpenter",
+    "score": 1,
+    "rationale": "Cutting wood, building roof trusses, installing doors — all done by hand and power tools. AI has no real role here. The most tech a Nigerian carpenter might use is a YouTube video for a new technique, but the actual work is completely manual.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 800000,
+    "nigeria_unique": false,
+    "aliases": [
+      "woodworker",
+      "joiner"
+    ]
+  },
+  {
+    "id": "electrician",
+    "title": "Electrician",
+    "score": 2,
+    "rationale": "Wiring a house, installing generators, setting up inverters — this is all hands-on technical work. AI might help with system design calculations or troubleshooting guides, but you need someone physically pulling cables and connecting circuits. The minor knowledge-assist keeps it from being a zero.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 600000,
+    "nigeria_unique": false,
+    "aliases": [
+      "electrical technician",
+      "wireman"
+    ]
+  },
+  {
+    "id": "plumber",
+    "title": "Plumber",
+    "score": 1,
+    "rationale": "Plumbing in Nigeria means physically cutting pipes, installing tanks, and fixing leaks. It's crawling under sinks and running pipes through walls. AI has virtually no impact on this work — you need a human with tools and know-how on-site.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": [
+      "pipe fitter",
+      "water technician"
+    ]
+  },
+  {
+    "id": "welder",
+    "title": "Welder",
+    "score": 0,
+    "rationale": "Welding is about as physical as skilled trades get — you're joining metal with fire and sparks. In Nigerian fabrication workshops, this is entirely manual craftsmanship. AI has zero relevance to holding a welding torch and creating clean joints.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "fabricator",
+      "metal joiner"
+    ]
+  },
+  {
+    "id": "painter",
+    "title": "Painter",
+    "score": 0,
+    "rationale": "House painting is rolling paint on walls and cutting clean edges. It's physical, requires being on-site, and involves zero digital work. AI can't paint a house in Nigeria or anywhere else — this job is fully insulated from AI impact.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 350000,
+    "nigeria_unique": false,
+    "aliases": [
+      "house painter",
+      "decorator"
+    ]
+  },
+  {
+    "id": "tiler",
+    "title": "Tiler",
+    "score": 0,
+    "rationale": "Installing tiles is precise physical work — cutting, laying, grouting, leveling. You need steady hands and an eye for alignment. This is completely manual craftsmanship that AI has no way of touching. The Nigerian tiler's job is as AI-proof as it gets.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "tile installer",
+      "tile setter"
+    ]
+  },
+  {
+    "id": "civil-engineer",
+    "title": "Civil Engineer",
+    "score": 5,
+    "rationale": "Civil engineers do a lot of calculation, design, and planning work that AI tools are getting good at — structural analysis, cost estimation, AutoCAD work. But in Nigeria, the role also involves heavy site supervision, dealing with contractors, and navigating approval processes. It's a solid mix of desk work and fieldwork.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "structural engineer",
+      "construction engineer"
+    ]
+  },
+  {
+    "id": "architect",
+    "title": "Architect",
+    "score": 6,
+    "rationale": "Architecture is increasingly digital — design software, 3D rendering, building modeling. AI tools like generative design can already draft floor plans and visualize spaces. But Nigerian architects still spend significant time on site inspections, client meetings, and navigating building approval processes that require personal presence.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": [
+      "building designer",
+      "architectural designer"
+    ]
+  },
+  {
+    "id": "quantity-surveyor",
+    "title": "Quantity Surveyor",
+    "score": 7,
+    "rationale": "QS work is heavily document and spreadsheet-based — measuring quantities, estimating costs, preparing bills of quantities. AI can accelerate most of this data-heavy work significantly. You still need site visits to verify measurements, but the core number-crunching and report writing is very AI-assistable.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "QS",
+      "cost estimator",
+      "construction cost manager"
+    ]
+  },
+  {
+    "id": "borehole-driller",
+    "title": "Borehole Driller",
+    "score": 1,
+    "rationale": "You're operating heavy drilling equipment to punch through rock and reach underground water. This is entirely physical, on-site work. AI might help a geologist advise where to drill, but the driller's actual job is pure machinery operation. No AI impact.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": [
+      "well driller",
+      "water borehole technician"
+    ]
+  },
+  {
+    "id": "aluminium-fabricator",
+    "title": "Aluminium Fabricator",
+    "score": 1,
+    "rationale": "Cutting, bending, and installing aluminium frames for doors and windows is completely hands-on workshop and site work. You're measuring, cutting profiles, and assembling on location. AI has no role in this physical fabrication trade in Nigeria.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": [
+      "aluminium worker",
+      "aluminium installer"
+    ]
+  },
+  {
+    "id": "construction-labourer",
+    "title": "Construction Labourer",
+    "score": 0,
+    "rationale": "Carrying cement, digging foundations, mixing mortar — this is unskilled physical labor at its most basic. AI cannot carry a bag of cement up three flights of stairs. This job is completely immune to AI disruption.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 2000000,
+    "nigeria_unique": false,
+    "aliases": [
+      "site labourer",
+      "building labourer",
+      "iron bender helper"
+    ]
+  },
+  {
+    "id": "iron-bender",
+    "title": "Iron Bender",
+    "score": 0,
+    "rationale": "Cutting and bending reinforcement steel bars is intense physical work done at construction sites across Nigeria. You need muscle, skill with tools, and understanding of structural plans. AI has absolutely zero impact on this trade.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": [
+      "rod bender",
+      "steel fixer",
+      "rebar worker"
+    ]
+  },
+  {
+    "id": "surveyor",
+    "title": "Surveyor",
+    "score": 4,
+    "rationale": "Land surveying is a mix — you need physical fieldwork with equipment, but the data processing, mapping, and documentation is increasingly digital. AI and GPS tools are already making the computation side faster, but someone still needs to physically walk the land and operate instruments in Nigerian terrain.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "land surveyor",
+      "geospatial surveyor"
+    ]
+  },
+  {
+    "id": "primary-school-teacher",
+    "title": "Primary School Teacher",
+    "score": 4,
+    "rationale": "Teaching young children is fundamentally about human connection — managing a classroom, keeping kids engaged, and building foundational skills. AI can help with lesson planning and generating worksheets, but Nigerian primary schools often lack reliable internet, and little children need a real person in front of them.",
+    "sector": "Education",
+    "employment_estimate": 1200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "elementary teacher",
+      "class teacher"
+    ]
+  },
+  {
+    "id": "secondary-school-teacher",
+    "title": "Secondary School Teacher",
+    "score": 5,
+    "rationale": "Secondary teaching involves more content delivery and exam prep where AI can genuinely help — creating lesson notes, generating practice questions for WAEC and NECO, and explaining concepts. But classroom management, motivation, and the physical presence of a teacher remain essential. AI is a useful assistant here.",
+    "sector": "Education",
+    "employment_estimate": 800000,
+    "nigeria_unique": false,
+    "aliases": [
+      "high school teacher",
+      "subject teacher"
+    ]
+  },
+  {
+    "id": "university-lecturer",
+    "title": "University Lecturer",
+    "score": 6,
+    "rationale": "Lecturers do research, write papers, prepare course materials, and grade assignments — all areas where AI is already making a difference. AI can help draft research, create lecture content, and even assist with grading. But the classroom authority, mentorship, and institutional navigation still need a human.",
+    "sector": "Education",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "professor",
+      "academic",
+      "don"
+    ]
+  },
+  {
+    "id": "nysc-corp-member",
+    "title": "NYSC Corp Member",
+    "score": 3,
+    "rationale": "Corp members get deployed to various roles — teaching, admin, healthcare — many of which are physical or interpersonal. The service year is fundamentally about being physically present in a community. AI might help with specific assigned tasks, but the program itself is about human service and integration.",
+    "sector": "Education",
+    "employment_estimate": 350000,
+    "nigeria_unique": true,
+    "aliases": [
+      "corper",
+      "youth corper",
+      "NYSC member"
+    ]
+  },
+  {
+    "id": "school-administrator",
+    "title": "School Administrator",
+    "score": 5,
+    "rationale": "School administration involves scheduling, record-keeping, admissions processing, and compliance documentation — tasks AI can streamline. But it also requires managing staff, handling parents, and making judgment calls that need a human. The administrative paperwork side is definitely AI-assistable.",
+    "sector": "Education",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "school principal",
+      "headmaster",
+      "headmistress"
+    ]
+  },
+  {
+    "id": "lesson-teacher",
+    "title": "Lesson Teacher",
+    "score": 5,
+    "rationale": "Private tutoring in Nigeria is about personal attention and adapting to each student's weaknesses. AI tutoring tools are getting good, and students can already use ChatGPT for homework help. But Nigerian parents pay for the accountability and personal coaching a human tutor provides. AI is both a tool for tutors and a mild competitor.",
+    "sector": "Education",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "home tutor",
+      "private tutor",
+      "extra lesson teacher"
+    ]
+  },
+  {
+    "id": "nursery-school-teacher",
+    "title": "Nursery School Teacher",
+    "score": 2,
+    "rationale": "Teaching toddlers is almost entirely about physical care, emotional support, and play-based learning. You're wiping noses, managing tantrums, and singing songs. AI has essentially no role in the day-to-day work of a Nigerian creche teacher. Little children need human warmth, period.",
+    "sector": "Education",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": [
+      "early childhood educator",
+      "creche teacher",
+      "kindergarten teacher"
+    ]
+  },
+  {
+    "id": "vocational-trainer",
+    "title": "Vocational Trainer",
+    "score": 3,
+    "rationale": "Vocational training is hands-on by definition — you're teaching someone to weld, sew, or wire a building. AI could help with curriculum development or theory portions, but the core skill transfer requires physical demonstration and practice. The physical teaching component is the whole point.",
+    "sector": "Education",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "technical instructor",
+      "skills trainer"
+    ]
+  },
+  {
+    "id": "education-consultant",
+    "title": "Education Consultant",
+    "score": 7,
+    "rationale": "Education consulting is almost entirely knowledge work — researching schools, understanding admission requirements, advising on career paths, and processing applications. AI can already do most of the research and even draft application materials. The human value is in relationships and trust, but AI makes the research side much faster.",
+    "sector": "Education",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "education advisor",
+      "admissions consultant"
+    ]
+  },
+  {
+    "id": "librarian",
+    "title": "Librarian",
+    "score": 6,
+    "rationale": "Librarians manage information — cataloging, searching, recommending resources, and helping with research queries. AI is essentially built for information management and retrieval. Nigerian librarians still need to physically manage book collections, but the knowledge-assistance part of the job is highly AI-automatable.",
+    "sector": "Education",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "library officer",
+      "information specialist"
+    ]
+  },
+  {
+    "id": "jambwaec-exam-coordinator",
+    "title": "JAMB/WAEC Exam Coordinator",
+    "score": 3,
+    "rationale": "Exam coordination is mostly logistical and physical — setting up venues, distributing papers, supervising candidates, and managing security of exam materials. The scheduling and record-keeping side could get AI help, but the core job is physical presence and supervision on exam day. You can't remotely proctor JAMB.",
+    "sector": "Education",
+    "employment_estimate": 25000,
+    "nigeria_unique": true,
+    "aliases": [
+      "exam officer",
+      "examination supervisor"
+    ]
+  },
+  {
+    "id": "bank-teller",
+    "title": "Bank Teller",
+    "score": 8,
+    "rationale": "This is the big one. Bank teller work is almost entirely routine transaction processing — deposits, withdrawals, transfers. Mobile banking, ATMs, and fintech apps are already replacing this role in Nigeria. AI-powered banking chatbots handle the customer service side too. The physical branch is becoming less necessary every year.",
+    "sector": "Financial Services",
+    "employment_estimate": 120000,
+    "nigeria_unique": false,
+    "aliases": [
+      "banker",
+      "cashier",
+      "bank cashier"
+    ]
+  },
+  {
+    "id": "pos-agent",
+    "title": "POS Agent",
+    "score": 3,
+    "rationale": "POS agents exist precisely because of gaps in digital banking infrastructure — people need physical cash access in their neighborhoods. The job is handling cash and processing transactions face-to-face. Ironically, as digital payments improve (which AI helps with), the need for POS agents could decline. But for now, it's very much a physical, trust-based service.",
+    "sector": "Financial Services",
+    "employment_estimate": 1200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "POS operator",
+      "mobile money agent"
+    ]
+  },
+  {
+    "id": "accountant",
+    "title": "Accountant",
+    "score": 7,
+    "rationale": "Accounting is heavily data-driven — bookkeeping, financial statements, tax calculations. AI tools are already automating journal entries, reconciliation, and even basic tax filing. Nigerian accountants still need to interpret regulations and advise clients, but the core number-crunching is squarely in AI territory.",
+    "sector": "Financial Services",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "bookkeeper",
+      "chartered accountant"
+    ]
+  },
+  {
+    "id": "auditor",
+    "title": "Auditor",
+    "score": 7,
+    "rationale": "Auditing involves reviewing financial documents, checking compliance, and identifying discrepancies — all tasks that AI excels at pattern-matching on. AI can scan through thousands of transactions faster than any human. But the judgment calls, client interactions, and regulatory interpretation still need a human auditor.",
+    "sector": "Financial Services",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": [
+      "internal auditor",
+      "external auditor",
+      "financial examiner"
+    ]
+  },
+  {
+    "id": "insurance-agent",
+    "title": "Insurance Agent",
+    "score": 6,
+    "rationale": "Insurance sales involves explaining policies, assessing client needs, and processing claims — a mix of interpersonal and documentation work. AI chatbots can already explain policy options and process claims. But in Nigeria, insurance sales is heavily relationship-driven, and trust matters a lot.",
+    "sector": "Financial Services",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "insurance broker",
+      "insurance sales agent"
+    ]
+  },
+  {
+    "id": "microfinance-loan-officer",
+    "title": "Microfinance Loan Officer",
+    "score": 5,
+    "rationale": "Loan officers assess creditworthiness, visit businesses, and manage relationships with borrowers. AI credit scoring is already disrupting this — fintechs use phone data and transaction history to make lending decisions automatically. But the physical field visits and relationship management in Nigerian communities still matter.",
+    "sector": "Financial Services",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "credit officer",
+      "loan officer",
+      "MFB officer"
+    ]
+  },
+  {
+    "id": "stockbroker",
+    "title": "Stockbroker",
+    "score": 8,
+    "rationale": "Stock trading is already heavily algorithmic globally, and the Nigerian Stock Exchange is no exception. Research, analysis, trade execution — AI handles all of this. The stockbroker's value is increasingly limited to relationship management with high-net-worth clients. The core analytical and transactional work is deeply in AI territory.",
+    "sector": "Financial Services",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "securities dealer",
+      "investment broker"
+    ]
+  },
+  {
+    "id": "financial-analyst",
+    "title": "Financial Analyst",
+    "score": 8,
+    "rationale": "Financial analysis is almost entirely computer-based — building models, analyzing trends, writing reports. AI tools can already generate financial forecasts, summarize earnings data, and flag anomalies. This is a desk job where the core tasks are squarely in AI's sweet spot.",
+    "sector": "Financial Services",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": [
+      "investment analyst",
+      "equity analyst"
+    ]
+  },
+  {
+    "id": "crypto-p2p-trader",
+    "title": "Crypto P2P Trader",
+    "score": 4,
+    "rationale": "Crypto P2P trading in Nigeria is a mix of digital transactions and trust networks. You need to manage rates, verify payments, and handle customer relationships — often via WhatsApp. AI could help with rate monitoring and fraud detection, but the human trust element in P2P trading and the cash-handling side keep this moderate.",
+    "sector": "Financial Services",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "crypto trader",
+      "P2P merchant",
+      "bitcoin trader"
+    ]
+  },
+  {
+    "id": "fintech-agent",
+    "title": "Fintech Agent",
+    "score": 3,
+    "rationale": "Fintech agents are the physical bridge between digital finance and cash-dependent communities. You're onboarding merchants, handling cash, and troubleshooting transactions face-to-face. The job exists because of tech but requires physical presence. As digital adoption grows, the role could shrink, but it's still very hands-on today.",
+    "sector": "Financial Services",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "mobile money agent",
+      "OPay agent",
+      "Moniepoint agent"
+    ]
+  },
+  {
+    "id": "betting-shop-operator",
+    "title": "Betting Shop Operator",
+    "score": 3,
+    "rationale": "Running a betting shop is mainly about operating terminals and handling cash for customers who place bets. The analytical work happens on the platforms, not with the operator. You're mostly facilitating physical transactions and providing a venue. Online betting is growing but hasn't replaced physical shops in Nigeria yet.",
+    "sector": "Financial Services",
+    "employment_estimate": 150000,
+    "nigeria_unique": true,
+    "aliases": [
+      "bet9ja agent",
+      "betting agent",
+      "sports betting operator"
+    ]
+  },
+  {
+    "id": "tax-consultant",
+    "title": "Tax Consultant",
+    "score": 7,
+    "rationale": "Tax consulting is knowledge-intensive — interpreting FIRS regulations, calculating liabilities, filing returns. AI can already handle tax calculations, flag deduction opportunities, and even draft filings. The human edge is in understanding Nigeria's complex regulatory environment and client advisory, but the core work is very AI-assistable.",
+    "sector": "Financial Services",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "tax advisor",
+      "tax practitioner"
+    ]
+  },
+  {
+    "id": "bureau-de-change-operator",
+    "title": "Bureau de Change Operator",
+    "score": 3,
+    "rationale": "BDC operators deal in physical cash — counting notes, verifying authenticity, managing rates. The rate-monitoring could be AI-assisted, but the actual work is handling foreign currency face-to-face at a physical location. The cash-heavy nature of forex in Nigeria keeps this firmly in the physical domain.",
+    "sector": "Financial Services",
+    "employment_estimate": 40000,
+    "nigeria_unique": true,
+    "aliases": [
+      "BDC operator",
+      "forex dealer",
+      "aboki"
+    ]
+  },
+  {
+    "id": "chef",
+    "title": "Chef",
+    "score": 2,
+    "rationale": "Cooking is a deeply physical, sensory craft — tasting, adjusting seasoning, managing heat. AI recipe suggestions exist, but they don't chop onions or fry plantain. In Nigeria's restaurant and hotel kitchens, the work is entirely hands-on. AI might help with menu planning or inventory, but the cooking itself is untouched.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": [
+      "cook",
+      "head cook",
+      "kitchen chef"
+    ]
+  },
+  {
+    "id": "suya-seller",
+    "title": "Suya Seller",
+    "score": 0,
+    "rationale": "The mai suya stands at his grill every evening, seasoning meat, managing charcoal heat, and serving customers. This is one of Nigeria's most iconic and AI-proof jobs. No algorithm is going to replicate the craft of perfect suya — it's pure hands-on skill and street-level hustle.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "suya man",
+      "mai suya",
+      "suya spot operator"
+    ]
+  },
+  {
+    "id": "hotel-manager",
+    "title": "Hotel Manager",
+    "score": 5,
+    "rationale": "Hotel management is a mix of operations, customer service, and administrative work. AI can help with booking optimization, revenue management, and guest communication. But in Nigeria, hotel managers spend a lot of time physically overseeing staff, handling guest complaints in person, and managing on-the-ground operations.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "hospitality manager",
+      "hotel GM"
+    ]
+  },
+  {
+    "id": "waiterwaitress",
+    "title": "Waiter/Waitress",
+    "score": 1,
+    "rationale": "Serving food is completely physical — taking orders, carrying plates, cleaning tables, engaging with customers. Robot waiters exist in some countries but are nowhere near Nigerian restaurants. The interpersonal, physically present nature of this job makes it almost entirely AI-proof.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": [
+      "server",
+      "food attendant"
+    ]
+  },
+  {
+    "id": "caterer",
+    "title": "Caterer",
+    "score": 2,
+    "rationale": "Event catering in Nigeria means cooking for hundreds, transporting food, setting up serving stations, and managing staff at venues. AI could help with menu planning or quantity estimation, but 95% of the work is physical cooking and logistics. Nigerian owambe catering is a hands-on operation.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 350000,
+    "nigeria_unique": false,
+    "aliases": [
+      "event caterer",
+      "outside caterer",
+      "party cook"
+    ]
+  },
+  {
+    "id": "sachet-water-producer",
+    "title": "Sachet Water Producer",
+    "score": 2,
+    "rationale": "Running a pure water factory involves operating sealing machines, quality testing, and managing distribution. It's a manufacturing operation that's heavily physical. AI might help with production scheduling or quality monitoring in larger operations, but most Nigerian sachet water factories run on manual processes.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 400000,
+    "nigeria_unique": true,
+    "aliases": [
+      "pure water factory owner",
+      "sachet water manufacturer"
+    ]
+  },
+  {
+    "id": "pure-water-vendor",
+    "title": "Pure Water Vendor",
+    "score": 0,
+    "rationale": "Walking through traffic in Lagos heat selling sachets of pure water — this is pure physical hustle. No amount of AI technology changes anything about carrying a basin of water on your head and selling to people in traffic. This is completely AI-immune.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 600000,
+    "nigeria_unique": true,
+    "aliases": [
+      "pure water seller",
+      "water hawker",
+      "mai ruwa"
+    ]
+  },
+  {
+    "id": "baker",
+    "title": "Baker",
+    "score": 2,
+    "rationale": "Baking is a physical craft — mixing dough, managing oven temperatures, timing batches. Large commercial bakeries use some automation, but Nigerian bakeries are mostly hands-on operations. AI could help with recipe optimization or inventory management, but the baking itself is physical work.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "bread baker",
+      "pastry maker"
+    ]
+  },
+  {
+    "id": "bartender",
+    "title": "Bartender",
+    "score": 1,
+    "rationale": "Mixing drinks and serving customers at a bar is entirely physical and social. AI cocktail recommendations exist, but the bartender's job is about being behind the counter, managing the atmosphere, and pouring drinks. Nigerian nightlife runs on human energy, not algorithms.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "barman",
+      "barmaid",
+      "mixologist"
+    ]
+  },
+  {
+    "id": "food-vendor",
+    "title": "Food Vendor",
+    "score": 0,
+    "rationale": "Mama Put is cooking rice and stew from 6 AM, serving customers all day from a roadside setup. This is one of Nigeria's most fundamental and AI-proof occupations. The buka runs on physical labor, cooking skill, and community relationships. AI has absolutely no touchpoint here.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 2000000,
+    "nigeria_unique": true,
+    "aliases": [
+      "buka owner",
+      "mama put",
+      "food seller"
+    ]
+  },
+  {
+    "id": "fast-food-restaurant-worker",
+    "title": "Fast Food Restaurant Worker",
+    "score": 2,
+    "rationale": "Fast food work is mainly taking orders, preparing food, and serving customers. Self-service kiosks and ordering apps could reduce some tasks, but in Nigeria, fast food outlets like Chicken Republic still run on human staff. The work is overwhelmingly physical and face-to-face.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": [
+      "fast food attendant",
+      "quick service worker"
+    ]
+  },
+  {
+    "id": "event-planner",
+    "title": "Event Planner",
+    "score": 5,
+    "rationale": "Event planning involves both creative and logistical work — vendor coordination, budgeting, design concepts, and timeline management. AI can help generate ideas, manage budgets, and even create mood boards. But Nigerian events require intense personal coordination, relationship management with vendors, and physical presence on the day.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "event coordinator",
+      "party planner",
+      "wedding planner"
+    ]
+  },
+  {
+    "id": "civil-servant",
+    "title": "Civil Servant",
+    "score": 6,
+    "rationale": "Nigerian civil servants handle a lot of paperwork, documentation, and administrative processes that AI could streamline dramatically. File processing, memo writing, data entry, and regulatory compliance are all AI-friendly tasks. But the bureaucratic culture, interpersonal politics, and physical office presence requirements slow digital transformation.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 2500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "government worker",
+      "public servant",
+      "MDA staff"
+    ]
+  },
+  {
+    "id": "police-officer",
+    "title": "Police Officer",
+    "score": 2,
+    "rationale": "Policing in Nigeria is fundamentally about physical presence — patrolling, responding to incidents, making arrests, manning checkpoints. AI could help with crime analysis or surveillance, but the day-to-day work of a Nigerian police officer is entirely on the ground. The physical and interpersonal nature dominates.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 370000,
+    "nigeria_unique": false,
+    "aliases": [
+      "policeman",
+      "police constable",
+      "NPF officer"
+    ]
+  },
+  {
+    "id": "soldier",
+    "title": "Soldier",
+    "score": 1,
+    "rationale": "Military service is as physical as it gets — patrols, security operations, and combat readiness. AI has applications in military intelligence and drone technology, but the Nigerian soldier's daily reality is boots on the ground. Physical fitness and presence are the entire job.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "military officer",
+      "army personnel"
+    ]
+  },
+  {
+    "id": "immigration-officer",
+    "title": "Immigration Officer",
+    "score": 5,
+    "rationale": "Immigration work involves document verification, passport processing, and border control — tasks where AI pattern recognition could help a lot. Biometric systems and automated gates are already appearing at Nigerian airports. But the officer still needs to make judgment calls and physically manage the border.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "NIS officer",
+      "passport officer"
+    ]
+  },
+  {
+    "id": "customs-officer",
+    "title": "Customs Officer",
+    "score": 4,
+    "rationale": "Customs involves inspecting goods, verifying documents, and assessing duties. AI can help with risk profiling and document verification, but physical inspection of cargo at Nigerian ports requires human presence. The balance between desk work and physical inspection keeps this moderate.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "NCS officer",
+      "customs inspector"
+    ]
+  },
+  {
+    "id": "firefighter",
+    "title": "Firefighter",
+    "score": 1,
+    "rationale": "Fighting fires is pure physical emergency response — you're running into burning buildings with hoses. AI could theoretically help with dispatch optimization or fire prediction, but the actual firefighting work in Nigeria is entirely physical and high-risk. No AI replaces a firefighter.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "fire service officer",
+      "fire brigade"
+    ]
+  },
+  {
+    "id": "diplomat",
+    "title": "Diplomat",
+    "score": 5,
+    "rationale": "Diplomacy involves negotiation, policy analysis, report writing, and relationship management. AI can help with research, translation, and drafting communications, but the core of diplomatic work is human judgment, cultural sensitivity, and personal relationships. It's knowledge work but deeply interpersonal.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "foreign service officer",
+      "ambassador",
+      "consular officer"
+    ]
+  },
+  {
+    "id": "frsc-officer",
+    "title": "FRSC Officer",
+    "score": 2,
+    "rationale": "Road safety officers are physically on the highways — directing traffic, responding to accidents, and checking vehicle documents. AI could help with traffic analysis or automated license plate recognition, but the FRSC officer's job is being physically present on Nigerian roads. Very much a boots-on-the-ground role.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 25000,
+    "nigeria_unique": true,
+    "aliases": [
+      "road safety officer",
+      "road safety marshal"
+    ]
+  },
+  {
+    "id": "inec-official",
+    "title": "INEC Official",
+    "score": 4,
+    "rationale": "Election management involves both administrative planning and physical logistics — voter registration, material distribution, and polling station supervision. AI could improve voter verification and result collation, but Nigerian elections require massive physical coordination and human presence at every polling unit.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 15000,
+    "nigeria_unique": true,
+    "aliases": [
+      "electoral officer",
+      "INEC ad-hoc staff"
+    ]
+  },
+  {
+    "id": "local-government-worker",
+    "title": "Local Government Worker",
+    "score": 4,
+    "rationale": "LGA workers handle a mix of community services, record-keeping, and administrative tasks. The paper-heavy administrative side could benefit from AI, but much of the work involves physical community engagement — sanitation, primary healthcare delivery, and market management. It varies widely by role.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "LGA worker",
+      "council worker"
+    ]
+  },
+  {
+    "id": "agbero",
+    "title": "Agbero",
+    "score": 0,
+    "rationale": "The motor park tout collects money from drivers, manages loading bays, and maintains order through physical presence and street authority. This is one of the most uniquely Nigerian and AI-proof occupations imaginable. The job runs on physical intimidation, negotiation, and street knowledge — no algorithm needed.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "tout",
+      "area boy",
+      "motor park tout"
+    ]
+  },
+  {
+    "id": "doctor",
+    "title": "Doctor",
+    "score": 5,
+    "rationale": "AI is making real inroads in diagnostics — reading scans, suggesting diagnoses, drug interaction checks. Nigerian doctors could use AI as a powerful second opinion. But medicine is still fundamentally about examining patients, building trust, performing procedures, and making complex judgment calls that require human expertise.",
+    "sector": "Healthcare",
+    "employment_estimate": 75000,
+    "nigeria_unique": false,
+    "aliases": [
+      "medical doctor",
+      "physician",
+      "GP"
+    ]
+  },
+  {
+    "id": "nurse",
+    "title": "Nurse",
+    "score": 3,
+    "rationale": "Nursing is primarily physical patient care — administering medication, changing dressings, monitoring vitals, and providing emotional support. AI could help with patient monitoring systems and documentation, but the hands-on bedside care that Nigerian nurses provide daily is irreplaceable human work.",
+    "sector": "Healthcare",
+    "employment_estimate": 180000,
+    "nigeria_unique": false,
+    "aliases": [
+      "registered nurse",
+      "staff nurse",
+      "nursing officer"
+    ]
+  },
+  {
+    "id": "pharmacist",
+    "title": "Pharmacist",
+    "score": 6,
+    "rationale": "Pharmacy involves drug dispensing, interaction checking, and patient counseling — the first two are very AI-friendly. AI can already check drug interactions faster than any human. But Nigerian pharmacists also counsel patients, manage inventory, and provide frontline healthcare advice that requires personal interaction.",
+    "sector": "Healthcare",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "dispensing pharmacist",
+      "clinical pharmacist"
+    ]
+  },
+  {
+    "id": "dentist",
+    "title": "Dentist",
+    "score": 3,
+    "rationale": "Dentistry is highly physical — drilling, filling, extracting, and examining mouths. AI can help with X-ray analysis and treatment planning, but the actual dental procedures require skilled hands in a patient's mouth. Nigeria's dental work is very much a manual craft.",
+    "sector": "Healthcare",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "dental surgeon",
+      "dental doctor"
+    ]
+  },
+  {
+    "id": "medical-laboratory-scientist",
+    "title": "Medical Laboratory Scientist",
+    "score": 6,
+    "rationale": "Lab work is increasingly automated — AI can analyze blood samples, identify cell abnormalities, and flag unusual results faster than humans. Nigerian diagnostic labs are slowly adopting automated analyzers. The sample collection and machine operation are still manual, but the analysis and interpretation side is very AI-friendly.",
+    "sector": "Healthcare",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": [
+      "lab scientist",
+      "medical technologist",
+      "lab tech"
+    ]
+  },
+  {
+    "id": "midwife",
+    "title": "Midwife",
+    "score": 2,
+    "rationale": "Delivering babies is one of the most fundamentally human, physical jobs there is. You're coaching mothers through labor, monitoring vital signs by touch and observation, and handling emergencies. AI could help with risk assessment, but Nigerian midwives work in conditions where human skill and presence is everything.",
+    "sector": "Healthcare",
+    "employment_estimate": 90000,
+    "nigeria_unique": false,
+    "aliases": [
+      "birth attendant",
+      "maternity nurse"
+    ]
+  },
+  {
+    "id": "community-health-extension-worker",
+    "title": "Community Health Extension Worker",
+    "score": 3,
+    "rationale": "CHEWs go into rural communities to deliver basic healthcare — vaccinations, health education, and first-response care. AI could help with diagnostic support via mobile apps, but the job is about physically reaching underserved Nigerians in remote areas. The fieldwork and community trust-building are purely human.",
+    "sector": "Healthcare",
+    "employment_estimate": 60000,
+    "nigeria_unique": true,
+    "aliases": [
+      "CHEW",
+      "community health worker",
+      "health extension worker"
+    ]
+  },
+  {
+    "id": "physiotherapist",
+    "title": "Physiotherapist",
+    "score": 2,
+    "rationale": "Physiotherapy is entirely hands-on — manipulating joints, guiding exercises, assessing movement. AI could help with exercise program design or progress tracking, but the actual therapy requires a trained human physically working with the patient's body. Very little AI can contribute to the core work.",
+    "sector": "Healthcare",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "physical therapist",
+      "rehab specialist"
+    ]
+  },
+  {
+    "id": "radiographer",
+    "title": "Radiographer",
+    "score": 6,
+    "rationale": "This is a split role — operating imaging equipment is physical, but interpreting results is where AI shines. AI can already read X-rays and CT scans with impressive accuracy. Nigerian radiographers will increasingly use AI as a diagnostic aid, even as they continue to physically position patients and operate machines.",
+    "sector": "Healthcare",
+    "employment_estimate": 6000,
+    "nigeria_unique": false,
+    "aliases": [
+      "X-ray technician",
+      "radiology technologist"
+    ]
+  },
+  {
+    "id": "optometrist",
+    "title": "Optometrist",
+    "score": 4,
+    "rationale": "Eye exams involve physical testing with equipment, but the diagnostic interpretation could benefit from AI assistance. AI can already screen for conditions like diabetic retinopathy from retinal images. But Nigerian optometrists still need to physically examine patients and fit corrective lenses.",
+    "sector": "Healthcare",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "eye doctor",
+      "vision specialist"
+    ]
+  },
+  {
+    "id": "patent-medicine-vendor",
+    "title": "Patent Medicine Vendor",
+    "score": 2,
+    "rationale": "The neighborhood chemist in Nigeria sells drugs over the counter, often advising customers on what to take. AI health chatbots could theoretically replace the advice portion, but the physical shop, cash transactions, and community trust make this a very human, in-person role. Most vendors aren't using any digital tools.",
+    "sector": "Healthcare",
+    "employment_estimate": 400000,
+    "nigeria_unique": true,
+    "aliases": [
+      "chemist",
+      "drug seller",
+      "medicine store owner"
+    ]
+  },
+  {
+    "id": "traditional-healer",
+    "title": "Traditional Healer",
+    "score": 0,
+    "rationale": "Traditional healing in Nigeria involves herbal preparations, rituals, and indigenous knowledge passed down through generations. AI has absolutely no intersection with this work. The herbalist's craft is rooted in cultural tradition, spiritual practice, and physical preparation of remedies — fully outside the digital domain.",
+    "sector": "Healthcare",
+    "employment_estimate": 250000,
+    "nigeria_unique": true,
+    "aliases": [
+      "herbalist",
+      "native doctor",
+      "traditional medicine practitioner"
+    ]
+  },
+  {
+    "id": "hospital-administrator",
+    "title": "Hospital Administrator",
+    "score": 6,
+    "rationale": "Hospital administration involves budgeting, scheduling, compliance reporting, and staff management — lots of data and document work. AI can help streamline patient records, optimize scheduling, and generate reports. But managing a Nigerian hospital also requires navigating complex interpersonal and institutional dynamics in person.",
+    "sector": "Healthcare",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "medical director",
+      "hospital manager",
+      "health administrator"
+    ]
+  },
+  {
+    "id": "public-health-officer",
+    "title": "Public Health Officer",
+    "score": 6,
+    "rationale": "Public health work involves disease surveillance, data analysis, program planning, and report writing — all heavily knowledge-based. AI excels at epidemiological modeling and data analysis. But the fieldwork component — community engagement, outbreak response, and coordination with local authorities — still needs humans on the ground.",
+    "sector": "Healthcare",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "epidemiologist",
+      "disease surveillance officer"
+    ]
+  },
+  {
+    "id": "software-developer",
+    "title": "Software Developer",
+    "score": 9,
+    "rationale": "This is ground zero for AI impact. AI coding assistants already write significant chunks of code, debug issues, and generate entire features. Nigerian developers using tools like GitHub Copilot or Claude are seeing massive productivity gains. The entire job is computer-based, and AI is improving at it rapidly. Only the architecture and complex problem-solving keep it from a 10.",
+    "sector": "Information Technology",
+    "employment_estimate": 120000,
+    "nigeria_unique": false,
+    "aliases": [
+      "programmer",
+      "coder",
+      "software engineer"
+    ]
+  },
+  {
+    "id": "web-developer",
+    "title": "Web Developer",
+    "score": 9,
+    "rationale": "Web development is almost entirely AI-assistable now. AI can generate HTML, CSS, JavaScript, and even full-stack applications. Nigerian web developers who adopt AI tools can build sites dramatically faster. The creative and client-facing parts still need humans, but the core coding work is deeply in AI territory.",
+    "sector": "Information Technology",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "web designer",
+      "frontend developer",
+      "full stack developer"
+    ]
+  },
+  {
+    "id": "mobile-app-developer",
+    "title": "Mobile App Developer",
+    "score": 9,
+    "rationale": "Building mobile apps is entirely computer-based work, and AI can now generate UI components, write business logic, and even debug platform-specific issues. Nigerian mobile developers working on fintech or logistics apps are already using AI tools daily. The complex architecture decisions still need human judgment.",
+    "sector": "Information Technology",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": [
+      "app developer",
+      "iOS developer",
+      "Android developer"
+    ]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "score": 9,
+    "rationale": "Data analysis is basically what AI was built for — processing datasets, finding patterns, generating visualizations, writing reports. Nigerian data analysts in banking and telecom can use AI to do in minutes what used to take hours. The business context and stakeholder communication keep it from being a 10.",
+    "sector": "Information Technology",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "data scientist",
+      "business analyst",
+      "BI analyst"
+    ]
+  },
+  {
+    "id": "cybersecurity-analyst",
+    "title": "Cybersecurity Analyst",
+    "score": 7,
+    "rationale": "Cybersecurity involves monitoring systems, analyzing threats, and responding to incidents — all heavily digital. AI is already central to threat detection and response. But cybersecurity also requires creative thinking about novel attack vectors and human judgment about risk — areas where AI assists but doesn't replace.",
+    "sector": "Information Technology",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "security analyst",
+      "information security specialist",
+      "ethical hacker"
+    ]
+  },
+  {
+    "id": "it-support-specialist",
+    "title": "IT Support Specialist",
+    "score": 6,
+    "rationale": "IT support involves troubleshooting hardware and software issues — a mix of physical repair and knowledge work. AI chatbots already handle many support tickets, and diagnostic tools can identify issues faster. But in Nigeria, especially at places like Computer Village, the physical repair and face-to-face troubleshooting still matter a lot.",
+    "sector": "Information Technology",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "IT technician",
+      "help desk",
+      "tech support"
+    ]
+  },
+  {
+    "id": "network-engineer",
+    "title": "Network Engineer",
+    "score": 5,
+    "rationale": "Network engineering involves both physical infrastructure work — running cables, configuring routers — and digital configuration and monitoring. AI helps with network monitoring and anomaly detection, but Nigerian network engineers still need to physically install and maintain equipment, especially in areas with challenging infrastructure.",
+    "sector": "Information Technology",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "network administrator",
+      "network specialist"
+    ]
+  },
+  {
+    "id": "database-administrator",
+    "title": "Database Administrator",
+    "score": 8,
+    "rationale": "Database work is entirely computer-based — performance tuning, query optimization, backup management, security configuration. AI can already write SQL queries, optimize database performance, and predict capacity needs. Nigerian DBAs at banks and telecoms will find AI increasingly doing the routine parts of their job.",
+    "sector": "Information Technology",
+    "employment_estimate": 12000,
+    "nigeria_unique": false,
+    "aliases": [
+      "DBA",
+      "database engineer"
+    ]
+  },
+  {
+    "id": "uiux-designer",
+    "title": "UI/UX Designer",
+    "score": 8,
+    "rationale": "Design is going through a massive AI transformation. AI can generate wireframes, create mockups, conduct usability analysis, and even produce design systems. Nigerian product designers in startups are already using AI design tools. The creative vision and user empathy still need humans, but the production work is highly automatable.",
+    "sector": "Information Technology",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "product designer",
+      "UX researcher",
+      "interface designer"
+    ]
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "score": 8,
+    "rationale": "DevOps is entirely digital — managing cloud infrastructure, writing automation scripts, configuring CI/CD pipelines. AI can already generate infrastructure-as-code, debug deployment issues, and optimize cloud costs. Nigerian DevOps engineers at tech companies are among the most AI-assisted professionals already.",
+    "sector": "Information Technology",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "cloud engineer",
+      "site reliability engineer",
+      "SRE"
+    ]
+  },
+  {
+    "id": "product-manager",
+    "title": "Product Manager",
+    "score": 7,
+    "rationale": "Product management involves market research, writing specs, analyzing metrics, and coordinating teams — mostly knowledge work done on computers. AI can help with user research synthesis, writing PRDs, and analyzing product data. But the stakeholder management and strategic decision-making remain deeply human.",
+    "sector": "Information Technology",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "PM",
+      "product owner"
+    ]
+  },
+  {
+    "id": "scrum-master",
+    "title": "Scrum Master",
+    "score": 7,
+    "rationale": "Scrum mastering is about facilitation, process optimization, and team dynamics — knowledge work that's partly interpersonal. AI can help track metrics, generate reports, and even suggest process improvements. But the human facilitation and team coaching aspects require emotional intelligence that AI doesn't have.",
+    "sector": "Information Technology",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "agile coach",
+      "agile facilitator"
+    ]
+  },
+  {
+    "id": "computer-village-technician",
+    "title": "Computer Village Technician",
+    "score": 2,
+    "rationale": "Phone and laptop repair at Computer Village is hands-on hardware work — opening devices, replacing screens, soldering components. AI diagnostic tools might help identify issues, but the actual repair requires skilled hands and physical tools. This is tech-adjacent but fundamentally a manual trade.",
+    "sector": "Information Technology",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "phone repairer",
+      "laptop engineer",
+      "gadget technician"
+    ]
+  },
+  {
+    "id": "aimachine-learning-engineer",
+    "title": "AI/Machine Learning Engineer",
+    "score": 8,
+    "rationale": "This is meta — AI engineers build AI, and AI tools are increasingly helping build AI. AutoML, AI-assisted model development, and code generation all accelerate this work. Nigerian ML engineers at fintechs use AI tools extensively. The research creativity and novel architecture design still need humans, but the implementation is heavily AI-assisted.",
+    "sector": "Information Technology",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "ML engineer",
+      "AI developer",
+      "data engineer"
+    ]
+  },
+  {
+    "id": "lawyer",
+    "title": "Lawyer",
+    "score": 6,
+    "rationale": "Legal work involves research, document drafting, case analysis, and court appearances. AI is excellent at legal research and document review — Nigerian lawyers can use AI to find case precedents much faster. But courtroom advocacy, client counseling, and navigating Nigeria's legal system require human judgment and presence.",
+    "sector": "Legal Services",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "barrister",
+      "solicitor",
+      "legal practitioner"
+    ]
+  },
+  {
+    "id": "judge",
+    "title": "Judge",
+    "score": 4,
+    "rationale": "Judging requires weighing evidence, interpreting law, and exercising human judgment — things AI can inform but not replace. AI could help with case law research and precedent analysis, but the actual decision-making, courtroom management, and moral authority of a Nigerian judge are fundamentally human. The interpersonal and authority aspects are irreplaceable.",
+    "sector": "Legal Services",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "magistrate",
+      "justice",
+      "judicial officer"
+    ]
+  },
+  {
+    "id": "legal-secretary",
+    "title": "Legal Secretary",
+    "score": 8,
+    "rationale": "Legal secretarial work is almost entirely document processing — typing briefs, filing documents, managing correspondence, scheduling. AI can automate document drafting, transcription, and case file management. This is routine administrative work that's squarely in AI's capability zone.",
+    "sector": "Legal Services",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "legal assistant",
+      "paralegal assistant"
+    ]
+  },
+  {
+    "id": "notary-public",
+    "title": "Notary Public",
+    "score": 4,
+    "rationale": "Notarization requires physical presence, identity verification, and a legal stamp of authority. AI can't witness a signature or administer an oath. The document preparation side is AI-assistable, but the core function is being a trusted physical witness. Nigerian notarial work is inherently in-person.",
+    "sector": "Legal Services",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "notary",
+      "commissioner for oaths"
+    ]
+  },
+  {
+    "id": "company-secretary",
+    "title": "Company Secretary",
+    "score": 7,
+    "rationale": "Corporate governance work involves preparing board minutes, ensuring regulatory compliance, filing returns with CAC, and managing corporate records. Most of this is document-heavy knowledge work that AI can accelerate. But the advisory role and board-level interpersonal dynamics still need human judgment.",
+    "sector": "Legal Services",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "corporate secretary",
+      "governance officer"
+    ]
+  },
+  {
+    "id": "human-rights-lawyer",
+    "title": "Human Rights Lawyer",
+    "score": 5,
+    "rationale": "Human rights law involves research, case building, court advocacy, and community engagement. AI helps with legal research and document preparation, but the advocacy, passion, and courtroom presence that drive human rights work in Nigeria are deeply personal. This is purpose-driven work that's partly knowledge-based but fundamentally human.",
+    "sector": "Legal Services",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "civil liberties lawyer",
+      "rights advocate"
+    ]
+  },
+  {
+    "id": "intellectual-property-lawyer",
+    "title": "Intellectual Property Lawyer",
+    "score": 7,
+    "rationale": "IP law is heavily research and documentation-based — patent searches, trademark registration, licensing agreements. AI can already conduct comprehensive prior art searches and draft IP filings much faster than humans. Nigerian IP lawyers will find AI increasingly useful as the creative industry grows, though strategic advice remains human.",
+    "sector": "Legal Services",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "IP lawyer",
+      "trademark attorney",
+      "patent lawyer"
+    ]
+  },
+  {
+    "id": "factory-worker",
+    "title": "Factory Worker",
+    "score": 2,
+    "rationale": "Factory work in Nigeria is largely manual — operating machines, assembling products, loading goods. Industrial automation exists but is limited in most Nigerian factories. AI-powered robotics is still far from Nigeria's manufacturing reality. The physical, repetitive nature of the work creates a natural barrier.",
+    "sector": "Manufacturing",
+    "employment_estimate": 1500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "production worker",
+      "plant operator",
+      "assembly line worker"
+    ]
+  },
+  {
+    "id": "quality-control-inspector",
+    "title": "Quality Control Inspector",
+    "score": 5,
+    "rationale": "QC involves both physical inspection and data analysis. AI-powered visual inspection systems can spot defects faster than human eyes. Nigerian factories are slowly adopting quality management software. But the physical handling, random sampling, and judgment calls about product quality still need people on the factory floor.",
+    "sector": "Manufacturing",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "QC officer",
+      "quality assurance inspector"
+    ]
+  },
+  {
+    "id": "industrial-engineer",
+    "title": "Industrial Engineer",
+    "score": 6,
+    "rationale": "Industrial engineering is process optimization — analyzing workflows, reducing waste, improving efficiency. AI is excellent at process analysis and simulation. Nigerian industrial engineers could use AI for production line optimization and predictive maintenance. The physical plant visits and implementation work keep the human element.",
+    "sector": "Manufacturing",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "process engineer",
+      "manufacturing engineer"
+    ]
+  },
+  {
+    "id": "textile-worker",
+    "title": "Textile Worker",
+    "score": 1,
+    "rationale": "Operating looms and textile machines in Kano or Kaduna factories is physical, repetitive manufacturing work. Advanced textile automation exists globally but isn't widely deployed in Nigerian mills. AI has minimal impact on the manual operations that characterize Nigeria's textile industry.",
+    "sector": "Manufacturing",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "weaver",
+      "fabric maker",
+      "textile mill worker"
+    ]
+  },
+  {
+    "id": "pharmaceutical-manufacturer",
+    "title": "Pharmaceutical Manufacturer",
+    "score": 3,
+    "rationale": "Pharmaceutical manufacturing requires strict protocols — mixing compounds, operating equipment, maintaining cleanrooms. AI could help with quality assurance and batch optimization, but the actual production work is physical and regulated. Nigerian pharma factories are gradually modernizing but remain mostly manual.",
+    "sector": "Manufacturing",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "pharma production worker",
+      "drug manufacturer"
+    ]
+  },
+  {
+    "id": "packaging-operator",
+    "title": "Packaging Operator",
+    "score": 2,
+    "rationale": "Operating packaging machines and ensuring products are properly packed is repetitive physical work. Smart packaging systems exist, but most Nigerian factories use semi-automated lines requiring human operators. AI's impact is minimal in the actual packing work, though it could optimize line scheduling.",
+    "sector": "Manufacturing",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "packer",
+      "packaging technician"
+    ]
+  },
+  {
+    "id": "brewery-worker",
+    "title": "Brewery Worker",
+    "score": 3,
+    "rationale": "Brewery work involves operating brewing equipment, monitoring fermentation, and managing production lines. AI can help with quality monitoring and process optimization, and large Nigerian breweries like Nigerian Breweries Plc use some automation. But the physical operations still need human hands.",
+    "sector": "Manufacturing",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": [
+      "brewer",
+      "beverage production worker"
+    ]
+  },
+  {
+    "id": "cement-plant-operator",
+    "title": "Cement Plant Operator",
+    "score": 3,
+    "rationale": "Operating cement plant equipment involves monitoring kilns, managing crushers, and overseeing production. AI can optimize kiln temperatures and predict maintenance needs — Dangote and BUA plants are gradually adopting smart systems. But the physical operation and monitoring still require on-site human workers.",
+    "sector": "Manufacturing",
+    "employment_estimate": 25000,
+    "nigeria_unique": false,
+    "aliases": [
+      "cement worker",
+      "kiln operator"
+    ]
+  },
+  {
+    "id": "nollywood-actoractress",
+    "title": "Nollywood Actor/Actress",
+    "score": 2,
+    "rationale": "Acting is one of the most fundamentally human arts — expressing emotion, embodying characters, and connecting with audiences. AI can generate scripts or even deepfake faces, but Nigerian audiences want real human performers telling their stories. AI might affect production workflows, but the performance itself is immune.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": [
+      "movie actor",
+      "film star",
+      "Nollywood star"
+    ]
+  },
+  {
+    "id": "journalist",
+    "title": "Journalist",
+    "score": 7,
+    "rationale": "Journalism involves research, writing, interviewing, and analysis — heavily knowledge-based work. AI can already draft articles, summarize events, and analyze data stories. Nigerian journalists at outlets like Premium Times or The Punch could use AI for faster reporting. But investigative journalism and source relationships remain deeply human.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "reporter",
+      "news correspondent",
+      "media practitioner"
+    ]
+  },
+  {
+    "id": "musician",
+    "title": "Musician",
+    "score": 4,
+    "rationale": "Music creation is getting AI-assisted — beat generation, mixing, and even songwriting tools exist. But Nigerian Afrobeats runs on authentic artistry, live performance energy, and cultural connection. AI can help with production, but the creativity, vocal performance, and star power that drive Nigeria's music scene are irreplaceably human.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "artiste",
+      "singer",
+      "recording artist"
+    ]
+  },
+  {
+    "id": "radio-presenter",
+    "title": "Radio Presenter",
+    "score": 5,
+    "rationale": "Radio presenting involves content preparation, audience engagement, and live broadcasting. AI can generate scripts, suggest topics, and even produce basic audio content. But Nigerian radio thrives on personality, humor, and live interaction with callers — the OAP's vibe is what keeps listeners tuned in.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "radio host",
+      "OAP",
+      "on-air personality"
+    ]
+  },
+  {
+    "id": "graphic-designer",
+    "title": "Graphic Designer",
+    "score": 8,
+    "rationale": "Graphic design is being transformed by AI — tools like Midjourney, DALL-E, and Canva AI can generate visuals, logos, and layouts. Nigerian designers already use AI for concept generation and rapid iteration. The creative direction and client understanding still need humans, but the production of visual assets is heavily AI-assisted.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "visual designer",
+      "creative designer"
+    ]
+  },
+  {
+    "id": "photographer",
+    "title": "Photographer",
+    "score": 4,
+    "rationale": "Photography requires physical presence with a camera — you can't AI your way through a Nigerian wedding. But AI is affecting post-processing, editing, and even some composition assistance. The core work of being at events, managing lighting, and capturing moments remains entirely physical and creative.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "wedding photographer",
+      "studio photographer"
+    ]
+  },
+  {
+    "id": "videographer",
+    "title": "Videographer",
+    "score": 5,
+    "rationale": "Video work involves both physical shooting and digital post-production. AI is transforming editing — auto-cutting, color grading, and even generating B-roll. Nigerian videographers still need to be physically present to film, but the editing and post-production workflow is increasingly AI-accelerated.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "cameraman",
+      "video editor",
+      "content creator"
+    ]
+  },
+  {
+    "id": "film-director",
+    "title": "Film Director",
+    "score": 4,
+    "rationale": "Directing is about creative vision, managing talent, and making countless artistic decisions on set. AI can help with pre-visualization, script analysis, and post-production effects. But a Nollywood director's job is fundamentally about human leadership and creative judgment on set. AI is a production tool, not a replacement.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "movie director",
+      "Nollywood director"
+    ]
+  },
+  {
+    "id": "social-media-manager",
+    "title": "Social Media Manager",
+    "score": 8,
+    "rationale": "Social media management is almost entirely digital — creating content, scheduling posts, analyzing engagement, writing copy. AI can generate captions, create visual content, analyze metrics, and even respond to comments. Nigerian brands are already using AI tools for social media. The strategic and brand-voice decisions still need humans.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": [
+      "social media strategist",
+      "digital marketer",
+      "community manager"
+    ]
+  },
+  {
+    "id": "disc-jockey",
+    "title": "Disc Jockey",
+    "score": 3,
+    "rationale": "DJing is a live performance skill — reading the crowd, mixing tracks, and creating energy at events. AI playlist generators exist, but they can't replace the DJ's ability to feel the room at a Nigerian party. The physical presence and crowd-reading skills are what make a DJ valuable.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "DJ",
+      "club DJ",
+      "party DJ"
+    ]
+  },
+  {
+    "id": "mchype-man",
+    "title": "MC/Hype Man",
+    "score": 1,
+    "rationale": "Being an MC at a Nigerian event is pure human energy — you're reading the room, cracking jokes, managing the crowd, and keeping the party alive. This is one of the most interpersonal, performance-based roles imaginable. AI can't hype up a Lagos owambe. Not now, not for a very long time.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 20000,
+    "nigeria_unique": true,
+    "aliases": [
+      "master of ceremonies",
+      "event host",
+      "compere"
+    ]
+  },
+  {
+    "id": "content-creator",
+    "title": "Content Creator",
+    "score": 6,
+    "rationale": "Content creation spans writing, video, and social media — all areas where AI tools are powerful. Nigerian creators can use AI for scriptwriting, editing, and content ideas. But the personality, authenticity, and cultural connection that make Nigerian creators popular can't be AI-generated. AI is a powerful production tool here.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": [
+      "influencer",
+      "YouTuber",
+      "blogger"
+    ]
+  },
+  {
+    "id": "skit-maker",
+    "title": "Skit Maker",
+    "score": 4,
+    "rationale": "Comedy skit creation involves writing, acting, filming, and editing. AI can help with scripting and editing, but the humor, performance, and cultural relevance that make Nigerian skit makers go viral come from human creativity and personality. The production workflow gets AI-assisted, but the talent is irreplaceable.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": [
+      "comedy skit creator",
+      "Instagram comedian",
+      "online comedian"
+    ]
+  },
+  {
+    "id": "oil-rig-worker",
+    "title": "Oil Rig Worker",
+    "score": 2,
+    "rationale": "Working on an oil rig is dangerous, physical labor — operating heavy equipment, maintaining drilling systems, and working in harsh conditions. AI can help with predictive maintenance and safety monitoring, but the actual rig operations in the Niger Delta require human workers physically present. Very much a hands-on job.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 65000,
+    "nigeria_unique": true,
+    "aliases": [
+      "roughneck",
+      "roustabout",
+      "rig hand"
+    ]
+  },
+  {
+    "id": "petroleum-engineer",
+    "title": "Petroleum Engineer",
+    "score": 6,
+    "rationale": "Petroleum engineering involves reservoir simulation, drilling optimization, and production analysis — heavily computational work. AI can run complex simulations and optimize extraction processes. But Nigerian petroleum engineers also do field visits to rigs and installations. The desk-based analysis is very AI-friendly.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "reservoir engineer",
+      "drilling engineer"
+    ]
+  },
+  {
+    "id": "geologist",
+    "title": "Geologist",
+    "score": 6,
+    "rationale": "Geology involves analyzing rock samples, interpreting seismic data, and creating geological models — a mix of fieldwork and data analysis. AI is excellent at pattern recognition in seismic data and geological mapping. Nigerian geologists still need to physically survey terrain, but the data interpretation side is increasingly AI-assisted.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "geoscientist",
+      "exploration geologist"
+    ]
+  },
+  {
+    "id": "mining-engineer",
+    "title": "Mining Engineer",
+    "score": 4,
+    "rationale": "Mining engineering involves both mine design (computational) and physical mine management. AI can help with resource estimation and safety monitoring, but Nigerian mining operations, especially in solid minerals, still require significant physical oversight and on-site management.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "mine engineer",
+      "mineral engineer"
+    ]
+  },
+  {
+    "id": "artisanal-miner",
+    "title": "Artisanal Miner",
+    "score": 0,
+    "rationale": "Artisanal mining is as raw and physical as work gets — digging with basic tools, panning for gold, hauling rock by hand. These miners in Zamfara or Plateau state work in conditions completely disconnected from any digital technology. AI has zero relevance to this backbreaking manual labor.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "small-scale miner",
+      "illegal miner",
+      "galamsey"
+    ]
+  },
+  {
+    "id": "pipeline-engineer",
+    "title": "Pipeline Engineer",
+    "score": 4,
+    "rationale": "Pipeline work involves both design (CAD, stress analysis) and physical installation and maintenance. AI can help with design optimization and integrity monitoring, but Nigerian pipeline engineers spend significant time in the field inspecting and repairing infrastructure. The split between desk and field work keeps this moderate.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "pipeline technician",
+      "pipeline welder"
+    ]
+  },
+  {
+    "id": "refinery-operator",
+    "title": "Refinery Operator",
+    "score": 4,
+    "rationale": "Refinery operations involve monitoring complex processes, adjusting equipment, and ensuring safety — a mix of physical operation and technical monitoring. AI process control systems can optimize refinery performance, and the Dangote Refinery uses advanced automation. But operators still need to be physically present to manage equipment.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "process operator",
+      "refinery technician"
+    ]
+  },
+  {
+    "id": "hse-officer",
+    "title": "HSE Officer",
+    "score": 5,
+    "rationale": "HSE work involves inspections, compliance documentation, incident investigation, and training. AI can help with risk assessment, audit documentation, and compliance tracking. But physical site inspections, safety training delivery, and emergency response coordination require human presence. It's a solid split between desk and field work.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "safety officer",
+      "environmental officer",
+      "HSE coordinator"
+    ]
+  },
+  {
+    "id": "real-estate-agent",
+    "title": "Real Estate Agent",
+    "score": 5,
+    "rationale": "In Nigeria, real estate is still very relationship-driven — you need to physically show properties, negotiate in person, and navigate local land politics. But AI can help with listing descriptions, market analysis, and lead generation, so the office side of things is definitely exposed.",
+    "sector": "Real Estate",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": [
+      "estate agent",
+      "realtor",
+      "property agent"
+    ]
+  },
+  {
+    "id": "property-developer",
+    "title": "Property Developer",
+    "score": 4,
+    "rationale": "Property development in Nigeria is boots-on-the-ground work — dealing with contractors, sourcing materials from Alaba or Trade Fair, supervising construction. AI can help with financial modelling and design visualization, but the core hustle is physical and relationship-based.",
+    "sector": "Real Estate",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "real estate developer",
+      "builder"
+    ]
+  },
+  {
+    "id": "property-manager",
+    "title": "Property Manager",
+    "score": 5,
+    "rationale": "Managing properties in Nigeria means dealing with tenants face-to-face, handling maintenance issues physically, and sometimes chasing rent in person. But the admin side — tracking payments, generating reports, tenant communications — that's where AI steps in nicely.",
+    "sector": "Real Estate",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": [
+      "facility manager",
+      "estate manager",
+      "caretaker"
+    ]
+  },
+  {
+    "id": "land-speculator",
+    "title": "Land Speculator",
+    "score": 3,
+    "rationale": "This is pure street knowledge and connections in Nigeria. You need to know the omo onile, understand family land disputes, visit the land registry in person, and physically inspect plots. AI can help research property values and trends, but the real game is who you know and how well you can navigate the local politics.",
+    "sector": "Real Estate",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": [
+      "land dealer",
+      "omo onile",
+      "land grabber"
+    ]
+  },
+  {
+    "id": "valuer",
+    "title": "Valuer",
+    "score": 6,
+    "rationale": "Valuation involves a lot of data analysis, comparable sales research, and report writing — all things AI handles well. But in Nigeria, you still need to physically inspect properties and understand hyperlocal market conditions that aren't in any database. The report-writing and calculation side is very exposed though.",
+    "sector": "Real Estate",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "estate valuer",
+      "property appraiser",
+      "estate surveyor"
+    ]
+  },
+  {
+    "id": "interior-designer",
+    "title": "Interior Designer",
+    "score": 7,
+    "rationale": "Interior design is increasingly digital — mood boards, 3D renders, sourcing inspiration, generating layouts. AI tools like Midjourney and room planners are already eating into the design process. In Nigeria you still need to source materials locally and supervise installations, but the creative and planning work is highly exposed.",
+    "sector": "Real Estate",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "interior decorator",
+      "space designer"
+    ]
+  },
+  {
+    "id": "market-trader",
+    "title": "Market Trader",
+    "score": 1,
+    "rationale": "This is the ultimate face-to-face, haggling-in-the-sun Nigerian job. You're in Balogun or Onitsha main market shouting prices, arranging your goods, and reading customers in real time. AI has basically zero impact here — this is pure human energy and street smarts.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 5000000,
+    "nigeria_unique": true,
+    "aliases": [
+      "market woman",
+      "market man",
+      "trader"
+    ]
+  },
+  {
+    "id": "shop-owner",
+    "title": "Shop Owner",
+    "score": 2,
+    "rationale": "Running a provision store or shop in Nigeria is hands-on — you're stocking shelves, serving customers directly, managing cash. Maybe AI could help with inventory tracking if you're tech-savvy, but most Nigerian shop owners operate on instinct and experience, not spreadsheets.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 3000000,
+    "nigeria_unique": false,
+    "aliases": [
+      "shopkeeper",
+      "store owner",
+      "provision store owner"
+    ]
+  },
+  {
+    "id": "sales-representative",
+    "title": "Sales Representative",
+    "score": 5,
+    "rationale": "Field sales in Nigeria is a mix — you're physically visiting shops, distributors, and clients across towns. But AI is already good at generating pitches, analysing sales data, writing follow-up emails, and identifying leads. The relationship and hustle part stays human; the data and comms part is exposed.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "sales rep",
+      "field sales agent",
+      "sales executive"
+    ]
+  },
+  {
+    "id": "supermarket-cashier",
+    "title": "Supermarket Cashier",
+    "score": 4,
+    "rationale": "Cashiers are already being replaced by self-checkout in some countries, but in Nigeria, most supermarkets still rely on human cashiers. The job is routine and repetitive, which makes it theoretically very exposed, but the physical presence requirement and Nigeria's cash-heavy economy slow down automation.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "checkout operator",
+      "till operator"
+    ]
+  },
+  {
+    "id": "e-commerce-seller",
+    "title": "E-commerce Seller",
+    "score": 7,
+    "rationale": "This is almost entirely computer-based — writing product descriptions, managing listings, handling customer messages, running ads. AI can generate product copy, respond to inquiries, optimize pricing, and even create product photos. Nigerian Instagram vendors and Jumia sellers are very exposed on the digital side.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": [
+      "online seller",
+      "Instagram vendor",
+      "Jumia seller"
+    ]
+  },
+  {
+    "id": "street-hawker",
+    "title": "Street Hawker",
+    "score": 0,
+    "rationale": "Walking through Lagos traffic selling pure water, plantain chips, or phone chargers — there's literally nothing AI can do here. This is pure physical hustle, quick thinking, and endurance. About as far from a computer as work gets.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 2000000,
+    "nigeria_unique": true,
+    "aliases": [
+      "traffic seller",
+      "hawker",
+      "roaming vendor"
+    ]
+  },
+  {
+    "id": "wholesale-distributor",
+    "title": "Wholesale Distributor",
+    "score": 4,
+    "rationale": "Wholesale distribution in Nigeria involves physical logistics — warehousing, transportation, and managing relationships with retailers across markets. AI can help with demand forecasting and inventory management, but the core work is moving physical goods and maintaining trust-based business relationships.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "wholesaler",
+      "distributor",
+      "bulk buyer"
+    ]
+  },
+  {
+    "id": "procurement-officer",
+    "title": "Procurement Officer",
+    "score": 7,
+    "rationale": "Procurement is heavily document-based — comparing vendor quotes, writing purchase orders, tracking deliveries, managing contracts. AI excels at all of this. In Nigeria, there's still a relationship component to vendor management, but the analytical and paperwork side is very much in AI's wheelhouse.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "purchasing officer",
+      "supply chain officer"
+    ]
+  },
+  {
+    "id": "import-export-agent",
+    "title": "Import/Export Agent",
+    "score": 5,
+    "rationale": "Clearing goods at Nigerian ports involves navigating a labyrinth of physical processes — visiting customs offices, handling documentation at Apapa or Tin Can, dealing with officials face-to-face. AI can help with documentation and tariff calculations, but the on-the-ground hustle at the port is irreplaceable.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "clearing agent",
+      "customs broker",
+      "freight forwarder"
+    ]
+  },
+  {
+    "id": "tailor-fashion-designer",
+    "title": "Tailor/Fashion Designer",
+    "score": 3,
+    "rationale": "Nigerian tailoring is deeply hands-on — measuring customers, cutting fabric, operating the sewing machine, fitting garments. AI can help with design inspiration and pattern generation, but your oga tailor in the market is using their hands 95% of the time. The craft is safe.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 1500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "seamstress",
+      "fashion designer",
+      "bespoke tailor"
+    ]
+  },
+  {
+    "id": "barber-hairstylist",
+    "title": "Barber/Hairstylist",
+    "score": 1,
+    "rationale": "You can't get a haircut from an AI. Nigerian barbers and hairstylists work with their hands — clippers, threading, braiding, weaving. Maybe AI helps them find new style inspiration on social media, but the actual work is 100% physical and personal.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 800000,
+    "nigeria_unique": true,
+    "aliases": [
+      "barber",
+      "hairdresser",
+      "hair stylist"
+    ]
+  },
+  {
+    "id": "laundry-person",
+    "title": "Laundry Person",
+    "score": 1,
+    "rationale": "Washing, ironing, folding — this is entirely physical work. Whether it's a dry cleaning shop or a local washer man, AI has no role in the actual laundering process. The most tech it gets is maybe a POS machine for payment.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": [
+      "dry cleaner",
+      "washer man",
+      "laundry man"
+    ]
+  },
+  {
+    "id": "private-security-guard",
+    "title": "Private Security Guard",
+    "score": 1,
+    "rationale": "Standing at a gate, checking visitors, patrolling a compound — this is physical presence work. In Nigeria, the gateman is everywhere from residential estates to office buildings. AI and cameras can supplement, but the human presence is the whole point of the job.",
+    "sector": "Security",
+    "employment_estimate": 1000000,
+    "nigeria_unique": false,
+    "aliases": [
+      "security man",
+      "guard",
+      "gateman"
+    ]
+  },
+  {
+    "id": "vigilante-community-security",
+    "title": "Vigilante/Community Security",
+    "score": 0,
+    "rationale": "Community vigilante groups in Nigeria operate on pure physical presence and local knowledge — patrolling neighbourhoods at night, responding to disturbances, knowing who belongs and who doesn't. This is as far from computer work as it gets. Zero AI exposure.",
+    "sector": "Security",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "vigilante group member",
+      "neighbourhood watch",
+      "local security"
+    ]
+  },
+  {
+    "id": "cybersecurity-consultant",
+    "title": "Cybersecurity Consultant",
+    "score": 8,
+    "rationale": "Cybersecurity is entirely computer-based — threat analysis, penetration testing, writing security policies, monitoring systems. AI is already transforming this field with automated threat detection and vulnerability scanning. Nigerian cybersecurity consultants, like their global counterparts, are heavily exposed on the analytical side.",
+    "sector": "Security",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "security consultant",
+      "infosec consultant"
+    ]
+  },
+  {
+    "id": "cctv-installer",
+    "title": "CCTV Installer",
+    "score": 2,
+    "rationale": "Installing security cameras means climbing walls, running cables, mounting equipment, and configuring systems on-site. It's skilled physical work. AI might help with camera placement optimization or system configuration, but the installer is up on a ladder doing hands-on work.",
+    "sector": "Security",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "surveillance technician",
+      "security camera installer"
+    ]
+  },
+  {
+    "id": "fire-safety-officer",
+    "title": "Fire Safety Officer",
+    "score": 3,
+    "rationale": "Fire safety involves physical inspections of buildings, checking extinguishers, testing alarms, and training staff in person. AI could help with risk assessment reports and compliance documentation, but the core work requires being physically present in buildings and making hands-on judgments.",
+    "sector": "Security",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "fire marshal",
+      "fire prevention officer"
+    ]
+  },
+  {
+    "id": "close-protection-officer",
+    "title": "Close Protection Officer",
+    "score": 1,
+    "rationale": "Bodyguard work is the definition of physical presence — you're literally putting your body between your principal and danger. In Nigeria, close protection officers for politicians and business leaders need situational awareness, physical fitness, and the ability to react in real time. AI can't do any of that.",
+    "sector": "Security",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "bodyguard",
+      "personal security",
+      "executive protection"
+    ]
+  },
+  {
+    "id": "telecom-tower-technician",
+    "title": "Telecom Tower Technician",
+    "score": 1,
+    "rationale": "Climbing cell towers across Nigeria to install and maintain equipment — this is dangerous physical work that requires you to literally be up in the air. AI can help with diagnostics remotely, but someone still has to climb that tower and fix things with their hands.",
+    "sector": "Telecommunications",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": [
+      "tower climber",
+      "BTS technician",
+      "cell tower technician"
+    ]
+  },
+  {
+    "id": "telecom-engineer",
+    "title": "Telecom Engineer",
+    "score": 6,
+    "rationale": "Telecom engineering is a mix of design work (network planning, RF optimization) done on computers and physical site surveys. AI is already good at network optimization and predictive maintenance. The planning and analysis side is exposed, but field work keeps it grounded.",
+    "sector": "Telecommunications",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "telecoms engineer",
+      "RF engineer",
+      "network planner"
+    ]
+  },
+  {
+    "id": "call-centre-agent",
+    "title": "Call Centre Agent",
+    "score": 9,
+    "rationale": "This is one of the most exposed jobs anywhere. AI chatbots and voice assistants are already handling customer queries for banks and telecoms in Nigeria. The work is routine, script-based, and entirely digital. Most call centre interactions could be — and increasingly are — handled by AI.",
+    "sector": "Telecommunications",
+    "employment_estimate": 80000,
+    "nigeria_unique": false,
+    "aliases": [
+      "customer service agent",
+      "contact centre agent"
+    ]
+  },
+  {
+    "id": "recharge-card-seller",
+    "title": "Recharge Card Seller",
+    "score": 2,
+    "rationale": "Selling recharge cards on Nigerian streets is pure hustle — you're standing by the road or in a market stall, selling physical scratch cards or doing electronic top-ups. The job is already being disrupted by mobile banking apps more than AI. It's low-tech, physical, and personal.",
+    "sector": "Telecommunications",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "airtime vendor",
+      "credit seller",
+      "recharge card dealer"
+    ]
+  },
+  {
+    "id": "isp-technician",
+    "title": "ISP Technician",
+    "score": 2,
+    "rationale": "Installing internet connections in Nigerian homes and offices means running cables, mounting routers, configuring hardware on-site. AI might help with network diagnostics, but someone has to physically show up at the customer's location and get everything connected.",
+    "sector": "Telecommunications",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "internet installer",
+      "broadband technician"
+    ]
+  },
+  {
+    "id": "fibre-optic-technician",
+    "title": "Fibre Optic Technician",
+    "score": 2,
+    "rationale": "Splicing fibre optic cables requires extremely precise physical work and specialized equipment. You're in trenches and manholes connecting cables. AI can help with network design and fault location, but the actual splicing and installation is entirely hands-on skilled work.",
+    "sector": "Telecommunications",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "fibre splicer",
+      "fibre installer"
+    ]
+  },
+  {
+    "id": "sim-registration-agent",
+    "title": "SIM Registration Agent",
+    "score": 3,
+    "rationale": "SIM registration in Nigeria involves verifying NIN, capturing biometrics, and processing forms — partly digital but requiring physical presence to handle documents and verify identities in person. AI could automate some verification steps, but the face-to-face identity confirmation is the core requirement.",
+    "sector": "Telecommunications",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": [
+      "SIM card agent",
+      "NIN verification agent"
+    ]
+  },
+  {
+    "id": "okada-rider",
+    "title": "Okada Rider",
+    "score": 0,
+    "rationale": "Weaving through Lagos traffic on a motorcycle, dodging danfos and potholes — AI isn't touching this anytime soon. This is pure physical skill, road knowledge, and survival instincts. The most tech involved is maybe a ride-hailing app, but the riding itself is all human.",
+    "sector": "Transportation",
+    "employment_estimate": 3000000,
+    "nigeria_unique": true,
+    "aliases": [
+      "bike man",
+      "motorcycle taxi",
+      "boda boda"
+    ]
+  },
+  {
+    "id": "danfo-driver",
+    "title": "Danfo Driver",
+    "score": 0,
+    "rationale": "Driving a danfo through Nigerian roads requires aggressive driving skills, knowledge of routes, and the ability to navigate chaos. Self-driving vehicles aren't coming to Lagos roads anytime this decade. This is pure human skill in an unpredictable environment.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "bus driver",
+      "danfo conductor",
+      "molue driver"
+    ]
+  },
+  {
+    "id": "keke-napep-driver",
+    "title": "Keke Napep Driver",
+    "score": 0,
+    "rationale": "Same story as okada and danfo — navigating Nigerian roads in a tricycle is entirely physical work. You're dodging potholes, negotiating with passengers, and dealing with traffic wardens. AI has zero role here.",
+    "sector": "Transportation",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "keke driver",
+      "tricycle rider",
+      "marwa driver"
+    ]
+  },
+  {
+    "id": "vulcanizer",
+    "title": "Vulcanizer",
+    "score": 0,
+    "rationale": "Patching and inflating tyres by the roadside is about as hands-on as work gets. The vulcanizer works with physical tools, rubber patches, and air compressors. No computer, no AI — just skilled hands and a good eye for tyre damage.",
+    "sector": "Transportation",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": [
+      "tyre repairer",
+      "tyre man",
+      "puncture repairer"
+    ]
+  },
+  {
+    "id": "roadside-mechanic",
+    "title": "Roadside Mechanic",
+    "score": 1,
+    "rationale": "Nigerian roadside mechanics diagnose and fix cars by sound, feel, and experience — often without any diagnostic computer. They're under the car, hands covered in grease. AI diagnostic tools exist but aren't reaching the average roadside workshop anytime soon.",
+    "sector": "Transportation",
+    "employment_estimate": 800000,
+    "nigeria_unique": true,
+    "aliases": [
+      "mechanic",
+      "roadside fitter",
+      "panel beater"
+    ]
+  },
+  {
+    "id": "long-distance-truck-driver",
+    "title": "Long-Distance Truck Driver",
+    "score": 1,
+    "rationale": "Driving a trailer from Lagos to Kano on Nigerian roads — with all the checkpoints, bad roads, and unpredictable conditions — is entirely human work. Autonomous trucking isn't coming to Nigerian highways for a very long time. The job is physical, demanding, and AI-proof.",
+    "sector": "Transportation",
+    "employment_estimate": 400000,
+    "nigeria_unique": false,
+    "aliases": [
+      "trailer driver",
+      "lorry driver",
+      "haulage driver"
+    ]
+  },
+  {
+    "id": "ride-hailing-driver",
+    "title": "Ride-Hailing Driver",
+    "score": 1,
+    "rationale": "Uber and Bolt drivers in Nigeria are doing the same physical driving as everyone else — the app just connects them to passengers. Self-driving cars aren't happening on Nigerian roads, so the driving part stays fully human. The app handles routing, but you still need a human behind the wheel.",
+    "sector": "Transportation",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": [
+      "Uber driver",
+      "Bolt driver",
+      "app driver"
+    ]
+  },
+  {
+    "id": "dispatch-rider",
+    "title": "Dispatch Rider",
+    "score": 1,
+    "rationale": "Delivering packages on a motorcycle through Nigerian traffic is pure physical work. AI helps with route optimization through the delivery apps, but the actual riding, navigating, and delivering to the customer's door is all human. Drone delivery isn't viable in Nigerian cities yet.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "delivery rider",
+      "courier",
+      "bike courier"
+    ]
+  },
+  {
+    "id": "pilot",
+    "title": "Pilot",
+    "score": 4,
+    "rationale": "Modern aircraft already have significant automation, but pilots are still essential for safety, decision-making, and handling emergencies. AI assists with navigation and systems monitoring, but regulatory and safety requirements mean human pilots aren't going anywhere. The job has AI assistance built in but isn't threatened by it.",
+    "sector": "Transportation",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "commercial pilot",
+      "airline pilot",
+      "captain"
+    ]
+  },
+  {
+    "id": "ship-captain",
+    "title": "Ship Captain",
+    "score": 4,
+    "rationale": "Similar to pilots — ship captains use AI-assisted navigation and monitoring systems, but the physical command of a vessel, especially in Nigerian waters with their unique challenges, requires human judgment. The administrative and planning side has some AI exposure, but command responsibility stays human.",
+    "sector": "Transportation",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "vessel master",
+      "ship master",
+      "sea captain"
+    ]
+  },
+  {
+    "id": "traffic-warden",
+    "title": "Traffic Warden",
+    "score": 1,
+    "rationale": "LASTMA officers and traffic wardens stand in the middle of Lagos intersections directing traffic with hand signals and whistles. It's entirely physical, requires split-second decisions, and no AI is standing in that heat managing that chaos. Pure human presence work.",
+    "sector": "Transportation",
+    "employment_estimate": 15000,
+    "nigeria_unique": true,
+    "aliases": [
+      "LASTMA officer",
+      "traffic controller"
+    ]
+  },
+  {
+    "id": "auto-electrician",
+    "title": "Auto Electrician",
+    "score": 2,
+    "rationale": "Diagnosing and fixing electrical problems in cars requires physically tracing wires, testing connections, and replacing components. In Nigeria, auto electricians work mostly on older vehicles without sophisticated computer systems. AI diagnostic tools could help, but the hands-on repair work stays manual.",
+    "sector": "Transportation",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": [
+      "car electrician",
+      "vehicle electrician"
+    ]
+  },
+  {
+    "id": "logistics-coordinator",
+    "title": "Logistics Coordinator",
+    "score": 7,
+    "rationale": "Logistics coordination is increasingly digital — tracking shipments, optimizing routes, managing schedules, coordinating with warehouses. AI is excellent at all of this. In Nigeria, there's still a lot of phone-call coordination and physical warehouse checks, but the planning and tracking side is highly exposed.",
+    "sector": "Transportation",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "logistics manager",
+      "supply chain coordinator"
+    ]
+  },
+  {
+    "id": "bus-conductor",
+    "title": "Bus Conductor",
+    "score": 0,
+    "rationale": "The bus conductor in Nigeria is shouting routes, collecting fares, banging on the bus to signal the driver, and managing passengers — all in real time, in traffic. This is pure physical, interpersonal hustle. AI has absolutely nothing to offer here.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "conductor",
+      "bus agbero",
+      "fare collector"
+    ]
+  },
+  {
+    "id": "generator-technician",
+    "title": "Generator Technician",
+    "score": 1,
+    "rationale": "In a country where almost everyone owns a generator, these technicians are in constant demand. The work is entirely mechanical — diagnosing engine problems, replacing parts, servicing equipment. AI can't fix your gen when NEPA takes light. Pure hands-on skilled trade.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "generator repairer",
+      "gen mechanic",
+      "generator engineer"
+    ]
+  },
+  {
+    "id": "solar-installer",
+    "title": "Solar Installer",
+    "score": 2,
+    "rationale": "Installing solar panels on Nigerian rooftops involves physical mounting, wiring, and inverter setup. AI can help with system sizing calculations and optimal panel placement, but someone still has to climb up there and do the actual installation. Growing field, but the work stays physical.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": [
+      "solar technician",
+      "solar panel installer",
+      "renewable energy technician"
+    ]
+  },
+  {
+    "id": "disco-worker",
+    "title": "DISCO Worker",
+    "score": 3,
+    "rationale": "Distribution company workers in Nigeria handle meter reading, fault repairs on power lines, and customer service. AI could help with smart metering and automated billing, but the fieldwork — climbing poles, restoring power, handling transformers — is physical. The office side has some exposure.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 40000,
+    "nigeria_unique": true,
+    "aliases": [
+      "PHCN worker",
+      "electricity worker",
+      "NEPA worker"
+    ]
+  },
+  {
+    "id": "power-plant-operator",
+    "title": "Power Plant Operator",
+    "score": 4,
+    "rationale": "Power plant operations involve monitoring systems, adjusting controls, and maintaining equipment. AI is increasingly used for predictive maintenance and optimization in power generation. But operators still need to be physically present for safety and manual interventions, especially in Nigeria's older facilities.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "plant operator",
+      "power station operator"
+    ]
+  },
+  {
+    "id": "electrical-power-engineer",
+    "title": "Electrical Power Engineer",
+    "score": 6,
+    "rationale": "Power systems engineering involves significant design and analysis work done on computers — load calculations, grid modelling, system planning. AI tools are already assisting with these tasks. But field commissioning and troubleshooting in Nigerian power infrastructure still requires physical presence.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "power systems engineer",
+      "electrical engineer"
+    ]
+  },
+  {
+    "id": "water-treatment-technician",
+    "title": "Water Treatment Technician",
+    "score": 3,
+    "rationale": "Operating water treatment plants involves physical monitoring of equipment, chemical dosing, and maintenance. AI can help with process optimization and quality monitoring, but someone needs to be at the plant handling the physical operations. In Nigeria, many plants are older and less automated.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "water plant operator",
+      "water engineer"
+    ]
+  },
+  {
+    "id": "gas-station-attendant",
+    "title": "Gas Station Attendant",
+    "score": 1,
+    "rationale": "Pumping fuel, collecting payment, and interacting with customers at the station — this is entirely physical, in-person work. Unlike some countries with self-service pumps, Nigerian fuel stations rely on attendants. AI has no role in physically dispensing fuel.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "fuel attendant",
+      "petrol station worker",
+      "pump attendant"
+    ]
+  },
+  {
+    "id": "inverter-technician",
+    "title": "Inverter Technician",
+    "score": 2,
+    "rationale": "With Nigeria's power situation, inverter technicians are in high demand. The work involves installing, wiring, and troubleshooting inverter and battery systems — all hands-on. AI could assist with system diagnostics, but the physical installation and repair is the core of the job.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": [
+      "inverter installer",
+      "battery technician",
+      "UPS technician"
+    ]
+  },
+  {
+    "id": "lpg-distributor",
+    "title": "LPG Distributor",
+    "score": 2,
+    "rationale": "Distributing cooking gas in Nigeria is a physical operation — receiving gas, filling cylinders, managing a gas plant, and serving walk-in customers. The business side might benefit from inventory tracking, but the core work is handling physical gas equipment safely.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "cooking gas distributor",
+      "gas plant operator",
+      "LPG retailer"
+    ]
+  },
+  {
+    "id": "hr-manager",
+    "title": "HR Manager",
+    "score": 7,
+    "rationale": "HR management is increasingly digital — screening CVs, writing job descriptions, managing payroll, creating policies, handling compliance documentation. AI is already used for resume screening and employee engagement analysis. The interpersonal side (counselling, conflict resolution) stays human, but the admin workload is very exposed.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "human resources manager",
+      "people manager",
+      "HR director"
+    ]
+  },
+  {
+    "id": "marketing-manager",
+    "title": "Marketing Manager",
+    "score": 8,
+    "rationale": "Marketing management is almost entirely computer-based now — campaign strategy, content creation, data analysis, social media management, copywriting. AI tools are already doing much of this. In Nigeria's digital-first marketing scene, especially in Lagos, the exposure is very high across nearly every core task.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 40000,
+    "nigeria_unique": false,
+    "aliases": [
+      "brand manager",
+      "marketing director"
+    ]
+  },
+  {
+    "id": "customer-service-representative",
+    "title": "Customer Service Representative",
+    "score": 8,
+    "rationale": "Most customer service tasks — answering FAQs, processing requests, handling complaints via chat or email — are exactly what AI chatbots do well. Nigerian banks and telecoms are already deploying AI customer service. The empathy and complex problem-solving stays human, but routine queries are being automated fast.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "customer care agent",
+      "customer support"
+    ]
+  },
+  {
+    "id": "executive-assistant",
+    "title": "Executive Assistant",
+    "score": 7,
+    "rationale": "Executive assistants handle scheduling, correspondence, document preparation, travel arrangements — all things AI does well. In Nigeria, the role often includes more personal and interpersonal tasks (managing visitors, running errands), which provides some protection. But the core admin work is highly exposed.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "personal assistant",
+      "PA",
+      "admin officer"
+    ]
+  },
+  {
+    "id": "receptionist",
+    "title": "Receptionist",
+    "score": 4,
+    "rationale": "Receptionists in Nigeria still serve an important physical presence role — greeting visitors, managing the front desk, handling deliveries. AI can handle the phone-answering and scheduling parts, but in Nigerian offices, the human at the front desk is also about security and hospitality. The physical presence keeps exposure moderate.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "front desk officer",
+      "office receptionist"
+    ]
+  },
+  {
+    "id": "cleaner",
+    "title": "Cleaner",
+    "score": 0,
+    "rationale": "Mopping floors, cleaning toilets, dusting offices — this is entirely physical work. No amount of AI is going to clean that office building in Victoria Island. Cleaning robots exist but aren't replacing human cleaners in Nigerian offices and homes anytime soon.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "janitor",
+      "office cleaner",
+      "housekeeping"
+    ]
+  },
+  {
+    "id": "housekeeper-domestic-worker",
+    "title": "Housekeeper/Domestic Worker",
+    "score": 0,
+    "rationale": "House helps in Nigeria cook, clean, look after children, run errands, and manage the household. It's entirely physical and interpersonal. AI isn't cooking jollof rice, washing clothes by hand, or picking up the kids from school. Completely safe from automation.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 1000000,
+    "nigeria_unique": false,
+    "aliases": [
+      "house help",
+      "maid",
+      "nanny"
+    ]
+  },
+  {
+    "id": "environmental-health-officer",
+    "title": "Environmental Health Officer",
+    "score": 4,
+    "rationale": "Environmental health officers inspect facilities, monitor sanitation standards, and enforce regulations — lots of physical fieldwork. AI can help with data analysis and report generation, but the inspections themselves require being physically present. It's a balanced mix of desk and field work.",
+    "sector": "Healthcare",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "sanitary inspector",
+      "public health inspector"
+    ]
+  },
+  {
+    "id": "psychologist",
+    "title": "Psychologist",
+    "score": 4,
+    "rationale": "Therapy and counselling are deeply human — reading emotions, building trust, providing empathy. In Nigeria, where mental health stigma is still being addressed, the human connection is especially important. AI can assist with assessments and note-taking, but the therapeutic relationship itself is irreplaceable.",
+    "sector": "Healthcare",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "clinical psychologist",
+      "therapist",
+      "counsellor"
+    ]
+  },
+  {
+    "id": "surgeon",
+    "title": "Surgeon",
+    "score": 3,
+    "rationale": "Surgery is the ultimate hands-on medical work — cutting, stitching, operating with precision under pressure. AI assists with imaging analysis and surgical planning, and robotic surgery exists, but in Nigeria's healthcare context, it's a surgeon's steady hands doing the work. The diagnostic and planning side has some exposure.",
+    "sector": "Healthcare",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "consultant surgeon",
+      "specialist doctor"
+    ]
+  },
+  {
+    "id": "waste-collector",
+    "title": "Waste Collector",
+    "score": 0,
+    "rationale": "Picking up refuse from streets, homes, and businesses — whether you're a LAWMA worker in Lagos or informal waste collector — is entirely physical. You're lifting bins, sorting waste, driving trucks. AI has absolutely no role in physically collecting garbage.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "refuse collector",
+      "sanitation worker",
+      "LAWMA worker"
+    ]
+  },
+  {
+    "id": "scrap-dealer",
+    "title": "Scrap Dealer",
+    "score": 1,
+    "rationale": "Scrap dealing in Nigeria is hands-on hustle — collecting, sorting, weighing, and selling recyclable materials. The baban bola pushes a cart through neighbourhoods collecting metals and plastics. AI isn't sorting scrap metal in Ajegunle. This is pure physical trade knowledge.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "scrap collector",
+      "baban bola",
+      "recycler"
+    ]
+  },
+  {
+    "id": "cobbler",
+    "title": "Cobbler",
+    "score": 0,
+    "rationale": "The Nigerian cobbler sits at their spot with glue, thread, and tools, repairing shoes by hand. It's one of the most traditional crafts — pure manual skill passed down through apprenticeship. AI has zero relevance to stitching a sole back onto a shoe.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "shoe repairer",
+      "shoe mender"
+    ]
+  },
+  {
+    "id": "painter-artistic",
+    "title": "Painter (Artistic)",
+    "score": 6,
+    "rationale": "AI image generation is already creating controversy in the art world, and Nigerian artists aren't exempt. For commercial illustration and digital art, AI is a direct competitor. But for physical painting — canvas work, murals, gallery pieces — the handmade aspect still carries value. It's a split between digital exposure and physical craft protection.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "visual artist",
+      "muralist",
+      "fine artist"
+    ]
+  },
+  {
+    "id": "sound-engineer",
+    "title": "Sound Engineer",
+    "score": 6,
+    "rationale": "Sound engineering is increasingly digital — mixing, mastering, and producing music on a computer. AI tools for audio mixing and mastering are getting scarily good. Nigerian sound engineers in Lagos studios still bring irreplaceable creative judgment and ear, but AI is encroaching on the technical side fast.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "audio engineer",
+      "music producer",
+      "sound technician"
+    ]
+  },
+  {
+    "id": "makeup-artist",
+    "title": "Makeup Artist",
+    "score": 2,
+    "rationale": "Makeup artistry is entirely physical — applying products to someone's face, blending, contouring, working with different skin tones. Nigerian MUAs are in huge demand for owambes and weddings. AI might help with colour matching or inspiration, but you can't apply foundation through a screen.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "MUA",
+      "beauty artist",
+      "cosmetologist"
+    ]
+  },
+  {
+    "id": "advertising-executive",
+    "title": "Advertising Executive",
+    "score": 8,
+    "rationale": "Advertising is heavily digital now — campaign planning, copywriting, media buying, analytics, creative briefs. AI excels at all of these. Nigerian ad agencies in Lagos are already using AI for copy generation and audience targeting. The strategic and client relationship aspects stay human, but the bulk of the work is exposed.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "ad executive",
+      "creative director",
+      "media planner"
+    ]
+  },
+  {
+    "id": "public-relations-officer",
+    "title": "Public Relations Officer",
+    "score": 7,
+    "rationale": "PR work is largely writing-based — press releases, media pitches, crisis communications, social media management. AI is already excellent at drafting all of this content. The relationship-building with journalists and stakeholders stays human, but the content production side is very much in AI territory.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "PR officer",
+      "communications officer",
+      "press secretary"
+    ]
+  },
+  {
+    "id": "crane-operator",
+    "title": "Crane Operator",
+    "score": 1,
+    "rationale": "Operating a crane on a Nigerian construction site requires physical presence, spatial awareness, and real-time coordination with ground crews. It's skilled manual operation in a dynamic environment. AI and automation exist in some advanced cranes globally, but Nigerian construction sites are far from that.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "crane driver",
+      "heavy equipment operator"
+    ]
+  },
+  {
+    "id": "hvac-technician",
+    "title": "HVAC Technician",
+    "score": 2,
+    "rationale": "AC repair and installation in Nigeria is hands-on work — diagnosing compressor issues, refilling gas, mounting split units on walls. With how hot Nigeria gets, AC technicians are always in demand. AI might help with diagnostics, but someone still has to physically install and fix the unit.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "AC technician",
+      "air conditioning repairer",
+      "AC installer"
+    ]
+  },
+  {
+    "id": "furniture-maker",
+    "title": "Furniture Maker",
+    "score": 2,
+    "rationale": "Nigerian furniture makers work with wood, tools, and their hands — cutting, sanding, assembling, upholstering. From Oshodi furniture markets to bespoke workshops, it's physical craftsmanship. AI could help with design visualization, but the actual making is pure manual skill.",
+    "sector": "Manufacturing",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": [
+      "furniture carpenter",
+      "upholsterer",
+      "woodwork artisan"
+    ]
+  },
+  {
+    "id": "blacksmith",
+    "title": "Blacksmith",
+    "score": 0,
+    "rationale": "Heating metal, hammering it into shape, forging tools and implements — blacksmithing is one of the oldest and most physical trades. Nigerian blacksmiths in places like Kano and Abeokuta work with fire and iron. AI has zero relevance to swinging a hammer on an anvil.",
+    "sector": "Manufacturing",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "metalsmith",
+      "iron worker"
+    ]
+  },
+  {
+    "id": "leather-worker",
+    "title": "Leather Worker",
+    "score": 1,
+    "rationale": "Leather crafting in Nigeria — whether it's Aba-made shoes or traditional leather goods from the North — is hands-on skilled work. Cutting, stitching, moulding leather requires physical dexterity and apprenticed skill. AI might inspire new designs, but the craft itself is safe.",
+    "sector": "Manufacturing",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "shoe maker",
+      "Aba made specialist",
+      "leather craftsman"
+    ]
+  },
+  {
+    "id": "soap-detergent-maker",
+    "title": "Soap/Detergent Maker",
+    "score": 2,
+    "rationale": "Small-scale soap and detergent production in Nigeria involves mixing chemicals, measuring ingredients, and packaging products — physical manufacturing work. AI could help with formula optimization and business management, but the production process itself is hands-on chemistry.",
+    "sector": "Manufacturing",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "soap producer",
+      "detergent manufacturer"
+    ]
+  },
+  {
+    "id": "agroprocessor",
+    "title": "Agroprocessor",
+    "score": 2,
+    "rationale": "Processing agricultural products — making garri from cassava, smoking fish, producing chin chin — is physical manufacturing work in Nigeria. It involves operating machines, handling food, packaging products. AI could optimize production schedules, but the processing itself is manual labour.",
+    "sector": "Manufacturing",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "food processor",
+      "snack producer",
+      "small-scale manufacturer"
+    ]
+  },
+  {
+    "id": "plastic-manufacturer",
+    "title": "Plastic Manufacturer",
+    "score": 3,
+    "rationale": "Operating injection moulding machines and managing plastic production involves both physical machine operation and some process optimization. AI can help with quality control and production efficiency, but someone needs to physically run the machines and handle the output.",
+    "sector": "Manufacturing",
+    "employment_estimate": 60000,
+    "nigeria_unique": false,
+    "aliases": [
+      "plastic moulder",
+      "injection moulding operator"
+    ]
+  },
+  {
+    "id": "block-moulder",
+    "title": "Block Moulder",
+    "score": 0,
+    "rationale": "Making cement blocks in Nigeria is hard physical labour — mixing cement, filling moulds, curing blocks in the sun. Block moulding operations across the country are powered by human muscle. AI has nothing to contribute to physically moulding and stacking blocks.",
+    "sector": "Manufacturing",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "block maker",
+      "block industry operator"
+    ]
+  },
+  {
+    "id": "truck-mechanic",
+    "title": "Truck Mechanic",
+    "score": 1,
+    "rationale": "Fixing trailers and heavy vehicles requires crawling under massive trucks, handling heavy parts, and working with diesel engines. Nigerian truck mechanics often work in open-air workshops along major highways. It's demanding physical work that AI can't replace.",
+    "sector": "Transportation",
+    "employment_estimate": 150000,
+    "nigeria_unique": false,
+    "aliases": [
+      "heavy vehicle mechanic",
+      "trailer mechanic",
+      "diesel mechanic"
+    ]
+  },
+  {
+    "id": "railway-worker",
+    "title": "Railway Worker",
+    "score": 2,
+    "rationale": "Railway workers in Nigeria handle track maintenance, train operations, and station management — mostly physical work. With Nigeria's railway system still developing, much of the work is manual maintenance and operations. AI could help with scheduling and monitoring, but the physical infrastructure work stays human.",
+    "sector": "Transportation",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "train operator",
+      "rail worker"
+    ]
+  },
+  {
+    "id": "port-worker",
+    "title": "Port Worker",
+    "score": 1,
+    "rationale": "Loading, unloading, and handling cargo at Nigerian ports like Apapa and Tin Can is heavy physical work. Stevedores move containers, check cargo, and manage the physical flow of goods. Automated ports exist elsewhere, but Nigerian ports rely heavily on manual labour.",
+    "sector": "Transportation",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "docker",
+      "stevedore",
+      "port handler"
+    ]
+  },
+  {
+    "id": "driving-instructor",
+    "title": "Driving Instructor",
+    "score": 2,
+    "rationale": "Teaching someone to drive requires sitting in the car with them, physically demonstrating skills, and being ready to grab the wheel. In Nigeria, where road conditions are uniquely challenging, the human instructor is essential. AI simulators could supplement, but the in-car training stays human.",
+    "sector": "Transportation",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "driving teacher",
+      "driving school instructor"
+    ]
+  },
+  {
+    "id": "actuary",
+    "title": "Actuary",
+    "score": 8,
+    "rationale": "Actuarial work is almost entirely analytical — statistical modelling, risk calculations, financial projections, all done on computers. AI excels at pattern recognition and predictive modelling, which is the heart of what actuaries do. Nigerian actuaries working in insurance and pensions are very exposed on their core technical tasks.",
+    "sector": "Financial Services",
+    "employment_estimate": 2000,
+    "nigeria_unique": false,
+    "aliases": [
+      "risk analyst",
+      "actuarial scientist"
+    ]
+  },
+  {
+    "id": "pension-fund-administrator",
+    "title": "Pension Fund Administrator",
+    "score": 7,
+    "rationale": "PFA work involves managing accounts, processing contributions, calculating benefits, generating statements — heavily digital and document-based. AI can automate most of the routine processing. The client relationship and regulatory compliance aspects need human oversight, but the bulk of operations are exposed.",
+    "sector": "Financial Services",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "PFA officer",
+      "pension manager"
+    ]
+  },
+  {
+    "id": "debt-recovery-agent",
+    "title": "Debt Recovery Agent",
+    "score": 5,
+    "rationale": "Debt collection in Nigeria involves a mix of phone calls, physical visits, and negotiation — it's interpersonal and sometimes confrontational. AI can help with identifying debtors, automated messaging, and payment tracking, but the actual persuasion and physical follow-up requires a human touch, especially in Nigeria's context.",
+    "sector": "Financial Services",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "debt collector",
+      "recovery officer"
+    ]
+  },
+  {
+    "id": "cooperative-society-manager",
+    "title": "Cooperative Society Manager",
+    "score": 3,
+    "rationale": "Managing ajo or cooperative societies in Nigeria is built on trust, personal relationships, and community presence. The thrift collector goes door to door collecting contributions. AI could help with record-keeping and calculations, but the human trust network is the foundation of the entire system.",
+    "sector": "Financial Services",
+    "employment_estimate": 50000,
+    "nigeria_unique": true,
+    "aliases": [
+      "thrift collector",
+      "ajo collector",
+      "esusu manager"
+    ]
+  },
+  {
+    "id": "statistician",
+    "title": "Statistician",
+    "score": 8,
+    "rationale": "Statistical analysis is fundamentally computer-based — data processing, modelling, visualization, reporting. AI is exceptionally good at these tasks. Nigerian statisticians at NBS or research institutions do work that's squarely in AI's sweet spot. The interpretation and context-setting stays human, but the heavy lifting is exposed.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "data analyst",
+      "survey analyst"
+    ]
+  },
+  {
+    "id": "urban-planner",
+    "title": "Urban Planner",
+    "score": 6,
+    "rationale": "Urban planning involves data analysis, mapping, report writing, and policy development — much of it digital. AI can assist with traffic modelling, population projections, and land use analysis. But in Nigeria, effective planning also requires community engagement and navigating local politics, which keeps it partly grounded.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "town planner",
+      "city planner"
+    ]
+  },
+  {
+    "id": "correctional-officer",
+    "title": "Correctional Officer",
+    "score": 1,
+    "rationale": "Prison officers in Nigeria physically guard inmates, manage facilities, and maintain order. It's a presence-based security role that requires being physically in the correctional facility. AI monitoring cameras can supplement, but the human officer is non-negotiable in this environment.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "prison warder",
+      "prison officer"
+    ]
+  },
+  {
+    "id": "translator-interpreter",
+    "title": "Translator/Interpreter",
+    "score": 7,
+    "rationale": "AI translation has gotten remarkably good, and for common language pairs it's already competitive with humans. For Nigerian languages like Yoruba, Igbo, and Hausa, AI is catching up fast. Real-time interpretation in diplomatic or legal settings still needs humans, but routine translation work is heavily exposed.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "language interpreter",
+      "linguist"
+    ]
+  },
+  {
+    "id": "research-scientist",
+    "title": "Research Scientist",
+    "score": 7,
+    "rationale": "Research involves literature reviews, data analysis, hypothesis testing, and paper writing — all areas where AI is increasingly powerful. Nigerian researchers can use AI to process data, summarize papers, and even help with experimental design. Lab work stays physical, but the intellectual and writing components are very exposed.",
+    "sector": "Education",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "researcher",
+      "lab scientist",
+      "R&D scientist"
+    ]
+  },
+  {
+    "id": "marine-engineer",
+    "title": "Marine Engineer",
+    "score": 4,
+    "rationale": "Marine engineering involves maintaining and repairing ship engines and systems — partly hands-on mechanical work, partly design and analysis. AI helps with predictive maintenance and system monitoring, but Nigerian marine engineers working on vessels still need to physically maintain equipment in engine rooms.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "naval architect",
+      "ship engineer"
+    ]
+  },
+  {
+    "id": "oil-spill-cleanup-worker",
+    "title": "Oil Spill Cleanup Worker",
+    "score": 1,
+    "rationale": "Cleaning up oil spills in the Niger Delta is gruelling physical work — using absorbents, booms, and manual labour in difficult terrain. AI could help with spill detection and mapping, but the actual cleanup requires human workers physically handling contaminated materials in challenging environments.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 15000,
+    "nigeria_unique": true,
+    "aliases": [
+      "environmental remediation worker",
+      "spill responder"
+    ]
+  },
+  {
+    "id": "quarry-worker",
+    "title": "Quarry Worker",
+    "score": 0,
+    "rationale": "Breaking rocks, crushing stone, and mining sand — quarry work in Nigeria is some of the most physically demanding labour there is. Workers operate in open pits with heavy equipment and manual tools. AI has absolutely no application in physically extracting and processing stone.",
+    "sector": "Mining & Oil/Gas",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "stone crusher",
+      "quarry labourer",
+      "sand miner"
+    ]
+  },
+  {
+    "id": "estate-surveyor",
+    "title": "Estate Surveyor",
+    "score": 6,
+    "rationale": "Estate surveying combines physical site inspections with analytical work — property valuation reports, market analysis, and investment advice. AI can handle the data analysis and report drafting well. But the physical inspections and client advisory in Nigeria's complex property market still need the human touch.",
+    "sector": "Real Estate",
+    "employment_estimate": 12000,
+    "nigeria_unique": false,
+    "aliases": [
+      "property consultant",
+      "real estate surveyor"
+    ]
+  },
+  {
+    "id": "town-planning-officer",
+    "title": "Town Planning Officer",
+    "score": 5,
+    "rationale": "Town planning officers review building plans, conduct site inspections, and enforce planning regulations. It's a mix of desk-based document review (exposed to AI) and physical site visits (not exposed). In Nigeria, navigating the bureaucratic and community aspects adds a human layer AI can't replicate.",
+    "sector": "Real Estate",
+    "employment_estimate": 8000,
+    "nigeria_unique": false,
+    "aliases": [
+      "planning officer",
+      "building control officer"
+    ]
+  },
+  {
+    "id": "digital-marketer",
+    "title": "Digital Marketer",
+    "score": 9,
+    "rationale": "Digital marketing is almost entirely computer-based — SEO, social media management, ad campaigns, content creation, analytics. AI tools already handle much of this. Nigerian digital marketers who rely on routine content scheduling and basic ad management are very exposed. The strategic thinking survives, but execution is being automated fast.",
+    "sector": "Information Technology",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "online marketer",
+      "SEO specialist",
+      "performance marketer"
+    ]
+  },
+  {
+    "id": "qa-tester",
+    "title": "QA Tester",
+    "score": 8,
+    "rationale": "Software testing is increasingly automated — AI can write test cases, execute test suites, identify bugs, and even do visual regression testing. Nigerian QA testers doing manual testing are very exposed. The strategic test planning and exploratory testing stay human, but routine testing is AI territory.",
+    "sector": "Information Technology",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "software tester",
+      "quality assurance engineer",
+      "test engineer"
+    ]
+  },
+  {
+    "id": "technical-writer",
+    "title": "Technical Writer",
+    "score": 9,
+    "rationale": "Technical writing — API documentation, user guides, release notes — is squarely in AI's strengths. AI can generate clear, structured documentation from code and specifications. Nigerian technical writers face high exposure because the output is primarily text-based and follows predictable patterns.",
+    "sector": "Information Technology",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "documentation writer",
+      "API writer"
+    ]
+  },
+  {
+    "id": "blockchain-developer",
+    "title": "Blockchain Developer",
+    "score": 8,
+    "rationale": "Blockchain development is entirely computer-based — writing smart contracts, building dApps, working with protocols. AI code generation tools are increasingly capable of writing Solidity and other blockchain code. Nigerian Web3 developers face the same exposure as their global peers — high on the coding side, with human judgment still needed for architecture.",
+    "sector": "Information Technology",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "Web3 developer",
+      "smart contract developer"
+    ]
+  },
+  {
+    "id": "sports-coach",
+    "title": "Sports Coach",
+    "score": 3,
+    "rationale": "Coaching is fundamentally physical and interpersonal — demonstrating techniques, motivating athletes, making real-time game decisions. AI can help with performance analytics and training plan optimization, but a Nigerian football coach on the pitch is doing human work. The data analysis side has exposure, but the coaching itself doesn't.",
+    "sector": "Education",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "trainer",
+      "athletics coach",
+      "football coach"
+    ]
+  },
+  {
+    "id": "professional-footballer",
+    "title": "Professional Footballer",
+    "score": 1,
+    "rationale": "Playing football is about as physical as work gets — running, kicking, tackling, and performing under pressure in front of crowds. AI helps with match analysis and training optimization behind the scenes, but an AI can't score a goal at the Teslim Balogun Stadium. The athlete's body is the product.",
+    "sector": "Media & Entertainment",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "soccer player",
+      "NPFL player"
+    ]
+  },
+  {
+    "id": "religious-leader",
+    "title": "Religious Leader",
+    "score": 2,
+    "rationale": "Pastors and imams in Nigeria lead congregations through personal presence, spiritual authority, and community relationships. The work is deeply interpersonal — preaching, counselling, visiting the sick, performing ceremonies. AI could help with sermon preparation or admin, but the spiritual leadership is entirely human.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 500000,
+    "nigeria_unique": false,
+    "aliases": [
+      "pastor",
+      "imam",
+      "clergyman"
+    ]
+  },
+  {
+    "id": "social-worker",
+    "title": "Social Worker",
+    "score": 4,
+    "rationale": "Social work in Nigeria involves visiting families, assessing living conditions, counselling individuals, and navigating community dynamics — all deeply human and interpersonal. AI can help with case management documentation and resource matching, but the fieldwork and relationship-building core stays human.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "community worker",
+      "welfare officer"
+    ]
+  },
+  {
+    "id": "ngo-worker",
+    "title": "NGO Worker",
+    "score": 6,
+    "rationale": "NGO work in Nigeria spans a wide range — from fieldwork in communities to report writing, grant proposals, and data collection. The office side is heavily exposed to AI (writing reports, analysing programme data, drafting proposals), but the community engagement and field implementation stays human. It's a meaningful split.",
+    "sector": "Government & Public Service",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "development worker",
+      "humanitarian worker",
+      "project officer"
+    ]
+  },
+  {
+    "id": "pharmacist-technician",
+    "title": "Pharmacist Technician",
+    "score": 4,
+    "rationale": "Pharmacy technicians in Nigeria dispense medications, manage inventory, and assist pharmacists — a mix of physical handling and knowledge work. AI can help with drug interaction checks and inventory management, but physically dispensing medicine and advising patients in person stays human.",
+    "sector": "Healthcare",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "pharmacy technician",
+      "pharmacy assistant"
+    ]
+  },
+  {
+    "id": "dental-technician",
+    "title": "Dental Technician",
+    "score": 3,
+    "rationale": "Dental technicians make crowns, dentures, and dental appliances — precise physical craftsmanship using moulds, materials, and specialized equipment. AI and 3D printing are changing dental lab work globally, but in Nigeria, most dental labs still rely on manual techniques. The digital design side is exposed, the handcraft less so.",
+    "sector": "Healthcare",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "dental lab technician",
+      "prosthodontist assistant"
+    ]
+  },
+  {
+    "id": "agricultural-economist",
+    "title": "Agricultural Economist",
+    "score": 7,
+    "rationale": "Agricultural economics is data-heavy — analysing crop yields, market prices, policy impacts, all done on computers. AI is excellent at this kind of economic modelling and data analysis. Nigerian agri-economists doing research and policy work face high exposure on their analytical tasks, though field surveys stay human.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "agri-economist",
+      "farm economist"
+    ]
+  },
+  {
+    "id": "bee-keeper",
+    "title": "Bee Keeper",
+    "score": 1,
+    "rationale": "Beekeeping in Nigeria means managing hives in forests or farms, harvesting honey, and dealing with bees physically. It's outdoor, hands-on agricultural work. AI might help with hive monitoring in advanced setups, but Nigerian beekeepers are working directly with bees in the bush. Very safe from AI.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "apiculturist",
+      "honey farmer"
+    ]
+  },
+  {
+    "id": "abattoir-worker",
+    "title": "Abattoir Worker",
+    "score": 0,
+    "rationale": "Slaughtering and processing animals at Nigerian abattoirs is intense physical work — handling livestock, butchering meat, working in challenging conditions. This is manual labour in its purest form. No AI is stepping into an abattoir in Agege to process cattle.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "butcher",
+      "slaughterman",
+      "meat processor"
+    ]
+  },
+  {
+    "id": "land-registry-officer",
+    "title": "Land Registry Officer",
+    "score": 6,
+    "rationale": "Land registration involves processing documents, verifying ownership records, and maintaining databases — increasingly digital work. AI can help with document verification and record management. In Nigeria, the system is still partly manual with physical files, but the digitization trend means growing AI exposure over time.",
+    "sector": "Real Estate",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "lands officer",
+      "title registration officer"
+    ]
+  },
+  {
+    "id": "sprayer-fumigator",
+    "title": "Sprayer/Fumigator",
+    "score": 1,
+    "rationale": "Spraying pesticides and fumigating buildings or farms is entirely physical — carrying equipment, applying chemicals, moving through spaces. AI could potentially help with pest identification or optimal spraying patterns, but the person with the sprayer tank on their back is doing all-human work.",
+    "sector": "Agriculture & Farming",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "pest control officer",
+      "fumigator"
+    ]
+  },
+  {
+    "id": "building-materials-seller",
+    "title": "Building Materials Seller",
+    "score": 2,
+    "rationale": "Selling cement, iron rods, and building materials in Nigerian markets is a physical, relationship-driven business. You're managing inventory in a warehouse, loading trucks, and negotiating with contractors face-to-face. AI might help with pricing and stock tracking, but the core trade is hands-on.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": [
+      "hardware seller",
+      "cement dealer",
+      "iron rod seller"
+    ]
+  },
+  {
+    "id": "printing-press-operator",
+    "title": "Printing Press Operator",
+    "score": 3,
+    "rationale": "Operating printing presses involves setting up machines, loading materials, monitoring print quality, and maintaining equipment — physical manufacturing work. AI can help with pre-press design and colour management, but running the actual press is hands-on. Digital design is exposed; machine operation isn't.",
+    "sector": "Manufacturing",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "printer",
+      "graphic printer",
+      "press man"
+    ]
+  },
+  {
+    "id": "signage-maker",
+    "title": "Signage Maker",
+    "score": 4,
+    "rationale": "Signage making in Nigeria spans design (increasingly digital, exposed to AI) and fabrication (physical — cutting, welding, installing). AI can generate designs and layouts, but someone still needs to physically produce and install the sign. The design half is exposed; the manufacturing half isn't.",
+    "sector": "Manufacturing",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "signwriter",
+      "sign maker",
+      "flex printer"
+    ]
+  },
+  {
+    "id": "boat-builder",
+    "title": "Boat Builder",
+    "score": 1,
+    "rationale": "Building canoes and boats in Nigeria's coastal and riverine communities is traditional craftsmanship — shaping wood, fitting planks, waterproofing hulls. It's entirely hands-on skilled labour passed through generations. AI has no role in physically constructing a boat on a Nigerian waterfront.",
+    "sector": "Manufacturing",
+    "employment_estimate": 20000,
+    "nigeria_unique": false,
+    "aliases": [
+      "canoe maker",
+      "shipwright"
+    ]
+  },
+  {
+    "id": "auctioneer",
+    "title": "Auctioneer",
+    "score": 5,
+    "rationale": "Auctioneering involves valuation (knowledge work, AI-exposed), marketing items, and conducting auctions (interpersonal, presence-based). Online auction platforms are growing, but in Nigeria, physical auctions for seized goods and property still dominate. The valuation and catalogue side is exposed; the performance side stays human.",
+    "sector": "Legal Services",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "auction house operator",
+      "bailiff"
+    ]
+  },
+  {
+    "id": "dispute-resolution-specialist",
+    "title": "Dispute Resolution Specialist",
+    "score": 5,
+    "rationale": "Mediation and arbitration require deep interpersonal skills — reading emotions, building trust, finding common ground between parties. AI can help with case research and document preparation, but the actual mediation process in Nigeria, often involving cultural and community dynamics, is fundamentally human work.",
+    "sector": "Legal Services",
+    "employment_estimate": 5000,
+    "nigeria_unique": false,
+    "aliases": [
+      "mediator",
+      "arbitrator"
+    ]
+  },
+  {
+    "id": "pepper-soup-joint-operator",
+    "title": "Pepper Soup Joint Operator",
+    "score": 1,
+    "rationale": "Running a pepper soup joint or beer parlour in Nigeria is pure hospitality — cooking, serving customers, managing the vibe of the place. The recipes are often secret family formulas, the atmosphere is the product. AI isn't making point-and-kill catfish pepper soup for your customers.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "pepper soup seller",
+      "beer parlour owner",
+      "spot operator"
+    ]
+  },
+  {
+    "id": "palm-wine-tapper",
+    "title": "Palm Wine Tapper",
+    "score": 0,
+    "rationale": "Climbing palm trees to tap wine is one of the most physically demanding and skill-intensive traditional occupations in Nigeria. You're literally scaling tall trees with a gourd and knife. There's no world where AI replaces someone climbing a palm tree in the morning dew to collect palm wine.",
+    "sector": "Food & Hospitality",
+    "employment_estimate": 100000,
+    "nigeria_unique": true,
+    "aliases": [
+      "palm wine seller",
+      "emu tapper"
+    ]
+  },
+  {
+    "id": "aso-oke-weaver",
+    "title": "Aso-Oke Weaver",
+    "score": 1,
+    "rationale": "Aso-oke weaving is a traditional Yoruba craft — working a loom by hand to create fabric strips that are sewn together. It's intricate, physical, cultural work done in workshops in places like Iseyin and Oyo. AI might help with pattern design, but the actual weaving is entirely manual craftsmanship.",
+    "sector": "Manufacturing",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": [
+      "aso oke maker",
+      "traditional weaver"
+    ]
+  },
+  {
+    "id": "adire-maker",
+    "title": "Adire Maker",
+    "score": 1,
+    "rationale": "Making adire (tie-dye and resist-dyed) fabric is a traditional Yoruba art involving tying, stitching, waxing, and dyeing cloth by hand. Each piece is unique. AI could generate pattern ideas, but the physical dyeing process in Abeokuta workshops is purely handcraft. The art form is culturally protected.",
+    "sector": "Manufacturing",
+    "employment_estimate": 20000,
+    "nigeria_unique": true,
+    "aliases": [
+      "adire designer",
+      "batik maker",
+      "tie-dye artisan"
+    ]
+  },
+  {
+    "id": "scaffolder",
+    "title": "Scaffolder",
+    "score": 0,
+    "rationale": "Erecting scaffolding on Nigerian construction sites is dangerous physical work — climbing heights, carrying heavy metal poles, assembling structures. It requires strength, balance, and coordination. AI has zero application in physically building scaffolding.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "scaffold erector",
+      "scaffolding worker"
+    ]
+  },
+  {
+    "id": "pop-installer",
+    "title": "POP Installer",
+    "score": 1,
+    "rationale": "Installing POP (Plaster of Paris) ceilings in Nigerian homes and offices is skilled manual work — mixing materials, mounting frames, applying plaster, creating designs. It's physical, on-site work that requires a steady hand and an eye for detail. AI can't install your ceiling.",
+    "sector": "Construction & Trades",
+    "employment_estimate": 100000,
+    "nigeria_unique": true,
+    "aliases": [
+      "POP ceiling installer",
+      "ceiling designer",
+      "screeder"
+    ]
+  },
+  {
+    "id": "nurse-aide",
+    "title": "Nurse Aide",
+    "score": 2,
+    "rationale": "Nurse aides in Nigeria help with direct patient care — bathing, feeding, moving patients, taking vitals. It's hands-on healthcare work that requires physical presence and compassion. AI could help with patient monitoring and record-keeping, but the bedside care stays entirely human.",
+    "sector": "Healthcare",
+    "employment_estimate": 50000,
+    "nigeria_unique": false,
+    "aliases": [
+      "nursing assistant",
+      "patient care assistant",
+      "ward attendant"
+    ]
+  },
+  {
+    "id": "laboratory-technician",
+    "title": "Laboratory Technician",
+    "score": 4,
+    "rationale": "Lab technicians handle samples, run tests, and operate equipment — a mix of physical lab work and data interpretation. AI is already helping with result analysis and pattern recognition in diagnostics. Nigerian lab techs doing routine tests face exposure on the analysis side, but the physical sample handling stays manual.",
+    "sector": "Healthcare",
+    "employment_estimate": 30000,
+    "nigeria_unique": false,
+    "aliases": [
+      "lab technician",
+      "lab assistant"
+    ]
+  },
+  {
+    "id": "speech-therapist",
+    "title": "Speech Therapist",
+    "score": 4,
+    "rationale": "Speech therapy is deeply personal — working one-on-one with patients, observing their speech patterns, and providing physical exercises and feedback. AI apps for speech practice exist, but the human therapist's ability to assess, motivate, and adapt treatment in real time is the core value. Low AI replacement risk despite some tool exposure.",
+    "sector": "Healthcare",
+    "employment_estimate": 2000,
+    "nigeria_unique": false,
+    "aliases": [
+      "speech pathologist",
+      "language therapist"
+    ]
+  },
+  {
+    "id": "occupational-therapist",
+    "title": "Occupational Therapist",
+    "score": 3,
+    "rationale": "OTs work hands-on with patients to develop motor skills, adapt environments, and improve daily functioning. It's physical, interpersonal, and highly individualized. AI can assist with assessment tools and treatment planning, but the actual therapy sessions require human presence, touch, and judgment.",
+    "sector": "Healthcare",
+    "employment_estimate": 3000,
+    "nigeria_unique": false,
+    "aliases": [
+      "OT",
+      "rehab therapist"
+    ]
+  },
+  {
+    "id": "auto-spare-parts-dealer",
+    "title": "Auto Spare Parts Dealer",
+    "score": 2,
+    "rationale": "The spare parts market in Ladipo or Nnewi is pure Nigerian hustle — knowing which part fits which car, sourcing from importers, negotiating prices, and physically managing inventory. It's trade knowledge built over years of apprenticeship. AI might help with cataloguing, but the trade runs on human expertise and relationships.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 500000,
+    "nigeria_unique": true,
+    "aliases": [
+      "spare parts seller",
+      "motor parts dealer",
+      "Ladipo seller"
+    ]
+  },
+  {
+    "id": "phone-accessories-seller",
+    "title": "Phone Accessories Seller",
+    "score": 2,
+    "rationale": "Selling phone cases, chargers, and screen protectors at Computer Village or in market stalls is face-to-face retail. You're physically managing stock, demonstrating products, and haggling with customers. AI might help online sellers with listings, but the market stall version is all human interaction.",
+    "sector": "Retail & Commerce",
+    "employment_estimate": 300000,
+    "nigeria_unique": false,
+    "aliases": [
+      "GSM accessories seller",
+      "phone vendor"
+    ]
+  },
+  {
+    "id": "forex-analyst",
+    "title": "Forex Analyst",
+    "score": 9,
+    "rationale": "Forex analysis is entirely computer-based — chart analysis, economic indicators, market predictions, trading algorithms. AI is already better than most humans at pattern recognition in financial data. Nigerian forex analysts and traders face very high exposure because their core work is exactly what AI excels at.",
+    "sector": "Financial Services",
+    "employment_estimate": 10000,
+    "nigeria_unique": false,
+    "aliases": [
+      "forex trader",
+      "currency analyst"
+    ]
+  },
+  {
+    "id": "compliance-officer",
+    "title": "Compliance Officer",
+    "score": 7,
+    "rationale": "Compliance work is document-heavy — reviewing regulations, monitoring transactions, writing reports, ensuring policy adherence. AI excels at scanning for compliance violations and flagging suspicious activity. Nigerian compliance officers in banks face high exposure on routine monitoring, though regulatory judgment and relationship management stay human.",
+    "sector": "Financial Services",
+    "employment_estimate": 15000,
+    "nigeria_unique": false,
+    "aliases": [
+      "regulatory compliance officer",
+      "AML officer"
+    ]
+  },
+  {
+    "id": "diesel-supplier",
+    "title": "Diesel Supplier",
+    "score": 2,
+    "rationale": "Supplying diesel in Nigeria is a logistics and physical distribution business — managing fuel storage, arranging deliveries, dealing with suppliers at depots. AI could help with route optimization and demand forecasting, but the core business is physical fuel handling and relationship-based trading.",
+    "sector": "Utilities & Energy",
+    "employment_estimate": 30000,
+    "nigeria_unique": true,
+    "aliases": [
+      "AGO supplier",
+      "diesel distributor"
+    ]
+  },
+  {
+    "id": "wheelbarrow-pusher",
+    "title": "Wheelbarrow Pusher",
+    "score": 0,
+    "rationale": "Pushing a wheelbarrow of goods through Nigerian markets and construction sites is pure physical labour — strength, endurance, and navigating crowded spaces. There's literally no technology involved, let alone AI. This is one of the most manual jobs that exists.",
+    "sector": "Transportation",
+    "employment_estimate": 300000,
+    "nigeria_unique": true,
+    "aliases": [
+      "wheelbarrow boy",
+      "truck pusher",
+      "barrow boy"
+    ]
+  },
+  {
+    "id": "car-wash-operator",
+    "title": "Car Wash Operator",
+    "score": 0,
+    "rationale": "Washing cars by hand at Nigerian car wash spots is entirely physical — hosing, scrubbing, drying, detailing. Automated car washes exist globally but Nigerian car washes are human-powered operations. AI has zero relevance to physically washing a car.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": false,
+    "aliases": [
+      "car washer",
+      "auto detailer"
+    ]
+  },
+  {
+    "id": "panel-beater",
+    "title": "Panel Beater",
+    "score": 1,
+    "rationale": "Panel beating is skilled physical work — hammering out dents, reshaping metal body panels, welding, and filling. Nigerian panel beaters work with their hands and basic tools to restore damaged vehicles. AI can't swing a hammer or operate a welding torch. The craft is completely safe from automation.",
+    "sector": "Transportation",
+    "employment_estimate": 200000,
+    "nigeria_unique": true,
+    "aliases": [
+      "auto body repairer",
+      "body work specialist"
+    ]
+  },
+  {
+    "id": "spray-painter-auto",
+    "title": "Spray Painter (Auto)",
+    "score": 1,
+    "rationale": "Auto spray painting requires physical skill — surface prep, masking, mixing paint, and applying even coats with a spray gun. Nigerian auto painters work in open workshops with practiced technique. AI could theoretically help with colour matching, but the physical painting is entirely human craftsmanship.",
+    "sector": "Transportation",
+    "employment_estimate": 100000,
+    "nigeria_unique": false,
+    "aliases": [
+      "auto painter",
+      "car painter"
+    ]
+  }
+]

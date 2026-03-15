@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Exposure of the Nigerian Job Market</title>
+<meta name="description" content="280 Nigerian occupations mapped by AI exposure. How vulnerable is your job?">
+<meta property="og:title" content="AI Exposure of the Nigerian Job Market">
+<meta property="og:description" content="280 Nigerian occupations mapped by AI exposure score. Area = employment, color = AI exposure.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy: #0E2A47;
+  --blue: #1A4A6E;
+  --amber: #C9A227;
+  --coral: #D4553A;
+  --deep-red: #B22222;
+  --bg: #0B1929;
+  --sidebar-bg: #0D1F33;
+  --text: #E8ECF0;
+  --text-muted: #8899AA;
+  --border: #1A3550;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* ── Sidebar ── */
+#sidebar {
+  width: 340px;
+  min-width: 340px;
+  height: 100vh;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 10;
+}
+
+#sidebar::-webkit-scrollbar { width: 4px; }
+#sidebar::-webkit-scrollbar-track { background: transparent; }
+#sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+.sidebar-header {
+  padding: 28px 24px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.sidebar-header .subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.sidebar-section {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+/* Search */
+.search-wrap {
+  position: relative;
+}
+
+.search-wrap input {
+  width: 100%;
+  padding: 10px 36px 10px 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-wrap input:focus {
+  border-color: var(--amber);
+}
+
+.search-wrap input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-clear {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  display: none;
+  padding: 4px;
+}
+
+.search-clear.visible { display: block; }
+
+/* Toggle button */
+.toggle-btn {
+  width: 100%;
+  padding: 10px 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  margin-top: 12px;
+}
+
+.toggle-btn:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.toggle-btn.active {
+  background: rgba(201, 162, 39, 0.15);
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.toggle-btn .indicator {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  margin-right: 8px;
+  transition: background 0.2s;
+}
+
+.toggle-btn.active .indicator {
+  background: var(--amber);
+}
+
+/* Stats */
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 6px 0;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.stat-value {
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Histogram */
+.histogram {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 60px;
+  margin-top: 10px;
+}
+
+.histogram-bar-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.histogram-bar {
+  width: 100%;
+  border-radius: 2px 2px 0 0;
+  min-height: 2px;
+  transition: height 0.3s;
+}
+
+.histogram-label {
+  font-size: 9px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tier breakdown */
+.tier-row {
+  display: flex;
+  align-items: center;
+  padding: 5px 0;
+  gap: 10px;
+}
+
+.tier-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.tier-name {
+  font-size: 13px;
+  flex: 1;
+}
+
+.tier-count {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+/* Footer */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px 24px;
+  border-top: 1px solid var(--border);
+}
+
+.sidebar-footer p {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.sidebar-footer a {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+.sidebar-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ── Treemap area ── */
+#treemap-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+#treemap-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Tooltip ── */
+#tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: rgba(13, 31, 51, 0.96);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 18px;
+  min-width: 220px;
+  max-width: 320px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  z-index: 100;
+  opacity: 0;
+  transition: opacity 0.12s;
+  backdrop-filter: blur(8px);
+}
+
+#tooltip.visible { opacity: 1; }
+
+#tooltip .tt-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #fff;
+}
+
+#tooltip .tt-sector {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+#tooltip .tt-score-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+#tooltip .tt-score {
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+#tooltip .tt-score-label {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+#tooltip .tt-emp {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#tooltip .tt-badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 8px;
+  background: rgba(201,162,39,0.2);
+  color: var(--amber);
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* ── Detail modal ── */
+#detail-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+#detail-overlay.open { display: flex; }
+
+#detail-panel {
+  background: var(--sidebar-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 520px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+}
+
+#detail-panel::-webkit-scrollbar { width: 4px; }
+#detail-panel::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+.detail-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255,255,255,0.06);
+  border: none;
+  color: var(--text-muted);
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.detail-close:hover { background: rgba(255,255,255,0.12); }
+
+.detail-score-big {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.detail-score-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.detail-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.detail-sector {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.detail-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(201,162,39,0.2);
+  color: var(--amber);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.detail-emp {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.detail-rationale {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+.detail-aliases {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.detail-aliases span {
+  display: inline-block;
+  background: rgba(255,255,255,0.06);
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin: 2px 4px 2px 0;
+  font-size: 11px;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  background: rgba(201,162,39,0.15);
+  border: 1px solid var(--amber);
+  border-radius: 8px;
+  color: var(--amber);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.share-btn:hover { background: rgba(201,162,39,0.25); }
+
+.share-btn.copied {
+  background: rgba(201,162,39,0.3);
+}
+
+/* ── Mobile hamburger ── */
+#mobile-bar {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 56px;
+  background: var(--sidebar-bg);
+  border-bottom: 1px solid var(--border);
+  z-index: 50;
+  padding: 0 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#mobile-bar h1 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+#hamburger {
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 24px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* ── Mobile cards ── */
+#card-list {
+  display: none;
+  padding: 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.card-item {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.card-item:hover, .card-item:active {
+  background: rgba(255,255,255,0.08);
+}
+
+.card-item.dimmed {
+  opacity: 0.15;
+}
+
+.card-score {
+  font-size: 20px;
+  font-weight: 800;
+  min-width: 36px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-meta {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.card-ng-badge {
+  font-size: 9px;
+  background: rgba(201,162,39,0.2);
+  color: var(--amber);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  #sidebar {
+    position: fixed;
+    left: -340px;
+    top: 0;
+    height: 100vh;
+    transition: left 0.3s ease;
+    z-index: 60;
+  }
+  #sidebar.mobile-open { left: 0; }
+
+  #mobile-bar { display: flex; }
+
+  #treemap-container {
+    display: none;
+  }
+
+  #card-list {
+    display: block;
+    margin-top: 56px;
+    height: calc(100vh - 56px);
+  }
+
+  #app {
+    flex-direction: column;
+  }
+
+  #detail-panel {
+    max-width: 100%;
+    width: 95%;
+    border-radius: 12px;
+    padding: 24px;
+  }
+
+  .detail-score-big { font-size: 48px; }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  #sidebar { width: 280px; min-width: 280px; }
+}
+</style>
+</head>
+<body>
+
+<div id="mobile-bar">
+  <h1>AI Exposure - Nigerian Jobs</h1>
+  <button id="hamburger">&#9776;</button>
+</div>
+
+<div id="app">
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <h1>AI Exposure of the Nigerian Job Market</h1>
+      <p class="subtitle">280 occupations &middot; area&nbsp;=&nbsp;employment &middot; color&nbsp;=&nbsp;AI&nbsp;exposure</p>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Search</h3>
+      <div class="search-wrap">
+        <input type="text" id="search-input" placeholder="Search jobs..." autocomplete="off">
+        <button class="search-clear" id="search-clear">&times;</button>
+      </div>
+      <button class="toggle-btn" id="nigeria-toggle">
+        <span class="indicator"></span>Show Nigeria-unique jobs only
+      </button>
+    </div>
+
+    <div class="sidebar-section" id="stats-section">
+      <h3>Overview</h3>
+      <div class="stat-row">
+        <span class="stat-label">Total occupations</span>
+        <span class="stat-value" id="stat-total">280</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Total employment</span>
+        <span class="stat-value" id="stat-employment">—</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Weighted avg. exposure</span>
+        <span class="stat-value" id="stat-avg">—</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">Nigeria-unique jobs</span>
+        <span class="stat-value" id="stat-ng">—</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Distribution by Score</h3>
+      <div class="histogram" id="histogram"></div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Exposure Tiers</h3>
+      <div id="tier-breakdown"></div>
+    </div>
+
+    <div class="sidebar-footer">
+      <p>Scores estimate how much of each job's core tasks could be augmented or replaced by current and near-term AI. Area reflects estimated Nigerian employment. This is directional, not predictive.</p>
+      <p>Built by <a href="#">Ayobami</a> &middot; Inspired by <a href="https://karpathy.github.io/2025/01/16/aiex/" target="_blank" rel="noopener">Karpathy</a></p>
+      <p><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </aside>
+
+  <div id="treemap-container">
+    <canvas id="treemap-canvas"></canvas>
+  </div>
+
+  <div id="card-list"></div>
+</div>
+
+<!-- Tooltip -->
+<div id="tooltip">
+  <div class="tt-title"></div>
+  <div class="tt-sector"></div>
+  <div class="tt-score-row">
+    <span class="tt-score"></span>
+    <span class="tt-score-label">/ 10 AI exposure</span>
+  </div>
+  <div class="tt-emp"></div>
+  <div class="tt-badge" style="display:none">Nigeria-unique</div>
+</div>
+
+<!-- Detail overlay -->
+<div id="detail-overlay">
+  <div id="detail-panel">
+    <button class="detail-close">&times;</button>
+    <div class="detail-score-big"></div>
+    <div class="detail-score-label">out of 10 — AI Exposure Score</div>
+    <div class="detail-title"></div>
+    <div class="detail-sector"></div>
+    <div class="detail-badge" style="display:none">Nigeria-unique</div>
+    <div class="detail-emp"></div>
+    <div class="detail-rationale"></div>
+    <div class="detail-aliases"></div>
+    <button class="share-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+      Share this result
+    </button>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════
+// AI Exposure of the Nigerian Job Market — Complete App
+// ═══════════════════════════════════════════════════════════════
+
+(function() {
+'use strict';
+
+// ── Color scale ──
+const COLOR_STOPS = [
+  { stop: 0,  r: 14,  g: 42,  b: 71  }, // #0E2A47 navy
+  { stop: 3,  r: 26,  g: 74,  b: 110 }, // #1A4A6E blue
+  { stop: 5,  r: 201, g: 162, b: 39  }, // #C9A227 amber
+  { stop: 7,  r: 212, g: 85,  b: 58  }, // #D4553A coral
+  { stop: 10, r: 178, g: 34,  b: 34  }, // #B22222 deep red
+];
+
+function scoreColor(score) {
+  if (score <= 0) return COLOR_STOPS[0];
+  if (score >= 10) return COLOR_STOPS[COLOR_STOPS.length - 1];
+  let lo = COLOR_STOPS[0], hi = COLOR_STOPS[COLOR_STOPS.length - 1];
+  for (let i = 0; i < COLOR_STOPS.length - 1; i++) {
+    if (score >= COLOR_STOPS[i].stop && score <= COLOR_STOPS[i + 1].stop) {
+      lo = COLOR_STOPS[i];
+      hi = COLOR_STOPS[i + 1];
+      break;
+    }
+  }
+  const t = (score - lo.stop) / (hi.stop - lo.stop);
+  return {
+    r: Math.round(lo.r + (hi.r - lo.r) * t),
+    g: Math.round(lo.g + (hi.g - lo.g) * t),
+    b: Math.round(lo.b + (hi.b - lo.b) * t),
+  };
+}
+
+function colorStr(c) { return `rgb(${c.r},${c.g},${c.b})`; }
+function colorStrAlpha(c, a) { return `rgba(${c.r},${c.g},${c.b},${a})`; }
+
+// ── Squarify layout ──
+function squarify(items, x, y, w, h) {
+  // items: [{...job, area: number}] sorted descending by area
+  // Returns [{...job, rx, ry, rw, rh}]
+  if (items.length === 0) return [];
+  const totalArea = items.reduce((s, d) => s + d.area, 0);
+  if (totalArea <= 0 || w <= 0 || h <= 0) return [];
+
+  // Scale areas to fit rectangle
+  const scale = (w * h) / totalArea;
+  const scaled = items.map(d => ({ ...d, scaledArea: d.area * scale }));
+
+  const result = [];
+  layoutStrip(scaled, x, y, w, h, result);
+  return result;
+}
+
+function layoutStrip(items, x, y, w, h, result) {
+  if (items.length === 0) return;
+  if (items.length === 1) {
+    result.push({ ...items[0], rx: x, ry: y, rw: w, rh: h });
+    return;
+  }
+
+  const totalArea = items.reduce((s, d) => s + d.scaledArea, 0);
+  const shortSide = Math.min(w, h);
+
+  let row = [];
+  let rowArea = 0;
+  let bestRatio = Infinity;
+
+  for (let i = 0; i < items.length; i++) {
+    const testRow = [...row, items[i]];
+    const testArea = rowArea + items[i].scaledArea;
+    const ratio = worstRatio(testRow, testArea, shortSide);
+
+    if (ratio <= bestRatio) {
+      row = testRow;
+      rowArea = testArea;
+      bestRatio = ratio;
+    } else {
+      // Lay out current row
+      layRow(row, rowArea, x, y, w, h, result);
+      const remaining = items.slice(i);
+      // Advance position
+      const rowLen = rowArea / shortSide;
+      if (w <= h) {
+        layoutStrip(remaining, x, y + rowLen, w, h - rowLen, result);
+      } else {
+        layoutStrip(remaining, x + rowLen, y, w - rowLen, h, result);
+      }
+      return;
+    }
+  }
+
+  // Final row
+  if (row.length > 0) {
+    layRow(row, rowArea, x, y, w, h, result);
+  }
+}
+
+function worstRatio(row, rowArea, shortSide) {
+  if (row.length === 0 || rowArea === 0) return Infinity;
+  const s2 = shortSide * shortSide;
+  let worst = 0;
+  for (const item of row) {
+    const r1 = (s2 * item.scaledArea) / (rowArea * rowArea);
+    const r2 = (rowArea * rowArea) / (s2 * item.scaledArea);
+    worst = Math.max(worst, Math.max(r1, r2));
+  }
+  return worst;
+}
+
+function layRow(row, rowArea, x, y, w, h, result) {
+  const shortSide = Math.min(w, h);
+  const rowLen = rowArea / shortSide;
+
+  let offset = 0;
+  for (const item of row) {
+    const itemLen = item.scaledArea / rowLen;
+    if (w <= h) {
+      result.push({ ...item, rx: x + offset, ry: y, rw: itemLen, rh: rowLen });
+      offset += itemLen;
+    } else {
+      result.push({ ...item, rx: x, ry: y + offset, rw: rowLen, rh: itemLen });
+      offset += itemLen;
+    }
+  }
+}
+
+// ── Hierarchical squarify (group by sector) ──
+function layoutTreemap(jobs, width, height) {
+  // Group by sector
+  const sectorMap = new Map();
+  for (const j of jobs) {
+    if (!sectorMap.has(j.sector)) sectorMap.set(j.sector, []);
+    sectorMap.get(j.sector).push(j);
+  }
+
+  // Create sector-level items
+  const sectors = [];
+  for (const [name, sectorJobs] of sectorMap) {
+    const totalEmp = sectorJobs.reduce((s, j) => s + j.employment_estimate, 0);
+    sectors.push({ name, jobs: sectorJobs, area: totalEmp });
+  }
+  sectors.sort((a, b) => b.area - a.area);
+
+  // Squarify sectors
+  const PAD = 2;
+  const sectorRects = squarify(sectors, 0, 0, width, height);
+
+  // Squarify jobs within each sector
+  const rects = [];
+  for (const sr of sectorRects) {
+    const innerX = sr.rx + PAD;
+    const innerY = sr.ry + PAD;
+    const innerW = sr.rw - PAD * 2;
+    const innerH = sr.rh - PAD * 2;
+    if (innerW <= 0 || innerH <= 0) continue;
+
+    const sectorJobs = sr.jobs.map(j => ({ ...j, area: j.employment_estimate }));
+    sectorJobs.sort((a, b) => b.area - a.area);
+    const jobRects = squarify(sectorJobs, innerX, innerY, innerW, innerH);
+    rects.push(...jobRects);
+  }
+
+  return rects;
+}
+
+// ── State ──
+let allJobs = [];
+let rects = [];
+let hoveredRect = null;
+let searchTerm = '';
+let nigeriaOnly = false;
+let matchedIds = null; // null = show all
+
+// ── DOM refs ──
+const canvas = document.getElementById('treemap-canvas');
+const ctx = canvas.getContext('2d');
+const tooltip = document.getElementById('tooltip');
+const searchInput = document.getElementById('search-input');
+const searchClear = document.getElementById('search-clear');
+const nigeriaToggle = document.getElementById('nigeria-toggle');
+const detailOverlay = document.getElementById('detail-overlay');
+const detailPanel = document.getElementById('detail-panel');
+const cardList = document.getElementById('card-list');
+const sidebar = document.getElementById('sidebar');
+const hamburger = document.getElementById('hamburger');
+
+// ── Format helpers ──
+function fmtNum(n) {
+  if (n >= 1e6) return (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M';
+  if (n >= 1e3) return (n / 1e3).toFixed(0) + 'K';
+  return n.toString();
+}
+
+function fmtNumFull(n) {
+  return n.toLocaleString('en-NG');
+}
+
+// ── Canvas rendering ──
+let canvasWidth = 0, canvasHeight = 0;
+
+function resizeCanvas() {
+  const container = document.getElementById('treemap-container');
+  const dpr = window.devicePixelRatio || 1;
+  const rect = container.getBoundingClientRect();
+  canvasWidth = rect.width;
+  canvasHeight = rect.height;
+  canvas.width = canvasWidth * dpr;
+  canvas.height = canvasHeight * dpr;
+  canvas.style.width = canvasWidth + 'px';
+  canvas.style.height = canvasHeight + 'px';
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+
+function computeLayout() {
+  if (canvasWidth > 0 && canvasHeight > 0) {
+    rects = layoutTreemap(allJobs, canvasWidth, canvasHeight);
+  }
+}
+
+function isHighlighted(job) {
+  if (matchedIds !== null && !matchedIds.has(job.id)) return false;
+  return true;
+}
+
+function drawTreemap() {
+  ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+  const GAP = 1;
+
+  for (const r of rects) {
+    const x = r.rx + GAP / 2;
+    const y = r.ry + GAP / 2;
+    const w = r.rw - GAP;
+    const h = r.rh - GAP;
+    if (w <= 0 || h <= 0) continue;
+
+    const c = scoreColor(r.score);
+    const highlighted = isHighlighted(r);
+    const isHovered = hoveredRect && hoveredRect.id === r.id;
+
+    ctx.save();
+    if (!highlighted) {
+      ctx.globalAlpha = 0.12;
+    } else if (isHovered) {
+      ctx.globalAlpha = 1;
+    } else {
+      ctx.globalAlpha = matchedIds !== null ? 0.9 : 0.85;
+    }
+
+    // Fill
+    ctx.fillStyle = colorStr(c);
+    ctx.beginPath();
+    roundRect(ctx, x, y, w, h, 2);
+    ctx.fill();
+
+    // Hover border
+    if (isHovered && highlighted) {
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = '#fff';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      roundRect(ctx, x, y, w, h, 2);
+      ctx.stroke();
+    }
+
+    // Label
+    if (highlighted && w > 30 && h > 16) {
+      ctx.globalAlpha = 1;
+      const maxFontSize = Math.min(w / 6, h / 2, 16);
+      const fontSize = Math.max(8, maxFontSize);
+      ctx.font = `600 ${fontSize}px Inter, sans-serif`;
+      ctx.fillStyle = r.score >= 4 ? 'rgba(255,255,255,0.95)' : 'rgba(255,255,255,0.85)';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+
+      let label = r.title;
+      const measured = ctx.measureText(label);
+      if (measured.width > w - 6) {
+        // Truncate
+        while (label.length > 3 && ctx.measureText(label + '...').width > w - 6) {
+          label = label.slice(0, -1);
+        }
+        label += '...';
+      }
+      ctx.fillText(label, x + w / 2, y + h / 2);
+    }
+
+    ctx.restore();
+  }
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+// ── Hit detection ──
+function findRect(px, py) {
+  // Reverse order to pick top-most
+  for (let i = rects.length - 1; i >= 0; i--) {
+    const r = rects[i];
+    if (px >= r.rx && px <= r.rx + r.rw && py >= r.ry && py <= r.ry + r.rh) {
+      return r;
+    }
+  }
+  return null;
+}
+
+// ── Tooltip ──
+function showTooltip(r, mx, my) {
+  const c = scoreColor(r.score);
+  tooltip.querySelector('.tt-title').textContent = r.title;
+  tooltip.querySelector('.tt-sector').textContent = r.sector;
+  tooltip.querySelector('.tt-score').textContent = r.score;
+  tooltip.querySelector('.tt-score').style.color = colorStr(c);
+  tooltip.querySelector('.tt-emp').textContent = fmtNumFull(r.employment_estimate) + ' estimated workers';
+  const badge = tooltip.querySelector('.tt-badge');
+  badge.style.display = r.nigeria_unique ? 'inline-block' : 'none';
+
+  tooltip.classList.add('visible');
+
+  // Position
+  const tw = tooltip.offsetWidth;
+  const th = tooltip.offsetHeight;
+  let tx = mx + 16;
+  let ty = my + 16;
+  if (tx + tw > window.innerWidth - 10) tx = mx - tw - 16;
+  if (ty + th > window.innerHeight - 10) ty = my - th - 16;
+  tooltip.style.left = tx + 'px';
+  tooltip.style.top = ty + 'px';
+}
+
+function hideTooltip() {
+  tooltip.classList.remove('visible');
+}
+
+// ── Detail panel ──
+function openDetail(job) {
+  const c = scoreColor(job.score);
+  detailPanel.querySelector('.detail-score-big').textContent = job.score;
+  detailPanel.querySelector('.detail-score-big').style.color = colorStr(c);
+  detailPanel.querySelector('.detail-title').textContent = job.title;
+  detailPanel.querySelector('.detail-sector').textContent = job.sector;
+  detailPanel.querySelector('.detail-emp').textContent = fmtNumFull(job.employment_estimate) + ' estimated workers in Nigeria';
+  detailPanel.querySelector('.detail-rationale').textContent = job.rationale;
+
+  const badge = detailPanel.querySelector('.detail-badge');
+  badge.style.display = job.nigeria_unique ? 'inline-block' : 'none';
+
+  const aliasDiv = detailPanel.querySelector('.detail-aliases');
+  if (job.aliases && job.aliases.length > 0) {
+    aliasDiv.innerHTML = 'Also known as: ' + job.aliases.map(a => `<span>${a}</span>`).join('');
+    aliasDiv.style.display = 'block';
+  } else {
+    aliasDiv.style.display = 'none';
+  }
+
+  // Share button
+  const shareBtn = detailPanel.querySelector('.share-btn');
+  shareBtn.classList.remove('copied');
+  shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Share this result';
+  shareBtn.onclick = function() {
+    const url = window.location.origin + window.location.pathname + '#' + job.id;
+    const text = `My job as a ${job.title} scores ${job.score}/10 on AI exposure in Nigeria. How about yours? ${url}`;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text).then(() => {
+        shareBtn.classList.add('copied');
+        shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Copied!';
+        setTimeout(() => {
+          shareBtn.classList.remove('copied');
+          shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Share this result';
+        }, 2000);
+      });
+    }
+  };
+
+  // Update hash
+  history.replaceState(null, '', '#' + job.id);
+
+  detailOverlay.classList.add('open');
+}
+
+function closeDetail() {
+  detailOverlay.classList.remove('open');
+  history.replaceState(null, '', window.location.pathname);
+}
+
+// ── Search ──
+function fuzzyMatch(query, text) {
+  query = query.toLowerCase();
+  text = text.toLowerCase();
+  if (text.includes(query)) return true;
+  // Simple fuzzy: all chars of query appear in order in text
+  let qi = 0;
+  for (let i = 0; i < text.length && qi < query.length; i++) {
+    if (text[i] === query[qi]) qi++;
+  }
+  return qi === query.length;
+}
+
+function updateFilter() {
+  if (searchTerm === '' && !nigeriaOnly) {
+    matchedIds = null;
+  } else {
+    matchedIds = new Set();
+    for (const j of allJobs) {
+      let matches = true;
+      if (nigeriaOnly && !j.nigeria_unique) matches = false;
+      if (searchTerm !== '' && matches) {
+        const searchable = j.title + ' ' + (j.aliases || []).join(' ');
+        if (!fuzzyMatch(searchTerm, searchable)) matches = false;
+      }
+      if (matches) matchedIds.add(j.id);
+    }
+  }
+  drawTreemap();
+  updateCards();
+}
+
+// ── Sidebar stats ──
+function buildStats() {
+  const totalEmp = allJobs.reduce((s, j) => s + j.employment_estimate, 0);
+  let weightedSum = 0;
+  for (const j of allJobs) weightedSum += j.score * j.employment_estimate;
+  const weightedAvg = weightedSum / totalEmp;
+  const ngCount = allJobs.filter(j => j.nigeria_unique).length;
+
+  document.getElementById('stat-total').textContent = allJobs.length;
+  document.getElementById('stat-employment').textContent = fmtNum(totalEmp);
+  document.getElementById('stat-avg').textContent = weightedAvg.toFixed(1) + ' / 10';
+  document.getElementById('stat-ng').textContent = ngCount;
+
+  // Histogram
+  const histogram = document.getElementById('histogram');
+  const counts = new Array(11).fill(0);
+  for (const j of allJobs) counts[j.score]++;
+  const maxCount = Math.max(...counts);
+
+  histogram.innerHTML = '';
+  for (let i = 0; i <= 10; i++) {
+    const wrap = document.createElement('div');
+    wrap.className = 'histogram-bar-wrap';
+    const bar = document.createElement('div');
+    bar.className = 'histogram-bar';
+    const pct = maxCount > 0 ? (counts[i] / maxCount) * 100 : 0;
+    bar.style.height = Math.max(2, pct) + '%';
+    bar.style.backgroundColor = colorStr(scoreColor(i));
+    bar.title = `Score ${i}: ${counts[i]} jobs`;
+    const label = document.createElement('div');
+    label.className = 'histogram-label';
+    label.textContent = i;
+    wrap.appendChild(bar);
+    wrap.appendChild(label);
+    histogram.appendChild(wrap);
+  }
+
+  // Tier breakdown
+  const tiers = [
+    { name: 'Minimal (0-2)', lo: 0, hi: 2, color: scoreColor(1) },
+    { name: 'Low (3-4)', lo: 3, hi: 4, color: scoreColor(3.5) },
+    { name: 'Moderate (5-6)', lo: 5, hi: 6, color: scoreColor(5.5) },
+    { name: 'High (7-8)', lo: 7, hi: 8, color: scoreColor(7.5) },
+    { name: 'Critical (9-10)', lo: 9, hi: 10, color: scoreColor(9.5) },
+  ];
+
+  const tierDiv = document.getElementById('tier-breakdown');
+  tierDiv.innerHTML = '';
+  for (const t of tiers) {
+    const count = allJobs.filter(j => j.score >= t.lo && j.score <= t.hi).length;
+    const row = document.createElement('div');
+    row.className = 'tier-row';
+    row.innerHTML = `
+      <div class="tier-color" style="background:${colorStr(t.color)}"></div>
+      <div class="tier-name">${t.name}</div>
+      <div class="tier-count">${count}</div>
+    `;
+    tierDiv.appendChild(row);
+  }
+}
+
+// ── Mobile cards ──
+function buildCards() {
+  const sorted = [...allJobs].sort((a, b) => b.score - a.score || b.employment_estimate - a.employment_estimate);
+  cardList.innerHTML = '';
+  for (const j of sorted) {
+    const card = document.createElement('div');
+    card.className = 'card-item';
+    card.dataset.id = j.id;
+    const c = scoreColor(j.score);
+    card.innerHTML = `
+      <div class="card-score" style="color:${colorStr(c)}">${j.score}</div>
+      <div class="card-info">
+        <div class="card-title">${j.title}</div>
+        <div class="card-meta">${j.sector} · ${fmtNum(j.employment_estimate)} workers</div>
+      </div>
+      ${j.nigeria_unique ? '<div class="card-ng-badge">NG</div>' : ''}
+    `;
+    card.addEventListener('click', () => openDetail(j));
+    cardList.appendChild(card);
+  }
+}
+
+function updateCards() {
+  const cards = cardList.querySelectorAll('.card-item');
+  for (const card of cards) {
+    const id = card.dataset.id;
+    if (matchedIds !== null && !matchedIds.has(id)) {
+      card.classList.add('dimmed');
+    } else {
+      card.classList.remove('dimmed');
+    }
+  }
+}
+
+// ── Events ──
+function initEvents() {
+  // Canvas mouse
+  canvas.addEventListener('mousemove', (e) => {
+    const rect = canvas.getBoundingClientRect();
+    const px = e.clientX - rect.left;
+    const py = e.clientY - rect.top;
+    const r = findRect(px, py);
+
+    if (r && isHighlighted(r)) {
+      hoveredRect = r;
+      canvas.style.cursor = 'pointer';
+      showTooltip(r, e.clientX, e.clientY);
+    } else {
+      hoveredRect = null;
+      canvas.style.cursor = 'default';
+      hideTooltip();
+    }
+    drawTreemap();
+  });
+
+  canvas.addEventListener('mouseleave', () => {
+    hoveredRect = null;
+    hideTooltip();
+    drawTreemap();
+  });
+
+  canvas.addEventListener('click', (e) => {
+    const rect = canvas.getBoundingClientRect();
+    const px = e.clientX - rect.left;
+    const py = e.clientY - rect.top;
+    const r = findRect(px, py);
+    if (r && isHighlighted(r)) {
+      hideTooltip();
+      openDetail(r);
+    }
+  });
+
+  // Touch support
+  canvas.addEventListener('touchstart', (e) => {
+    const touch = e.touches[0];
+    const rect = canvas.getBoundingClientRect();
+    const px = touch.clientX - rect.left;
+    const py = touch.clientY - rect.top;
+    const r = findRect(px, py);
+    if (r && isHighlighted(r)) {
+      e.preventDefault();
+      openDetail(r);
+    }
+  }, { passive: false });
+
+  // Search
+  searchInput.addEventListener('input', () => {
+    searchTerm = searchInput.value.trim();
+    searchClear.classList.toggle('visible', searchTerm.length > 0);
+    updateFilter();
+  });
+
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    searchTerm = '';
+    searchClear.classList.remove('visible');
+    updateFilter();
+  });
+
+  // Nigeria toggle
+  nigeriaToggle.addEventListener('click', () => {
+    nigeriaOnly = !nigeriaOnly;
+    nigeriaToggle.classList.toggle('active', nigeriaOnly);
+    updateFilter();
+  });
+
+  // Detail close
+  detailPanel.querySelector('.detail-close').addEventListener('click', closeDetail);
+  detailOverlay.addEventListener('click', (e) => {
+    if (e.target === detailOverlay) closeDetail();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeDetail();
+  });
+
+  // Resize
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      resizeCanvas();
+      computeLayout();
+      drawTreemap();
+    }, 100);
+  });
+
+  // Hamburger
+  hamburger.addEventListener('click', () => {
+    sidebar.classList.toggle('mobile-open');
+  });
+
+  // Close sidebar on overlay click (mobile)
+  document.addEventListener('click', (e) => {
+    if (window.innerWidth <= 768 && sidebar.classList.contains('mobile-open')) {
+      if (!sidebar.contains(e.target) && e.target !== hamburger) {
+        sidebar.classList.remove('mobile-open');
+      }
+    }
+  });
+}
+
+// ── Hash routing ──
+function checkHash() {
+  const hash = window.location.hash.slice(1);
+  if (hash) {
+    const job = allJobs.find(j => j.id === hash);
+    if (job) openDetail(job);
+  }
+}
+
+// ── Init ──
+async function init() {
+  try {
+    const resp = await fetch('data.json');
+    allJobs = await resp.json();
+  } catch (err) {
+    console.error('Failed to load data.json:', err);
+    document.body.innerHTML = '<div style="padding:40px;color:#E8ECF0;font-family:Inter,sans-serif"><h1>Error loading data</h1><p>Make sure data.json is in the same directory as index.html.</p></div>';
+    return;
+  }
+
+  buildStats();
+  buildCards();
+  resizeCanvas();
+  computeLayout();
+  drawTreemap();
+  initEvents();
+  checkHash();
+
+  window.addEventListener('hashchange', checkHash);
+}
+
+init();
+
+})();
+</script>
+</body>
+</html>
