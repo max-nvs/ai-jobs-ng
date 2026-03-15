@@ -20,6 +20,7 @@
   --amber: #C9A227;
   --coral: #D4553A;
   --deep-red: #B22222;
+  --ng-green: #008751;
   --bg: #0B1929;
   --sidebar-bg: #0D1F33;
   --text: #E8ECF0;
@@ -62,6 +63,7 @@ html, body {
 .sidebar-header {
   padding: 28px 24px 20px;
   border-bottom: 1px solid var(--border);
+  border-top: 3px solid var(--ng-green);
 }
 
 .sidebar-header h1 {
@@ -157,9 +159,9 @@ html, body {
 }
 
 .toggle-btn.active {
-  background: rgba(201, 162, 39, 0.15);
-  border-color: var(--amber);
-  color: var(--amber);
+  background: rgba(0, 135, 81, 0.15);
+  border-color: var(--ng-green);
+  color: var(--ng-green);
 }
 
 .toggle-btn .indicator {
@@ -173,7 +175,7 @@ html, body {
 }
 
 .toggle-btn.active .indicator {
-  background: var(--amber);
+  background: var(--ng-green);
 }
 
 /* Stats */
@@ -349,8 +351,8 @@ html, body {
   display: inline-block;
   margin-top: 6px;
   padding: 2px 8px;
-  background: rgba(201,162,39,0.2);
-  color: var(--amber);
+  background: rgba(0,135,81,0.2);
+  color: var(--ng-green);
   border-radius: 4px;
   font-size: 10px;
   font-weight: 600;
@@ -435,8 +437,8 @@ html, body {
 .detail-badge {
   display: inline-block;
   padding: 4px 12px;
-  background: rgba(201,162,39,0.2);
-  color: var(--amber);
+  background: rgba(0,135,81,0.2);
+  color: var(--ng-green);
   border-radius: 6px;
   font-size: 12px;
   font-weight: 600;
@@ -581,8 +583,8 @@ html, body {
 
 .card-ng-badge {
   font-size: 9px;
-  background: rgba(201,162,39,0.2);
-  color: var(--amber);
+  background: rgba(0,135,81,0.2);
+  color: var(--ng-green);
   padding: 2px 6px;
   border-radius: 3px;
   font-weight: 600;
@@ -627,6 +629,174 @@ html, body {
   .detail-score-big { font-size: 48px; }
 }
 
+/* ── Live Score input ── */
+.live-score-wrap {
+  position: relative;
+}
+
+.live-score-wrap input {
+  width: 100%;
+  padding: 10px 42px 10px 12px;
+  background: rgba(0,135,81,0.08);
+  border: 1px solid var(--ng-green);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.live-score-wrap input:focus {
+  box-shadow: 0 0 0 2px rgba(0,135,81,0.25);
+}
+
+.live-score-wrap input::placeholder {
+  color: var(--text-muted);
+}
+
+.live-score-btn {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--ng-green);
+  border: none;
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.live-score-btn:hover { background: #00a562; }
+.live-score-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.live-score-hint {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* Live score result */
+.live-result {
+  margin-top: 16px;
+  padding: 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: none;
+}
+
+.live-result.visible { display: block; }
+
+.live-result-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.live-result-score {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.live-result-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.live-result-subtitle {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.live-result-rationale {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.live-result-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.live-result-actions button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  border: none;
+}
+
+.btn-download {
+  background: var(--ng-green);
+  color: #fff;
+}
+
+.btn-download:hover { background: #00a562; }
+
+.btn-share-x {
+  background: rgba(255,255,255,0.08);
+  color: var(--text);
+  border: 1px solid var(--border) !important;
+}
+
+.btn-share-x:hover { background: rgba(255,255,255,0.14); }
+
+.btn-share-wa {
+  background: #25D366;
+  color: #fff;
+}
+
+.btn-share-wa:hover { background: #20bd5a; }
+
+/* Loading spinner */
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Score card canvas (hidden, used for generation) */
+#scorecard-canvas {
+  display: none;
+}
+
+/* Detail panel download button */
+.detail-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.detail-actions .share-btn {
+  flex: none;
+}
+
 @media (min-width: 769px) and (max-width: 1100px) {
   #sidebar { width: 280px; min-width: 280px; }
 }
@@ -644,6 +814,30 @@ html, body {
     <div class="sidebar-header">
       <h1>AI Exposure of the Nigerian Job Market</h1>
       <p class="subtitle">280 occupations &middot; area&nbsp;=&nbsp;employment &middot; color&nbsp;=&nbsp;AI&nbsp;exposure</p>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Score Any Job</h3>
+      <div class="live-score-wrap">
+        <input type="text" id="live-input" placeholder="Type any job in Nigeria..." autocomplete="off">
+        <button class="live-score-btn" id="live-btn" title="Score this job">&#9654;</button>
+      </div>
+      <p class="live-score-hint">Try "Agege bread seller", "Bolt driver", "RCCG pastor"...</p>
+      <div class="live-result" id="live-result">
+        <div class="live-result-header">
+          <div class="live-result-score" id="lr-score"></div>
+          <div>
+            <div class="live-result-title" id="lr-title"></div>
+            <div class="live-result-subtitle">out of 10 — AI Exposure Score</div>
+          </div>
+        </div>
+        <div class="live-result-rationale" id="lr-rationale"></div>
+        <div class="live-result-actions">
+          <button class="btn-download" id="lr-download">&#11015; Download Card</button>
+          <button class="btn-share-x" id="lr-share-x">Share on X</button>
+          <button class="btn-share-wa" id="lr-share-wa">WhatsApp</button>
+        </div>
+      </div>
     </div>
 
     <div class="sidebar-section">
@@ -725,12 +919,19 @@ html, body {
     <div class="detail-emp"></div>
     <div class="detail-rationale"></div>
     <div class="detail-aliases"></div>
-    <button class="share-btn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-      Share this result
-    </button>
+    <div class="detail-actions">
+      <button class="share-btn" id="detail-share-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+        Copy link
+      </button>
+      <button class="share-btn btn-download" id="detail-download-btn" style="background:var(--ng-green);border-color:var(--ng-green);color:#fff">
+        &#11015; Download Card
+      </button>
+    </div>
   </div>
 </div>
+
+<canvas id="scorecard-canvas" width="1080" height="1080"></canvas>
 
 <script>
 // ═══════════════════════════════════════════════════════════════
@@ -1100,10 +1301,10 @@ function openDetail(job) {
     aliasDiv.style.display = 'none';
   }
 
-  // Share button
-  const shareBtn = detailPanel.querySelector('.share-btn');
+  // Share button (copy link)
+  const shareBtn = document.getElementById('detail-share-btn');
   shareBtn.classList.remove('copied');
-  shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Share this result';
+  shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Copy link';
   shareBtn.onclick = function() {
     const url = window.location.origin + window.location.pathname + '#' + job.id;
     const text = `My job as a ${job.title} scores ${job.score}/10 on AI exposure in Nigeria. How about yours? ${url}`;
@@ -1113,10 +1314,16 @@ function openDetail(job) {
         shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Copied!';
         setTimeout(() => {
           shareBtn.classList.remove('copied');
-          shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Share this result';
+          shareBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Copy link';
         }, 2000);
       });
     }
+  };
+
+  // Download card button
+  const dlBtn = document.getElementById('detail-download-btn');
+  dlBtn.onclick = function() {
+    downloadScoreCard(job.title, job.score, job.rationale);
   };
 
   // Update hash
@@ -1373,6 +1580,211 @@ function checkHash() {
   }
 }
 
+// ── Score Card Generator ──
+function generateScoreCard(title, score, rationale) {
+  const canvas = document.getElementById('scorecard-canvas');
+  const ctx = canvas.getContext('2d');
+  const W = 1080, H = 1080;
+  canvas.width = W;
+  canvas.height = H;
+
+  // Background
+  ctx.fillStyle = '#0B1929';
+  ctx.fillRect(0, 0, W, H);
+
+  // Top green accent bar
+  ctx.fillStyle = '#008751';
+  ctx.fillRect(0, 0, W, 6);
+
+  // "AI EXPOSURE · NIGERIA" header
+  ctx.font = '600 24px Inter, sans-serif';
+  ctx.fillStyle = '#8899AA';
+  ctx.textAlign = 'center';
+  ctx.fillText('AI EXPOSURE  \u00b7  NIGERIA  \ud83c\uddf3\ud83c\uddec', W / 2, 80);
+
+  // Score - big number
+  const c = scoreColor(score);
+  ctx.font = '800 200px Inter, sans-serif';
+  ctx.fillStyle = colorStr(c);
+  ctx.fillText(score, W / 2, 340);
+
+  // "/10" label
+  ctx.font = '400 48px Inter, sans-serif';
+  ctx.fillStyle = '#8899AA';
+  ctx.fillText('/ 10', W / 2, 400);
+
+  // Score bar
+  const barY = 440, barH = 16, barW = 600, barX = (W - barW) / 2;
+  ctx.fillStyle = 'rgba(255,255,255,0.08)';
+  roundRectFill(ctx, barX, barY, barW, barH, 8);
+  ctx.fillStyle = colorStr(c);
+  roundRectFill(ctx, barX, barY, barW * (score / 10), barH, 8);
+
+  // Exposure label
+  const labels = ['Minimal Exposure', 'Minimal Exposure', 'Low Exposure', 'Low Exposure', 'Moderate Exposure', 'Moderate Exposure', 'High Exposure', 'High Exposure', 'Very High Exposure', 'Very High Exposure', 'Maximum Exposure'];
+  ctx.font = '600 28px Inter, sans-serif';
+  ctx.fillStyle = colorStr(c);
+  ctx.fillText(labels[score] || 'AI Exposure', W / 2, 510);
+
+  // Job title
+  ctx.font = '700 44px Inter, sans-serif';
+  ctx.fillStyle = '#FFFFFF';
+  // Wrap if too long
+  const maxW = W - 120;
+  let titleText = title;
+  if (ctx.measureText(titleText).width > maxW) {
+    while (titleText.length > 3 && ctx.measureText(titleText + '...').width > maxW) {
+      titleText = titleText.slice(0, -1);
+    }
+    titleText += '...';
+  }
+  ctx.fillText(titleText, W / 2, 600);
+
+  // Divider
+  ctx.fillStyle = 'rgba(255,255,255,0.08)';
+  ctx.fillRect(W / 2 - 200, 640, 400, 1);
+
+  // Rationale
+  ctx.font = '400 22px Inter, sans-serif';
+  ctx.fillStyle = '#8899AA';
+  const words = rationale.split(' ');
+  let lines = [];
+  let currentLine = '';
+  for (const word of words) {
+    const test = currentLine ? currentLine + ' ' + word : word;
+    if (ctx.measureText(test).width > W - 160) {
+      lines.push(currentLine);
+      currentLine = word;
+    } else {
+      currentLine = test;
+    }
+  }
+  if (currentLine) lines.push(currentLine);
+  lines = lines.slice(0, 5); // Max 5 lines
+
+  let lineY = 690;
+  for (const line of lines) {
+    ctx.fillText(line, W / 2, lineY);
+    lineY += 32;
+  }
+
+  // Footer
+  ctx.font = '500 20px Inter, sans-serif';
+  ctx.fillStyle = '#556677';
+  ctx.fillText('aijobs.ng  \u00b7  Built by Ayobami', W / 2, H - 50);
+
+  // Bottom green bar
+  ctx.fillStyle = '#008751';
+  ctx.fillRect(0, H - 6, W, 6);
+
+  return canvas;
+}
+
+function roundRectFill(ctx, x, y, w, h, r) {
+  if (w <= 0) return;
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+  ctx.fill();
+}
+
+function downloadScoreCard(title, score, rationale) {
+  generateScoreCard(title, score, rationale);
+  const canvas = document.getElementById('scorecard-canvas');
+  const link = document.createElement('a');
+  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+$/, '');
+  link.download = `ai-exposure-${slug}.png`;
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+}
+
+// ── Live AI Scoring ──
+let liveScoreData = null;
+
+async function liveScore(jobTitle) {
+  const btn = document.getElementById('live-btn');
+  const result = document.getElementById('live-result');
+
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>';
+  result.classList.remove('visible');
+
+  try {
+    const resp = await fetch('/.netlify/functions/score', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ job: jobTitle }),
+    });
+
+    if (!resp.ok) {
+      const err = await resp.json().catch(() => ({ error: 'Failed to score' }));
+      throw new Error(err.error || 'Failed to score');
+    }
+
+    const data = await resp.json();
+    liveScoreData = { title: jobTitle, score: data.score, rationale: data.rationale };
+
+    // Show result
+    const c = scoreColor(data.score);
+    document.getElementById('lr-score').textContent = data.score;
+    document.getElementById('lr-score').style.color = colorStr(c);
+    document.getElementById('lr-title').textContent = jobTitle;
+    document.getElementById('lr-rationale').textContent = data.rationale;
+    result.classList.add('visible');
+  } catch (err) {
+    alert('Could not score that job: ' + err.message);
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '&#9654;';
+  }
+}
+
+function initLiveScore() {
+  const input = document.getElementById('live-input');
+  const btn = document.getElementById('live-btn');
+
+  btn.addEventListener('click', () => {
+    const val = input.value.trim();
+    if (val.length >= 2) liveScore(val);
+  });
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      const val = input.value.trim();
+      if (val.length >= 2) liveScore(val);
+    }
+  });
+
+  // Download card from live result
+  document.getElementById('lr-download').addEventListener('click', () => {
+    if (liveScoreData) downloadScoreCard(liveScoreData.title, liveScoreData.score, liveScoreData.rationale);
+  });
+
+  // Share on X from live result
+  document.getElementById('lr-share-x').addEventListener('click', () => {
+    if (!liveScoreData) return;
+    const text = `My job as a ${liveScoreData.title} scores ${liveScoreData.score}/10 on AI exposure in Nigeria. How about yours?`;
+    const url = window.location.origin + window.location.pathname;
+    window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, '_blank');
+  });
+
+  // WhatsApp share from live result
+  document.getElementById('lr-share-wa').addEventListener('click', () => {
+    if (!liveScoreData) return;
+    const url = window.location.origin + window.location.pathname;
+    const text = `My job as a ${liveScoreData.title} scores ${liveScoreData.score}/10 on AI exposure in Nigeria. Check yours: ${url}`;
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+  });
+}
+
 // ── Init ──
 async function init() {
   try {
@@ -1390,6 +1802,7 @@ async function init() {
   computeLayout();
   drawTreemap();
   initEvents();
+  initLiveScore();
   checkHash();
 
   window.addEventListener('hashchange', checkHash);
