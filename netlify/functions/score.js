@@ -60,7 +60,11 @@ exports.handler = async (event) => {
       ],
     });
 
-    const text = message.content[0].text.trim();
+    let text = message.content[0].text.trim();
+    // Strip markdown code fences if present
+    if (text.startsWith("```")) {
+      text = text.replace(/^```(?:json)?\s*\n?/, "").replace(/\n?```\s*$/, "").trim();
+    }
     const result = JSON.parse(text);
 
     // Validate
