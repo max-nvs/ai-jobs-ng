@@ -946,15 +946,17 @@ html, body {
 <body>
 
 <!-- Hidden forms for Netlify detection -->
-<form name="sidebar-signup" netlify netlify-honeypot="bot-field" hidden>
-  <input name="form-name" type="hidden">
+<form name="sidebar-signup" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="form-name" type="hidden" value="sidebar-signup">
+  <input name="bot-field" type="hidden">
   <input name="source" type="hidden">
   <input name="name" type="text">
   <input name="email" type="email">
   <input name="job_title" type="text">
 </form>
-<form name="popup-signup" netlify netlify-honeypot="bot-field" hidden>
-  <input name="form-name" type="hidden">
+<form name="popup-signup" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="form-name" type="hidden" value="popup-signup">
+  <input name="bot-field" type="hidden">
   <input name="source" type="hidden">
   <input name="last-scored-job" type="hidden">
   <input name="email" type="email">
