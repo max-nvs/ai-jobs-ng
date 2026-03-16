@@ -1,0 +1,60 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'>
+  <rect width='1200' height='630' fill='#0B1929'/>
+  <rect width='1200' height='4' fill='#008751'/>
+  <rect y='626' width='1200' height='4' fill='#008751'/>
+  
+  <text x='60' y='95' font-family='Helvetica,Arial,sans-serif' font-size='46' font-weight='bold' fill='#FFFFFF'>AI Exposure of the</text>
+  <text x='60' y='150' font-family='Helvetica,Arial,sans-serif' font-size='46' font-weight='bold' fill='#FFFFFF'>Nigerian Job Market</text>
+  <text x='60' y='200' font-family='Helvetica,Arial,sans-serif' font-size='22' fill='#8899AA'>280 occupations scored for AI automation risk</text>
+  
+  <line x1='60' y1='230' x2='1140' y2='230' stroke='#1A3550' stroke-width='1'/>
+  
+  <circle cx='95' cy='285' r='24' fill='#D4553A'/>
+  <text x='95' y='292' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='bold' fill='#fff' text-anchor='middle'>9</text>
+  <text x='135' y='292' font-family='Helvetica,Arial,sans-serif' font-size='20' fill='#E8ECF0'>Software Developer</text>
+  <rect x='400' y='278' width='280' height='10' rx='5' fill='rgba(255,255,255,0.08)'/>
+  <rect x='400' y='278' width='252' height='10' rx='5' fill='#D4553A'/>
+  <text x='695' y='291' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#8899AA'>9/10</text>
+  
+  <circle cx='95' cy='350' r='24' fill='#C9A227'/>
+  <text x='95' y='357' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='bold' fill='#fff' text-anchor='middle'>6</text>
+  <text x='135' y='357' font-family='Helvetica,Arial,sans-serif' font-size='20' fill='#E8ECF0'>Bank Teller</text>
+  <rect x='400' y='343' width='280' height='10' rx='5' fill='rgba(255,255,255,0.08)'/>
+  <rect x='400' y='343' width='168' height='10' rx='5' fill='#C9A227'/>
+  <text x='695' y='356' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#8899AA'>6/10</text>
+  
+  <circle cx='95' cy='415' r='24' fill='#1A4A6E'/>
+  <text x='95' y='422' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='bold' fill='#fff' text-anchor='middle'>3</text>
+  <text x='135' y='422' font-family='Helvetica,Arial,sans-serif' font-size='20' fill='#E8ECF0'>POS Agent</text>
+  <rect x='400' y='408' width='280' height='10' rx='5' fill='rgba(255,255,255,0.08)'/>
+  <rect x='400' y='408' width='84' height='10' rx='5' fill='#1A4A6E'/>
+  <text x='695' y='421' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#8899AA'>3/10</text>
+  
+  <circle cx='95' cy='480' r='24' fill='#0E2A47'/>
+  <text x='95' y='487' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='bold' fill='#fff' text-anchor='middle'>1</text>
+  <text x='135' y='487' font-family='Helvetica,Arial,sans-serif' font-size='20' fill='#E8ECF0'>Okada Rider</text>
+  <rect x='400' y='473' width='280' height='10' rx='5' fill='rgba(255,255,255,0.08)'/>
+  <rect x='400' y='473' width='28' height='10' rx='5' fill='#0E2A47'/>
+  <text x='695' y='486' font-family='Helvetica,Arial,sans-serif' font-size='15' fill='#8899AA'>1/10</text>
+
+  <rect x='790' y='265' width='350' height='120' rx='12' fill='rgba(0,135,81,0.12)' stroke='rgba(0,135,81,0.35)' stroke-width='1'/>
+  <text x='815' y='305' font-family='Helvetica,Arial,sans-serif' font-size='16' font-weight='bold' fill='#008751'>LIVE AI SCORING</text>
+  <text x='815' y='335' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#8899AA'>Type any job title and get</text>
+  <text x='815' y='358' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#8899AA'>an instant AI exposure score</text>
+
+  <line x1='60' y1='540' x2='1140' y2='540' stroke='#1A3550' stroke-width='1'/>
+  
+  <text x='60' y='575' font-family='Helvetica,Arial,sans-serif' font-size='11' fill='#8899AA'>OCCUPATIONS</text>
+  <text x='60' y='600' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='bold' fill='#FFFFFF'>280</text>
+  
+  <text x='300' y='575' font-family='Helvetica,Arial,sans-serif' font-size='11' fill='#8899AA'>TOTAL JOBS</text>
+  <text x='300' y='600' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='bold' fill='#FFFFFF'>80M</text>
+  
+  <text x='530' y='575' font-family='Helvetica,Arial,sans-serif' font-size='11' fill='#8899AA'>AVG SCORE</text>
+  <text x='530' y='600' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='bold' fill='#FFFFFF'>3.6/10</text>
+  
+  <text x='770' y='575' font-family='Helvetica,Arial,sans-serif' font-size='11' fill='#8899AA'>HIGH RISK (7+)</text>
+  <text x='770' y='600' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='bold' fill='#D4553A'>18%</text>
+  
+  <text x='1140' y='595' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#556677' text-anchor='end'>aiexposure.com.ng</text>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aiexposure.com.ng/sitemap.xml
