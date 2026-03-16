@@ -283,6 +283,91 @@ html, body {
   text-decoration: underline;
 }
 
+/* ── Info header above treemap ── */
+.treemap-header {
+  padding: 20px 28px 16px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.treemap-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.treemap-header h2 .badge-live {
+  font-size: 10px;
+  font-weight: 600;
+  background: var(--ng-green);
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.treemap-header .desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 1100px;
+}
+
+.treemap-header .desc strong {
+  color: var(--text);
+}
+
+.treemap-header .desc a {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+.treemap-header .desc a:hover {
+  text-decoration: underline;
+}
+
+.treemap-header .caveat {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  line-height: 1.6;
+}
+
+.treemap-header details {
+  margin-top: 8px;
+}
+
+.treemap-header summary {
+  font-size: 12px;
+  color: var(--amber);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.treemap-header details pre {
+  margin-top: 8px;
+  padding: 12px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .treemap-header { display: none; }
+}
+
 /* ── Treemap area ── */
 #treemap-container {
   flex: 1;
@@ -1063,8 +1148,40 @@ html, body {
     </div>
   </aside>
 
-  <div id="treemap-container">
-    <canvas id="treemap-canvas"></canvas>
+  <div style="flex:1;display:flex;flex-direction:column;overflow:hidden">
+    <div class="treemap-header">
+      <h2>Nigerian Job Market Visualizer <span class="badge-live">Live Scoring</span></h2>
+      <p class="desc">
+        This tool visualizes <strong>280 occupations</strong> across the Nigerian economy, covering an estimated <strong>80M jobs</strong>. Each rectangle's <strong>area</strong> is proportional to estimated employment. <strong>Color</strong> shows AI exposure score — how much current and near-term AI could reshape that occupation. Click any tile to see its full score and rationale.
+      </p>
+      <p class="desc" style="margin-top:8px">
+        <strong>LLM-powered scoring:</strong> Each occupation's description was sent to an AI model (Claude by Anthropic) with a structured scoring rubric calibrated from 0 (entirely physical, no AI impact) to 10 (fully digital, AI can do most of it today). The Nigerian context matters — cash-based transactions, physical trust, and informal sector dynamics all factor into scores.
+      </p>
+      <p class="desc" style="margin-top:8px">
+        <strong>Live scoring:</strong> Unlike similar tools, you can type <strong>any job title</strong> — even ones not in the database — and get an instant AI exposure score. Try it in the sidebar.
+      </p>
+      <details>
+        <summary>View the AI scoring prompt (example)</summary>
+        <pre>Rate this occupation's AI Exposure on a scale from 0 to 10.
+
+Consider both direct effects (AI automating tasks) and indirect effects
+(AI making workers so productive fewer are needed).
+
+Key signal: if the job can be done entirely from a computer, exposure
+is inherently high (7+). Jobs requiring physical presence, manual skill,
+or real-time human interaction have a natural barrier.
+
+Context: Score this occupation as practiced in Nigeria. Consider typical
+tools, technology available, level of digitization, cash-based economy,
+and whether physical/social/trust components are essential.</pre>
+      </details>
+      <p class="caveat">
+        <strong>Caveat on scores:</strong> These are LLM estimates, not rigorous predictions. A high score does not predict the job will disappear. Software developers score 9/10 because AI is transforming their work — but demand for software could easily <em>grow</em> as each developer becomes more productive. The score does not account for demand elasticity, latent demand, regulatory barriers, or social preferences for human workers. Many high-exposure jobs will be reshaped, not replaced.
+      </p>
+    </div>
+    <div id="treemap-container" style="flex:1">
+      <canvas id="treemap-canvas"></canvas>
+    </div>
   </div>
 
   <div id="card-list"></div>
