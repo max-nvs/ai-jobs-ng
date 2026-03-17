@@ -745,18 +745,45 @@ html, body {
 
   #mobile-bar { display: flex; }
 
-  #treemap-container {
-    display: none;
+  /* Hide the entire treemap wrapper (header + canvas) on mobile */
+  #treemap-wrapper {
+    display: none !important;
   }
 
   #card-list {
     display: block;
     margin-top: 56px;
     height: calc(100vh - 56px);
+    padding: 12px 16px;
   }
 
   #app {
     flex-direction: column;
+  }
+
+  /* Fix card score size on mobile */
+  .card-score {
+    font-size: 24px;
+    font-weight: 800;
+    min-width: 44px;
+    height: 44px;
+    line-height: 44px;
+    text-align: center;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.06);
+  }
+
+  .card-item {
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .card-title {
+    font-size: 15px;
+  }
+
+  .card-meta {
+    font-size: 12px;
   }
 
   #detail-panel {
@@ -1199,7 +1226,7 @@ html, body {
     </div>
   </aside>
 
-  <div style="flex:1;display:flex;flex-direction:column;overflow:hidden">
+  <div id="treemap-wrapper" style="flex:1;display:flex;flex-direction:column;overflow:hidden">
     <div class="treemap-header">
       <h1 style="font-size:18px;font-weight:700;color:#fff;margin-bottom:8px;display:flex;align-items:center;gap:10px">Nigerian Job Market Visualizer <span class="badge-live">Live Scoring</span></h1>
       <p class="desc">
